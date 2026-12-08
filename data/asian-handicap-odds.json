@@ -3,201 +3,15 @@
   "provider": "The Odds API",
   "market": "spreads",
   "region": "eu",
-  "fetchedAt": "2026-12-06T23:51:24.543985Z",
+  "fetchedAt": "2026-12-08T00:01:35.176908Z",
   "windowDays": 14,
   "quota": {
-    "remaining": 470,
-    "used": 30,
+    "remaining": 465,
+    "used": 35,
     "last": 5,
     "requestsPerRun": 5
   },
   "events": [
-    {
-      "id": "b179b898dfd55412a2e75dfe42752adc",
-      "leagueId": "SA",
-      "league": "Serie A",
-      "sportKey": "soccer_italy_serie_a",
-      "homeTeam": "Venezia",
-      "awayTeam": "Sassuolo",
-      "commenceTime": "2026-12-07T17:30:00Z",
-      "provider": "The Odds API",
-      "bookmakers": [
-        {
-          "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:21Z",
-          "homeLine": -0.25,
-          "awayLine": 0.25
-        },
-        {
-          "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:48Z",
-          "homeLine": 0.0,
-          "awayLine": 0.0
-        },
-        {
-          "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:55Z",
-          "homeLine": -0.5,
-          "awayLine": 0.5
-        },
-        {
-          "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:11Z",
-          "homeLine": 0.0,
-          "awayLine": 0.0
-        },
-        {
-          "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:34Z",
-          "homeLine": -1.0,
-          "awayLine": 1.0
-        },
-        {
-          "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:14Z",
-          "homeLine": -0.25,
-          "awayLine": 0.25
-        },
-        {
-          "bookmaker": "GTbets",
-          "lastUpdate": "2026-12-06T23:51:02Z",
-          "homeLine": -0.5,
-          "awayLine": 0.5
-        },
-        {
-          "bookmaker": "BetOnline.ag",
-          "lastUpdate": "2026-12-06T23:50:29Z",
-          "homeLine": -0.5,
-          "awayLine": 0.5
-        },
-        {
-          "bookmaker": "BetAnything",
-          "lastUpdate": "2026-12-06T23:50:39Z",
-          "homeLine": -0.5,
-          "awayLine": 0.5
-        }
-      ],
-      "referenceHomeLine": -0.5,
-      "referenceAwayLine": 0.5
-    },
-    {
-      "id": "e14f8c52d44db0f33abb0c108145fb09",
-      "leagueId": "SA",
-      "league": "Serie A",
-      "sportKey": "soccer_italy_serie_a",
-      "homeTeam": "Fiorentina",
-      "awayTeam": "Cagliari",
-      "commenceTime": "2026-12-07T19:45:00Z",
-      "provider": "The Odds API",
-      "bookmakers": [
-        {
-          "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:21Z",
-          "homeLine": -0.75,
-          "awayLine": 0.75
-        },
-        {
-          "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:48Z",
-          "homeLine": -1.5,
-          "awayLine": 1.5
-        },
-        {
-          "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:55Z",
-          "homeLine": -0.5,
-          "awayLine": 0.5
-        },
-        {
-          "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:11Z",
-          "homeLine": -1.0,
-          "awayLine": 1.0
-        },
-        {
-          "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:34Z",
-          "homeLine": -1.0,
-          "awayLine": 1.0
-        },
-        {
-          "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:15Z",
-          "homeLine": -0.75,
-          "awayLine": 0.75
-        },
-        {
-          "bookmaker": "GTbets",
-          "lastUpdate": "2026-12-06T23:51:02Z",
-          "homeLine": -0.5,
-          "awayLine": 0.5
-        },
-        {
-          "bookmaker": "BetOnline.ag",
-          "lastUpdate": "2026-12-06T23:50:29Z",
-          "homeLine": -0.5,
-          "awayLine": 0.5
-        },
-        {
-          "bookmaker": "BetAnything",
-          "lastUpdate": "2026-12-06T23:50:39Z",
-          "homeLine": -0.5,
-          "awayLine": 0.5
-        }
-      ],
-      "referenceHomeLine": -0.75,
-      "referenceAwayLine": 0.75
-    },
-    {
-      "id": "dce7c3c907eb304c1884dc9f87ecda2f",
-      "leagueId": "PD",
-      "league": "La Liga",
-      "sportKey": "soccer_spain_la_liga",
-      "homeTeam": "Sevilla",
-      "awayTeam": "Málaga",
-      "commenceTime": "2026-12-07T20:00:00Z",
-      "provider": "The Odds API",
-      "bookmakers": [
-        {
-          "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:26Z",
-          "homeLine": -1.5,
-          "awayLine": 1.5
-        },
-        {
-          "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:17Z",
-          "homeLine": -1.25,
-          "awayLine": 1.25
-        },
-        {
-          "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:41Z",
-          "homeLine": -1.0,
-          "awayLine": 1.0
-        },
-        {
-          "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:51:04Z",
-          "homeLine": -1.0,
-          "awayLine": 1.0
-        },
-        {
-          "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:11Z",
-          "homeLine": -1.25,
-          "awayLine": 1.25
-        },
-        {
-          "bookmaker": "BetOnline.ag",
-          "lastUpdate": "2026-12-06T23:50:38Z",
-          "homeLine": -1.0,
-          "awayLine": 1.0
-        }
-      ],
-      "referenceHomeLine": -1.25,
-      "referenceAwayLine": 1.25
-    },
     {
       "id": "dd58d91fd38ea068041fc37be366c5eb",
       "leagueId": "BL1",
@@ -210,43 +24,43 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:01:25Z",
           "homeLine": -0.25,
           "awayLine": 0.25
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:00:51Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:22Z",
+          "lastUpdate": "2026-12-08T00:00:43Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:01:25Z",
           "homeLine": -0.25,
           "awayLine": 0.25
         },
         {
           "bookmaker": "GTbets",
-          "lastUpdate": "2026-12-06T23:50:26Z",
+          "lastUpdate": "2026-12-08T00:00:40Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         },
         {
           "bookmaker": "BetOnline.ag",
-          "lastUpdate": "2026-12-06T23:50:31Z",
+          "lastUpdate": "2026-12-07T23:58:36Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:55Z",
+          "lastUpdate": "2026-12-08T00:01:29Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         }
@@ -266,49 +80,49 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:21Z",
+          "lastUpdate": "2026-12-08T00:01:29Z",
           "homeLine": 0.25,
           "awayLine": -0.25
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:00:46Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:48Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:55Z",
+          "lastUpdate": "2026-12-08T00:01:28Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:15Z",
+          "lastUpdate": "2026-12-08T00:01:34Z",
           "homeLine": 0.25,
           "awayLine": -0.25
         },
         {
           "bookmaker": "GTbets",
-          "lastUpdate": "2026-12-06T23:51:02Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "BetOnline.ag",
-          "lastUpdate": "2026-12-06T23:50:29Z",
+          "lastUpdate": "2026-12-08T00:00:41Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:34Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
           "homeLine": 1.0,
           "awayLine": -1.0
         }
@@ -328,37 +142,37 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:15Z",
+          "lastUpdate": "2026-12-08T00:01:21Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:00:53Z",
           "homeLine": 1.5,
           "awayLine": -1.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:53Z",
+          "lastUpdate": "2026-12-08T00:01:16Z",
           "homeLine": 1.0,
           "awayLine": -1.0
         },
         {
           "bookmaker": "GTbets",
-          "lastUpdate": "2026-12-06T23:51:16Z",
+          "lastUpdate": "2026-12-08T00:01:12Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "BetOnline.ag",
-          "lastUpdate": "2026-12-06T23:51:18Z",
+          "lastUpdate": "2026-12-08T00:00:35Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:24Z",
+          "lastUpdate": "2026-12-08T00:01:22Z",
           "homeLine": 1.0,
           "awayLine": -1.0
         }
@@ -378,37 +192,37 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:01:24Z",
           "homeLine": 0.25,
           "awayLine": -0.25
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:26Z",
+          "lastUpdate": "2026-12-08T00:01:02Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:41Z",
+          "lastUpdate": "2026-12-07T23:58:42Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:11Z",
-          "homeLine": 0.25,
-          "awayLine": -0.25
+          "lastUpdate": "2026-12-08T00:01:14Z",
+          "homeLine": 0.5,
+          "awayLine": -0.5
         },
         {
           "bookmaker": "BetOnline.ag",
-          "lastUpdate": "2026-12-06T23:50:38Z",
+          "lastUpdate": "2026-12-08T00:01:26Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:51:04Z",
+          "lastUpdate": "2026-12-08T00:00:56Z",
           "homeLine": 1.0,
           "awayLine": -1.0
         }
@@ -428,37 +242,37 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:01:24Z",
           "homeLine": 0.0,
           "awayLine": -0.0
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:26Z",
+          "lastUpdate": "2026-12-08T00:01:02Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:41Z",
+          "lastUpdate": "2026-12-07T23:58:42Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:01:14Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "BetOnline.ag",
-          "lastUpdate": "2026-12-06T23:50:38Z",
+          "lastUpdate": "2026-12-08T00:01:26Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:51:04Z",
+          "lastUpdate": "2026-12-08T00:00:56Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         }
@@ -478,49 +292,49 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:21Z",
+          "lastUpdate": "2026-12-08T00:01:29Z",
           "homeLine": 0.0,
           "awayLine": -0.0
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:00:46Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:48Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:55Z",
+          "lastUpdate": "2026-12-08T00:01:28Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:15Z",
+          "lastUpdate": "2026-12-08T00:01:34Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "BetOnline.ag",
-          "lastUpdate": "2026-12-06T23:50:29Z",
+          "lastUpdate": "2026-12-08T00:00:41Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "GTbets",
-          "lastUpdate": "2026-12-06T23:51:02Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:34Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         }
@@ -540,43 +354,43 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:01:25Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:00:51Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:22Z",
+          "lastUpdate": "2026-12-08T00:00:43Z",
           "homeLine": 1.0,
           "awayLine": -1.0
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:01:25Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "BetOnline.ag",
-          "lastUpdate": "2026-12-06T23:50:31Z",
+          "lastUpdate": "2026-12-07T23:58:36Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "GTbets",
-          "lastUpdate": "2026-12-06T23:50:26Z",
+          "lastUpdate": "2026-12-08T00:00:40Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:55Z",
+          "lastUpdate": "2026-12-08T00:01:29Z",
           "homeLine": 1.0,
           "awayLine": -1.0
         }
@@ -596,43 +410,43 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:01:25Z",
           "homeLine": -1.25,
           "awayLine": 1.25
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:00:51Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:22Z",
+          "lastUpdate": "2026-12-08T00:00:43Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:01:25Z",
           "homeLine": -1.25,
           "awayLine": 1.25
         },
         {
           "bookmaker": "BetOnline.ag",
-          "lastUpdate": "2026-12-06T23:50:31Z",
+          "lastUpdate": "2026-12-07T23:58:36Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "GTbets",
-          "lastUpdate": "2026-12-06T23:50:26Z",
+          "lastUpdate": "2026-12-08T00:00:40Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:55Z",
+          "lastUpdate": "2026-12-08T00:01:29Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         }
@@ -652,43 +466,43 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:01:25Z",
           "homeLine": -0.25,
           "awayLine": 0.25
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:00:51Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:22Z",
+          "lastUpdate": "2026-12-08T00:00:43Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:01:25Z",
           "homeLine": -0.25,
           "awayLine": 0.25
         },
         {
           "bookmaker": "BetOnline.ag",
-          "lastUpdate": "2026-12-06T23:50:31Z",
-          "homeLine": -0.5,
-          "awayLine": 0.5
+          "lastUpdate": "2026-12-07T23:58:36Z",
+          "homeLine": 0.0,
+          "awayLine": 0.0
         },
         {
           "bookmaker": "GTbets",
-          "lastUpdate": "2026-12-06T23:50:26Z",
+          "lastUpdate": "2026-12-08T00:00:40Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:55Z",
+          "lastUpdate": "2026-12-08T00:01:29Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         }
@@ -708,43 +522,43 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:01:25Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:00:51Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:22Z",
+          "lastUpdate": "2026-12-08T00:00:43Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:01:25Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "BetOnline.ag",
-          "lastUpdate": "2026-12-06T23:50:31Z",
+          "lastUpdate": "2026-12-07T23:58:36Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "GTbets",
-          "lastUpdate": "2026-12-06T23:50:26Z",
+          "lastUpdate": "2026-12-08T00:00:40Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:55Z",
+          "lastUpdate": "2026-12-08T00:01:29Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         }
@@ -764,49 +578,49 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:03Z",
+          "lastUpdate": "2026-12-08T00:01:13Z",
           "homeLine": 0.25,
           "awayLine": -0.25
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:19Z",
+          "lastUpdate": "2026-12-08T00:00:49Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:51Z",
+          "lastUpdate": "2026-12-07T23:59:55Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:22Z",
+          "lastUpdate": "2026-12-08T00:00:42Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:01:22Z",
           "homeLine": 0.25,
           "awayLine": -0.25
         },
         {
           "bookmaker": "BetOnline.ag",
-          "lastUpdate": "2026-12-06T23:50:51Z",
+          "lastUpdate": "2026-12-08T00:01:22Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "GTbets",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:00:41Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:51:03Z",
+          "lastUpdate": "2026-12-08T00:01:14Z",
           "homeLine": 1.0,
           "awayLine": -1.0
         }
@@ -826,49 +640,49 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:03Z",
+          "lastUpdate": "2026-12-08T00:01:13Z",
           "homeLine": 0.25,
           "awayLine": -0.25
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:19Z",
+          "lastUpdate": "2026-12-08T00:00:49Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:51Z",
+          "lastUpdate": "2026-12-07T23:59:55Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:22Z",
+          "lastUpdate": "2026-12-08T00:00:42Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:01:22Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "BetOnline.ag",
-          "lastUpdate": "2026-12-06T23:50:51Z",
+          "lastUpdate": "2026-12-08T00:01:22Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "GTbets",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:00:41Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:51:03Z",
+          "lastUpdate": "2026-12-08T00:01:14Z",
           "homeLine": 1.0,
           "awayLine": -1.0
         }
@@ -888,49 +702,49 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:03Z",
+          "lastUpdate": "2026-12-08T00:01:13Z",
           "homeLine": -0.75,
           "awayLine": 0.75
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:19Z",
+          "lastUpdate": "2026-12-08T00:00:49Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:51Z",
+          "lastUpdate": "2026-12-07T23:59:55Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:22Z",
+          "lastUpdate": "2026-12-08T00:00:42Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:01:22Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         },
         {
           "bookmaker": "BetOnline.ag",
-          "lastUpdate": "2026-12-06T23:50:51Z",
+          "lastUpdate": "2026-12-08T00:01:22Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         },
         {
           "bookmaker": "GTbets",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:00:41Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:51:03Z",
+          "lastUpdate": "2026-12-08T00:01:14Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         }
@@ -950,37 +764,37 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:01:24Z",
           "homeLine": -0.75,
           "awayLine": 0.75
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:26Z",
+          "lastUpdate": "2026-12-08T00:01:02Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:41Z",
+          "lastUpdate": "2026-12-07T23:58:42Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:01:14Z",
           "homeLine": -0.75,
           "awayLine": 0.75
         },
         {
           "bookmaker": "BetOnline.ag",
-          "lastUpdate": "2026-12-06T23:50:38Z",
+          "lastUpdate": "2026-12-08T00:01:26Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:51:04Z",
+          "lastUpdate": "2026-12-08T00:00:56Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         }
@@ -1000,37 +814,37 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:15Z",
+          "lastUpdate": "2026-12-08T00:01:21Z",
           "homeLine": -1.25,
           "awayLine": 1.25
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:00:53Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:53Z",
+          "lastUpdate": "2026-12-08T00:01:16Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         },
         {
           "bookmaker": "BetOnline.ag",
-          "lastUpdate": "2026-12-06T23:51:18Z",
+          "lastUpdate": "2026-12-08T00:00:35Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "GTbets",
-          "lastUpdate": "2026-12-06T23:51:16Z",
+          "lastUpdate": "2026-12-08T00:01:12Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:24Z",
+          "lastUpdate": "2026-12-08T00:01:22Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         }
@@ -1050,49 +864,49 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:21Z",
+          "lastUpdate": "2026-12-08T00:01:29Z",
           "homeLine": 0.0,
           "awayLine": -0.0
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:00:46Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:48Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:55Z",
+          "lastUpdate": "2026-12-08T00:01:28Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:15Z",
+          "lastUpdate": "2026-12-08T00:01:34Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "BetOnline.ag",
-          "lastUpdate": "2026-12-06T23:50:29Z",
+          "lastUpdate": "2026-12-08T00:00:41Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "GTbets",
-          "lastUpdate": "2026-12-06T23:51:02Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:34Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         }
@@ -1112,49 +926,49 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:03Z",
+          "lastUpdate": "2026-12-08T00:01:13Z",
           "homeLine": -1.25,
           "awayLine": 1.25
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:19Z",
+          "lastUpdate": "2026-12-08T00:00:49Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:51Z",
+          "lastUpdate": "2026-12-07T23:59:55Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:22Z",
+          "lastUpdate": "2026-12-08T00:00:42Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:01:22Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         },
         {
           "bookmaker": "BetOnline.ag",
-          "lastUpdate": "2026-12-06T23:50:51Z",
+          "lastUpdate": "2026-12-08T00:01:22Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         },
         {
           "bookmaker": "GTbets",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:00:41Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:51:03Z",
+          "lastUpdate": "2026-12-08T00:01:14Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         }
@@ -1174,37 +988,37 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:01:24Z",
           "homeLine": 2.25,
           "awayLine": -2.25
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:26Z",
+          "lastUpdate": "2026-12-08T00:01:02Z",
           "homeLine": 2.5,
           "awayLine": -2.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:41Z",
+          "lastUpdate": "2026-12-07T23:58:42Z",
           "homeLine": 2.5,
           "awayLine": -2.5
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:01:14Z",
           "homeLine": 2.25,
           "awayLine": -2.25
         },
         {
           "bookmaker": "BetOnline.ag",
-          "lastUpdate": "2026-12-06T23:50:38Z",
+          "lastUpdate": "2026-12-08T00:01:26Z",
           "homeLine": 2.5,
           "awayLine": -2.5
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:51:04Z",
+          "lastUpdate": "2026-12-08T00:00:56Z",
           "homeLine": 2.5,
           "awayLine": -2.5
         }
@@ -1224,43 +1038,43 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:01:25Z",
           "homeLine": 0.25,
           "awayLine": -0.25
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:00:51Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:22Z",
+          "lastUpdate": "2026-12-08T00:00:43Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:01:25Z",
           "homeLine": 0.25,
           "awayLine": -0.25
         },
         {
           "bookmaker": "BetOnline.ag",
-          "lastUpdate": "2026-12-06T23:50:31Z",
+          "lastUpdate": "2026-12-07T23:58:36Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "GTbets",
-          "lastUpdate": "2026-12-06T23:50:26Z",
+          "lastUpdate": "2026-12-08T00:00:40Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:55Z",
+          "lastUpdate": "2026-12-08T00:01:29Z",
           "homeLine": 1.0,
           "awayLine": -1.0
         }
@@ -1280,49 +1094,49 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:21Z",
+          "lastUpdate": "2026-12-08T00:01:29Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:00:46Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:48Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:55Z",
+          "lastUpdate": "2026-12-08T00:01:28Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:15Z",
+          "lastUpdate": "2026-12-08T00:01:34Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         },
         {
           "bookmaker": "GTbets",
-          "lastUpdate": "2026-12-06T23:51:02Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         },
         {
           "bookmaker": "BetOnline.ag",
-          "lastUpdate": "2026-12-06T23:50:29Z",
+          "lastUpdate": "2026-12-08T00:00:41Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:34Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         }
@@ -1342,37 +1156,37 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:15Z",
+          "lastUpdate": "2026-12-08T00:01:21Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:00:53Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:53Z",
+          "lastUpdate": "2026-12-08T00:01:16Z",
           "homeLine": 1.0,
           "awayLine": -1.0
         },
         {
           "bookmaker": "GTbets",
-          "lastUpdate": "2026-12-06T23:51:16Z",
+          "lastUpdate": "2026-12-08T00:01:12Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:24Z",
+          "lastUpdate": "2026-12-08T00:01:22Z",
           "homeLine": 1.0,
           "awayLine": -1.0
         },
         {
           "bookmaker": "BetOnline.ag",
-          "lastUpdate": "2026-12-06T23:51:18Z",
+          "lastUpdate": "2026-12-08T00:00:35Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         }
@@ -1392,37 +1206,37 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:15Z",
+          "lastUpdate": "2026-12-08T00:01:21Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:00:53Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:53Z",
+          "lastUpdate": "2026-12-08T00:01:16Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         },
         {
           "bookmaker": "GTbets",
-          "lastUpdate": "2026-12-06T23:51:16Z",
+          "lastUpdate": "2026-12-08T00:01:12Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:24Z",
+          "lastUpdate": "2026-12-08T00:01:22Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         },
         {
           "bookmaker": "BetOnline.ag",
-          "lastUpdate": "2026-12-06T23:51:18Z",
+          "lastUpdate": "2026-12-08T00:00:35Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         }
@@ -1442,37 +1256,37 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:15Z",
+          "lastUpdate": "2026-12-08T00:01:21Z",
           "homeLine": 0.0,
           "awayLine": -0.0
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:00:53Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:53Z",
+          "lastUpdate": "2026-12-08T00:01:16Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "GTbets",
-          "lastUpdate": "2026-12-06T23:51:16Z",
+          "lastUpdate": "2026-12-08T00:01:12Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:24Z",
+          "lastUpdate": "2026-12-08T00:01:22Z",
           "homeLine": 1.0,
           "awayLine": -1.0
         },
         {
           "bookmaker": "BetOnline.ag",
-          "lastUpdate": "2026-12-06T23:51:18Z",
+          "lastUpdate": "2026-12-08T00:00:35Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         }
@@ -1492,37 +1306,37 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:15Z",
+          "lastUpdate": "2026-12-08T00:01:21Z",
           "homeLine": 0.0,
           "awayLine": -0.0
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:00:53Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:53Z",
+          "lastUpdate": "2026-12-08T00:01:16Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "GTbets",
-          "lastUpdate": "2026-12-06T23:51:16Z",
+          "lastUpdate": "2026-12-08T00:01:12Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:24Z",
+          "lastUpdate": "2026-12-08T00:01:22Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         },
         {
           "bookmaker": "BetOnline.ag",
-          "lastUpdate": "2026-12-06T23:51:18Z",
+          "lastUpdate": "2026-12-08T00:00:35Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         }
@@ -1542,37 +1356,37 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:01:24Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:26Z",
+          "lastUpdate": "2026-12-08T00:01:02Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:41Z",
+          "lastUpdate": "2026-12-07T23:58:42Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:01:14Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "BetOnline.ag",
-          "lastUpdate": "2026-12-06T23:50:38Z",
+          "lastUpdate": "2026-12-08T00:01:26Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:51:04Z",
+          "lastUpdate": "2026-12-08T00:00:56Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         }
@@ -1592,43 +1406,55 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:21Z",
-          "homeLine": 0.25,
-          "awayLine": -0.25
+          "lastUpdate": "2026-12-08T00:01:29Z",
+          "homeLine": 0.5,
+          "awayLine": -0.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:00:46Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:48Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:55Z",
+          "lastUpdate": "2026-12-08T00:01:28Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:15Z",
-          "homeLine": 0.25,
-          "awayLine": -0.25
+          "lastUpdate": "2026-12-08T00:01:34Z",
+          "homeLine": 0.5,
+          "awayLine": -0.5
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:34Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
           "homeLine": 1.0,
           "awayLine": -1.0
+        },
+        {
+          "bookmaker": "GTbets",
+          "lastUpdate": "2026-12-08T00:01:19Z",
+          "homeLine": 0.5,
+          "awayLine": -0.5
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "lastUpdate": "2026-12-08T00:00:41Z",
+          "homeLine": 0.5,
+          "awayLine": -0.5
         }
       ],
-      "referenceHomeLine": 0.25,
-      "referenceAwayLine": -0.25
+      "referenceHomeLine": 0.5,
+      "referenceAwayLine": -0.5
     },
     {
       "id": "6bcb14fbbc5d27f1c5554eacb02fb46e",
@@ -1642,31 +1468,37 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:01:24Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:26Z",
+          "lastUpdate": "2026-12-08T00:01:02Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:41Z",
+          "lastUpdate": "2026-12-07T23:58:42Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:01:14Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:51:04Z",
+          "lastUpdate": "2026-12-08T00:00:56Z",
+          "homeLine": -1.5,
+          "awayLine": 1.5
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "lastUpdate": "2026-12-08T00:01:26Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         }
@@ -1686,37 +1518,49 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:03Z",
+          "lastUpdate": "2026-12-08T00:01:13Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:19Z",
+          "lastUpdate": "2026-12-08T00:00:49Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:51Z",
+          "lastUpdate": "2026-12-07T23:59:55Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:22Z",
+          "lastUpdate": "2026-12-08T00:00:42Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:51:03Z",
+          "lastUpdate": "2026-12-08T00:01:14Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:01:22Z",
+          "homeLine": -1.0,
+          "awayLine": 1.0
+        },
+        {
+          "bookmaker": "GTbets",
+          "lastUpdate": "2026-12-08T00:00:41Z",
+          "homeLine": -0.5,
+          "awayLine": 0.5
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "lastUpdate": "2026-12-08T00:01:22Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         }
@@ -1736,39 +1580,51 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:03Z",
+          "lastUpdate": "2026-12-08T00:01:13Z",
           "homeLine": -0.75,
           "awayLine": 0.75
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:19Z",
+          "lastUpdate": "2026-12-08T00:00:49Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:51Z",
+          "lastUpdate": "2026-12-07T23:59:55Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:22Z",
+          "lastUpdate": "2026-12-08T00:00:42Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:51:03Z",
+          "lastUpdate": "2026-12-08T00:01:14Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:01:22Z",
           "homeLine": -0.75,
           "awayLine": 0.75
+        },
+        {
+          "bookmaker": "GTbets",
+          "lastUpdate": "2026-12-08T00:00:41Z",
+          "homeLine": -0.5,
+          "awayLine": 0.5
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "lastUpdate": "2026-12-08T00:01:22Z",
+          "homeLine": -1.0,
+          "awayLine": 1.0
         }
       ],
       "referenceHomeLine": -1.0,
@@ -1786,39 +1642,51 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:03Z",
+          "lastUpdate": "2026-12-08T00:01:13Z",
           "homeLine": 0.25,
           "awayLine": -0.25
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:19Z",
+          "lastUpdate": "2026-12-08T00:00:49Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:51Z",
+          "lastUpdate": "2026-12-07T23:59:55Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:22Z",
+          "lastUpdate": "2026-12-08T00:00:42Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:51:03Z",
+          "lastUpdate": "2026-12-08T00:01:14Z",
           "homeLine": 1.0,
           "awayLine": -1.0
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:01:22Z",
           "homeLine": 0.25,
           "awayLine": -0.25
+        },
+        {
+          "bookmaker": "GTbets",
+          "lastUpdate": "2026-12-08T00:00:41Z",
+          "homeLine": 0.5,
+          "awayLine": -0.5
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "lastUpdate": "2026-12-08T00:01:22Z",
+          "homeLine": 0.0,
+          "awayLine": 0.0
         }
       ],
       "referenceHomeLine": 0.25,
@@ -1836,31 +1704,43 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:21Z",
+          "lastUpdate": "2026-12-08T00:01:29Z",
           "homeLine": -1.75,
           "awayLine": 1.75
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:00:46Z",
           "homeLine": -2.0,
           "awayLine": 2.0
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:48Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:15Z",
+          "lastUpdate": "2026-12-08T00:01:34Z",
           "homeLine": -2.0,
           "awayLine": 2.0
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:34Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
+          "homeLine": -2.0,
+          "awayLine": 2.0
+        },
+        {
+          "bookmaker": "GTbets",
+          "lastUpdate": "2026-12-08T00:01:19Z",
+          "homeLine": -1.5,
+          "awayLine": 1.5
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "lastUpdate": "2026-12-08T00:00:41Z",
           "homeLine": -2.0,
           "awayLine": 2.0
         }
@@ -1880,27 +1760,39 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:15Z",
+          "lastUpdate": "2026-12-08T00:01:21Z",
           "homeLine": 0.25,
           "awayLine": -0.25
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:00:53Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:53Z",
+          "lastUpdate": "2026-12-08T00:01:16Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:24Z",
+          "lastUpdate": "2026-12-08T00:01:22Z",
           "homeLine": 1.0,
           "awayLine": -1.0
+        },
+        {
+          "bookmaker": "GTbets",
+          "lastUpdate": "2026-12-08T00:01:12Z",
+          "homeLine": 0.5,
+          "awayLine": -0.5
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "lastUpdate": "2026-12-08T00:00:35Z",
+          "homeLine": 0.0,
+          "awayLine": 0.0
         }
       ],
       "referenceHomeLine": 0.0,
@@ -1918,31 +1810,43 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:01:25Z",
           "homeLine": 0.0,
           "awayLine": -0.0
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:00:51Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:22Z",
+          "lastUpdate": "2026-12-08T00:00:43Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:55Z",
+          "lastUpdate": "2026-12-08T00:01:29Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:01:25Z",
+          "homeLine": 0.0,
+          "awayLine": 0.0
+        },
+        {
+          "bookmaker": "GTbets",
+          "lastUpdate": "2026-12-08T00:00:40Z",
+          "homeLine": -0.5,
+          "awayLine": 0.5
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "lastUpdate": "2026-12-07T23:58:36Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         }
@@ -1962,33 +1866,39 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:01:24Z",
           "homeLine": 0.25,
           "awayLine": -0.25
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:26Z",
+          "lastUpdate": "2026-12-08T00:01:02Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:41Z",
+          "lastUpdate": "2026-12-07T23:58:42Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:01:14Z",
           "homeLine": 0.25,
           "awayLine": -0.25
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:51:04Z",
+          "lastUpdate": "2026-12-08T00:00:56Z",
           "homeLine": 1.0,
           "awayLine": -1.0
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "lastUpdate": "2026-12-08T00:01:26Z",
+          "homeLine": 0.5,
+          "awayLine": -0.5
         }
       ],
       "referenceHomeLine": 0.25,
@@ -2006,27 +1916,39 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:15Z",
+          "lastUpdate": "2026-12-08T00:01:21Z",
           "homeLine": 0.0,
           "awayLine": -0.0
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:00:53Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:53Z",
+          "lastUpdate": "2026-12-08T00:01:16Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:24Z",
+          "lastUpdate": "2026-12-08T00:01:22Z",
           "homeLine": -1.0,
           "awayLine": 1.0
+        },
+        {
+          "bookmaker": "GTbets",
+          "lastUpdate": "2026-12-08T00:01:12Z",
+          "homeLine": -0.5,
+          "awayLine": 0.5
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "lastUpdate": "2026-12-08T00:00:35Z",
+          "homeLine": 0.0,
+          "awayLine": 0.0
         }
       ],
       "referenceHomeLine": 0.0,
@@ -2044,37 +1966,49 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:03Z",
+          "lastUpdate": "2026-12-08T00:01:13Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:19Z",
+          "lastUpdate": "2026-12-08T00:00:49Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:51Z",
+          "lastUpdate": "2026-12-07T23:59:55Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:22Z",
+          "lastUpdate": "2026-12-08T00:00:42Z",
           "homeLine": 1.0,
           "awayLine": -1.0
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:51:03Z",
+          "lastUpdate": "2026-12-08T00:01:14Z",
           "homeLine": 1.0,
           "awayLine": -1.0
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:01:22Z",
+          "homeLine": 0.5,
+          "awayLine": -0.5
+        },
+        {
+          "bookmaker": "GTbets",
+          "lastUpdate": "2026-12-08T00:00:41Z",
+          "homeLine": 0.5,
+          "awayLine": -0.5
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "lastUpdate": "2026-12-08T00:01:22Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         }
@@ -2094,33 +2028,45 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:01:25Z",
           "homeLine": 1.25,
           "awayLine": -1.25
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:00:51Z",
           "homeLine": 1.5,
           "awayLine": -1.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:22Z",
+          "lastUpdate": "2026-12-08T00:00:43Z",
           "homeLine": 1.0,
           "awayLine": -1.0
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:55Z",
+          "lastUpdate": "2026-12-08T00:01:29Z",
           "homeLine": 1.0,
           "awayLine": -1.0
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:01:25Z",
           "homeLine": 1.25,
           "awayLine": -1.25
+        },
+        {
+          "bookmaker": "GTbets",
+          "lastUpdate": "2026-12-08T00:00:40Z",
+          "homeLine": 1.5,
+          "awayLine": -1.5
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "lastUpdate": "2026-12-07T23:58:36Z",
+          "homeLine": 1.0,
+          "awayLine": -1.0
         }
       ],
       "referenceHomeLine": 1.25,
@@ -2138,39 +2084,51 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:21Z",
+          "lastUpdate": "2026-12-08T00:01:29Z",
           "homeLine": 0.75,
           "awayLine": -0.75
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:00:46Z",
           "homeLine": 1.0,
           "awayLine": -1.0
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:48Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
           "homeLine": 1.5,
           "awayLine": -1.5
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:55Z",
+          "lastUpdate": "2026-12-08T00:01:28Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:15Z",
+          "lastUpdate": "2026-12-08T00:01:34Z",
           "homeLine": 0.75,
           "awayLine": -0.75
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:34Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
           "homeLine": 1.0,
           "awayLine": -1.0
+        },
+        {
+          "bookmaker": "GTbets",
+          "lastUpdate": "2026-12-08T00:01:19Z",
+          "homeLine": 0.5,
+          "awayLine": -0.5
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "lastUpdate": "2026-12-08T00:00:41Z",
+          "homeLine": 0.5,
+          "awayLine": -0.5
         }
       ],
       "referenceHomeLine": 0.75,
@@ -2188,31 +2146,37 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:01:24Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:26Z",
+          "lastUpdate": "2026-12-08T00:01:02Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:41Z",
+          "lastUpdate": "2026-12-07T23:58:42Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:01:14Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:51:04Z",
+          "lastUpdate": "2026-12-08T00:00:56Z",
+          "homeLine": -1.0,
+          "awayLine": 1.0
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "lastUpdate": "2026-12-08T00:01:26Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         }
@@ -2232,31 +2196,43 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:01:25Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:00:51Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:22Z",
+          "lastUpdate": "2026-12-08T00:00:43Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:55Z",
+          "lastUpdate": "2026-12-08T00:01:29Z",
           "homeLine": 1.0,
           "awayLine": -1.0
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:01:25Z",
+          "homeLine": 0.5,
+          "awayLine": -0.5
+        },
+        {
+          "bookmaker": "GTbets",
+          "lastUpdate": "2026-12-08T00:00:40Z",
+          "homeLine": 0.5,
+          "awayLine": -0.5
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "lastUpdate": "2026-12-07T23:58:36Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         }
@@ -2276,43 +2252,55 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:03Z",
+          "lastUpdate": "2026-12-08T00:01:13Z",
           "homeLine": 0.25,
           "awayLine": -0.25
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:19Z",
+          "lastUpdate": "2026-12-08T00:00:49Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:51Z",
+          "lastUpdate": "2026-12-07T23:59:55Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:22Z",
+          "lastUpdate": "2026-12-08T00:00:42Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:51:03Z",
+          "lastUpdate": "2026-12-08T00:01:14Z",
           "homeLine": 1.0,
           "awayLine": -1.0
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:17Z",
-          "homeLine": 0.25,
-          "awayLine": -0.25
+          "lastUpdate": "2026-12-08T00:01:22Z",
+          "homeLine": 0.5,
+          "awayLine": -0.5
+        },
+        {
+          "bookmaker": "GTbets",
+          "lastUpdate": "2026-12-08T00:00:41Z",
+          "homeLine": 0.5,
+          "awayLine": -0.5
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "lastUpdate": "2026-12-08T00:01:22Z",
+          "homeLine": 0.5,
+          "awayLine": -0.5
         }
       ],
-      "referenceHomeLine": 0.25,
-      "referenceAwayLine": -0.25
+      "referenceHomeLine": 0.5,
+      "referenceAwayLine": -0.5
     },
     {
       "id": "39dfae8b536841370e74bd5579c9808b",
@@ -2326,39 +2314,51 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:21Z",
+          "lastUpdate": "2026-12-08T00:01:29Z",
           "homeLine": -0.25,
           "awayLine": 0.25
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:00:46Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:48Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:55Z",
+          "lastUpdate": "2026-12-08T00:01:28Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:15Z",
+          "lastUpdate": "2026-12-08T00:01:34Z",
           "homeLine": -0.25,
           "awayLine": 0.25
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:34Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
           "homeLine": -1.0,
           "awayLine": 1.0
+        },
+        {
+          "bookmaker": "GTbets",
+          "lastUpdate": "2026-12-08T00:01:19Z",
+          "homeLine": -0.5,
+          "awayLine": 0.5
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "lastUpdate": "2026-12-08T00:00:41Z",
+          "homeLine": 0.0,
+          "awayLine": 0.0
         }
       ],
       "referenceHomeLine": -0.25,
@@ -2376,31 +2376,43 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:15Z",
+          "lastUpdate": "2026-12-08T00:01:21Z",
           "homeLine": -0.25,
           "awayLine": 0.25
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:00:53Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:53Z",
+          "lastUpdate": "2026-12-08T00:01:16Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:24Z",
+          "lastUpdate": "2026-12-08T00:01:22Z",
           "homeLine": -1.0,
           "awayLine": 1.0
+        },
+        {
+          "bookmaker": "GTbets",
+          "lastUpdate": "2026-12-08T00:01:12Z",
+          "homeLine": -0.5,
+          "awayLine": 0.5
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "lastUpdate": "2026-12-08T00:00:35Z",
+          "homeLine": -0.5,
+          "awayLine": 0.5
         }
       ],
-      "referenceHomeLine": -0.25,
-      "referenceAwayLine": 0.25
+      "referenceHomeLine": -0.5,
+      "referenceAwayLine": 0.5
     },
     {
       "id": "b0e098cb07f4916a905fbc0863b15492",
@@ -2414,33 +2426,39 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:01:24Z",
           "homeLine": -2.25,
           "awayLine": 2.25
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:26Z",
+          "lastUpdate": "2026-12-08T00:01:02Z",
           "homeLine": -2.5,
           "awayLine": 2.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:41Z",
+          "lastUpdate": "2026-12-07T23:58:42Z",
           "homeLine": -2.5,
           "awayLine": 2.5
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:51:04Z",
+          "lastUpdate": "2026-12-08T00:00:56Z",
           "homeLine": -2.5,
           "awayLine": 2.5
         },
         {
           "bookmaker": "Matchbook",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:01:14Z",
           "homeLine": -2.25,
           "awayLine": 2.25
+        },
+        {
+          "bookmaker": "BetOnline.ag",
+          "lastUpdate": "2026-12-08T00:01:26Z",
+          "homeLine": -2.5,
+          "awayLine": 2.5
         }
       ],
       "referenceHomeLine": -2.5,
@@ -2458,37 +2476,43 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:21Z",
+          "lastUpdate": "2026-12-08T00:01:29Z",
           "homeLine": -0.75,
           "awayLine": 0.75
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:00:46Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:48Z",
-          "homeLine": -1.5,
-          "awayLine": 1.5
+          "lastUpdate": "2026-12-08T00:01:19Z",
+          "homeLine": 0.0,
+          "awayLine": 0.0
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:55Z",
+          "lastUpdate": "2026-12-08T00:01:28Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:34Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
           "homeLine": -1.0,
           "awayLine": 1.0
+        },
+        {
+          "bookmaker": "Matchbook",
+          "lastUpdate": "2026-12-08T00:01:34Z",
+          "homeLine": -0.5,
+          "awayLine": 0.5
         }
       ],
-      "referenceHomeLine": -1.0,
-      "referenceAwayLine": 1.0
+      "referenceHomeLine": -0.75,
+      "referenceAwayLine": 0.75
     },
     {
       "id": "69e8360e54f526b39c6a48eb5082592d",
@@ -2502,33 +2526,39 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:21Z",
+          "lastUpdate": "2026-12-08T00:01:29Z",
           "homeLine": -1.25,
           "awayLine": 1.25
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:00:46Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:48Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:55Z",
+          "lastUpdate": "2026-12-08T00:01:28Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:34Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
           "homeLine": -1.5,
           "awayLine": 1.5
+        },
+        {
+          "bookmaker": "Matchbook",
+          "lastUpdate": "2026-12-08T00:01:34Z",
+          "homeLine": -1.25,
+          "awayLine": 1.25
         }
       ],
       "referenceHomeLine": -1.5,
@@ -2546,37 +2576,43 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:03Z",
+          "lastUpdate": "2026-12-08T00:01:13Z",
           "homeLine": 0.75,
           "awayLine": -0.75
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:19Z",
+          "lastUpdate": "2026-12-08T00:00:49Z",
           "homeLine": 1.5,
           "awayLine": -1.5
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:51Z",
+          "lastUpdate": "2026-12-07T23:59:55Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:22Z",
+          "lastUpdate": "2026-12-08T00:00:42Z",
           "homeLine": 1.0,
           "awayLine": -1.0
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:51:03Z",
+          "lastUpdate": "2026-12-08T00:01:14Z",
           "homeLine": 1.0,
           "awayLine": -1.0
+        },
+        {
+          "bookmaker": "Matchbook",
+          "lastUpdate": "2026-12-08T00:01:22Z",
+          "homeLine": 0.75,
+          "awayLine": -0.75
         }
       ],
-      "referenceHomeLine": 1.0,
-      "referenceAwayLine": -1.0
+      "referenceHomeLine": 0.75,
+      "referenceAwayLine": -0.75
     },
     {
       "id": "1d1a2c119065ac2e071edcbb245bed65",
@@ -2590,27 +2626,33 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:01:24Z",
           "homeLine": 0.0,
           "awayLine": -0.0
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:26Z",
+          "lastUpdate": "2026-12-08T00:01:02Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:41Z",
+          "lastUpdate": "2026-12-07T23:58:42Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:51:04Z",
+          "lastUpdate": "2026-12-08T00:00:56Z",
           "homeLine": -1.0,
           "awayLine": 1.0
+        },
+        {
+          "bookmaker": "Matchbook",
+          "lastUpdate": "2026-12-08T00:01:14Z",
+          "homeLine": 0.0,
+          "awayLine": 0.0
         }
       ],
       "referenceHomeLine": 0.0,
@@ -2627,38 +2669,32 @@
       "provider": "The Odds API",
       "bookmakers": [
         {
-          "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:34Z",
-          "homeLine": 1.0,
-          "awayLine": -1.0
-        },
-        {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:21Z",
+          "lastUpdate": "2026-12-08T00:01:29Z",
           "homeLine": 0.25,
           "awayLine": -0.25
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:48Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:55Z",
+          "lastUpdate": "2026-12-08T00:01:28Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:00:46Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         }
       ],
-      "referenceHomeLine": 0.25,
-      "referenceAwayLine": -0.25
+      "referenceHomeLine": 0.0,
+      "referenceAwayLine": -0.0
     },
     {
       "id": "026080c40e97796947786400a5843ec9",
@@ -2672,25 +2708,19 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:12Z",
-          "homeLine": -2.25,
-          "awayLine": 2.25
-        },
-        {
-          "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:55Z",
+          "lastUpdate": "2026-12-08T00:01:25Z",
           "homeLine": -2.0,
           "awayLine": 2.0
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:12Z",
-          "homeLine": -2.5,
-          "awayLine": 2.5
+          "lastUpdate": "2026-12-08T00:00:51Z",
+          "homeLine": -1.5,
+          "awayLine": 1.5
         }
       ],
-      "referenceHomeLine": -2.25,
-      "referenceAwayLine": 2.25
+      "referenceHomeLine": -2.0,
+      "referenceAwayLine": 2.0
     },
     {
       "id": "2d1953b6e59e78fc4fa48b33501f0ed4",
@@ -2703,26 +2733,20 @@
       "provider": "The Odds API",
       "bookmakers": [
         {
-          "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:34Z",
-          "homeLine": 1.5,
-          "awayLine": -1.5
-        },
-        {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:21Z",
+          "lastUpdate": "2026-12-08T00:01:29Z",
           "homeLine": 1.5,
           "awayLine": -1.5
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:48Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
           "homeLine": 1.5,
           "awayLine": -1.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:00:46Z",
           "homeLine": 1.5,
           "awayLine": -1.5
         }
@@ -2742,25 +2766,25 @@
       "bookmakers": [
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:22Z",
+          "lastUpdate": "2026-12-08T00:00:42Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:19Z",
+          "lastUpdate": "2026-12-08T00:00:49Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:51Z",
+          "lastUpdate": "2026-12-07T23:59:55Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         },
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:03Z",
+          "lastUpdate": "2026-12-08T00:01:13Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         }
@@ -2780,13 +2804,13 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:01:24Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:27Z",
+          "lastUpdate": "2026-12-08T00:01:02Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         }
@@ -2805,32 +2829,26 @@
       "provider": "The Odds API",
       "bookmakers": [
         {
-          "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:34Z",
-          "homeLine": -1.0,
-          "awayLine": 1.0
-        },
-        {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:21Z",
+          "lastUpdate": "2026-12-08T00:01:29Z",
           "homeLine": -0.75,
           "awayLine": 0.75
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:48Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:55Z",
+          "lastUpdate": "2026-12-08T00:01:28Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:00:46Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         }
@@ -2849,26 +2867,20 @@
       "provider": "The Odds API",
       "bookmakers": [
         {
-          "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:55Z",
-          "homeLine": -1.0,
-          "awayLine": 1.0
-        },
-        {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:01:25Z",
           "homeLine": -0.75,
           "awayLine": 0.75
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:00:51Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:22Z",
+          "lastUpdate": "2026-12-08T00:00:43Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         }
@@ -2887,32 +2899,26 @@
       "provider": "The Odds API",
       "bookmakers": [
         {
-          "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:55Z",
-          "homeLine": -1.0,
-          "awayLine": 1.0
-        },
-        {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:01:25Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:00:52Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:22Z",
+          "lastUpdate": "2026-12-08T00:00:43Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         }
       ],
-      "referenceHomeLine": -1.0,
-      "referenceAwayLine": 1.0
+      "referenceHomeLine": -0.5,
+      "referenceAwayLine": 0.5
     },
     {
       "id": "93366399c3dcfe51628430ae56bb543d",
@@ -2926,25 +2932,19 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:01:25Z",
           "homeLine": -1.25,
           "awayLine": 1.25
         },
         {
-          "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:55Z",
-          "homeLine": -1.0,
-          "awayLine": 1.0
-        },
-        {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:00:52Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:22Z",
+          "lastUpdate": "2026-12-08T00:00:43Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         }
@@ -2963,32 +2963,26 @@
       "provider": "The Odds API",
       "bookmakers": [
         {
-          "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:55Z",
-          "homeLine": -1.0,
-          "awayLine": 1.0
-        },
-        {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:12Z",
-          "homeLine": -0.25,
-          "awayLine": 0.25
+          "lastUpdate": "2026-12-08T00:01:25Z",
+          "homeLine": -0.5,
+          "awayLine": 0.5
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:00:52Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:50:22Z",
+          "lastUpdate": "2026-12-08T00:00:43Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         }
       ],
-      "referenceHomeLine": -0.25,
-      "referenceAwayLine": 0.25
+      "referenceHomeLine": 0.0,
+      "referenceAwayLine": -0.0
     },
     {
       "id": "f5e520d67f4c776f3b24ba967e835d4c",
@@ -3002,25 +2996,25 @@
       "bookmakers": [
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:22Z",
+          "lastUpdate": "2026-12-08T00:00:42Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:51Z",
+          "lastUpdate": "2026-12-07T23:59:55Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:19Z",
+          "lastUpdate": "2026-12-08T00:00:49Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:03Z",
+          "lastUpdate": "2026-12-08T00:01:13Z",
           "homeLine": -1.25,
           "awayLine": 1.25
         }
@@ -3040,25 +3034,25 @@
       "bookmakers": [
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:19Z",
+          "lastUpdate": "2026-12-08T00:00:49Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:22Z",
+          "lastUpdate": "2026-12-08T00:00:42Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:51Z",
+          "lastUpdate": "2026-12-07T23:59:55Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         },
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:03Z",
+          "lastUpdate": "2026-12-08T00:01:13Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         }
@@ -3078,31 +3072,31 @@
       "bookmakers": [
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:19Z",
-          "homeLine": -1.5,
-          "awayLine": 1.5
+          "lastUpdate": "2026-12-08T00:00:49Z",
+          "homeLine": -2.5,
+          "awayLine": 2.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:22Z",
+          "lastUpdate": "2026-12-08T00:00:42Z",
           "homeLine": -2.0,
           "awayLine": 2.0
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:51Z",
-          "homeLine": -1.5,
-          "awayLine": 1.5
+          "lastUpdate": "2026-12-07T23:59:55Z",
+          "homeLine": -2.5,
+          "awayLine": 2.5
         },
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:03Z",
+          "lastUpdate": "2026-12-08T00:01:13Z",
           "homeLine": -2.0,
           "awayLine": 2.0
         }
       ],
-      "referenceHomeLine": -2.0,
-      "referenceAwayLine": 2.0
+      "referenceHomeLine": -2.5,
+      "referenceAwayLine": 2.5
     },
     {
       "id": "3e1b08cd98612c721defb58a375b1920",
@@ -3116,13 +3110,13 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:01:24Z",
           "homeLine": -0.25,
           "awayLine": 0.25
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:27Z",
+          "lastUpdate": "2026-12-08T00:01:02Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         }
@@ -3141,32 +3135,26 @@
       "provider": "The Odds API",
       "bookmakers": [
         {
-          "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:34Z",
-          "homeLine": 1.0,
-          "awayLine": -1.0
-        },
-        {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:21Z",
+          "lastUpdate": "2026-12-08T00:01:29Z",
           "homeLine": 0.0,
           "awayLine": -0.0
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:48Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:55Z",
+          "lastUpdate": "2026-12-08T00:01:28Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:00:46Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         }
@@ -3186,25 +3174,25 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:03Z",
+          "lastUpdate": "2026-12-08T00:01:13Z",
           "homeLine": -0.75,
           "awayLine": 0.75
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:19Z",
+          "lastUpdate": "2026-12-08T00:00:49Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:22Z",
+          "lastUpdate": "2026-12-08T00:00:42Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:51Z",
+          "lastUpdate": "2026-12-07T23:59:55Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         }
@@ -3224,13 +3212,19 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:01:24Z",
           "homeLine": 0.0,
           "awayLine": -0.0
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:27Z",
+          "lastUpdate": "2026-12-08T00:01:02Z",
+          "homeLine": 0.0,
+          "awayLine": 0.0
+        },
+        {
+          "bookmaker": "Marathon Bet",
+          "lastUpdate": "2026-12-07T23:58:42Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         }
@@ -3249,26 +3243,26 @@
       "provider": "The Odds API",
       "bookmakers": [
         {
-          "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:55Z",
-          "homeLine": -1.0,
-          "awayLine": 1.0
-        },
-        {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:01:25Z",
           "homeLine": -0.25,
           "awayLine": 0.25
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:00:52Z",
+          "homeLine": 0.0,
+          "awayLine": 0.0
+        },
+        {
+          "bookmaker": "Marathon Bet",
+          "lastUpdate": "2026-12-08T00:00:43Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         }
       ],
-      "referenceHomeLine": -0.25,
-      "referenceAwayLine": 0.25
+      "referenceHomeLine": 0.0,
+      "referenceAwayLine": -0.0
     },
     {
       "id": "609b2e14389497dc5d19d823b8afba64",
@@ -3281,32 +3275,26 @@
       "provider": "The Odds API",
       "bookmakers": [
         {
-          "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:34Z",
-          "homeLine": -1.0,
-          "awayLine": 1.0
-        },
-        {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:21Z",
+          "lastUpdate": "2026-12-08T00:01:29Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:48Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:55Z",
+          "lastUpdate": "2026-12-08T00:01:28Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:00:46Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         }
@@ -3326,19 +3314,25 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:17Z",
-          "homeLine": -3.0,
-          "awayLine": 3.0
+          "lastUpdate": "2026-12-08T00:01:24Z",
+          "homeLine": -2.75,
+          "awayLine": 2.75
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:27Z",
+          "lastUpdate": "2026-12-08T00:01:02Z",
+          "homeLine": -2.5,
+          "awayLine": 2.5
+        },
+        {
+          "bookmaker": "Marathon Bet",
+          "lastUpdate": "2026-12-07T23:58:42Z",
           "homeLine": -2.5,
           "awayLine": 2.5
         }
       ],
-      "referenceHomeLine": -3.0,
-      "referenceAwayLine": 3.0
+      "referenceHomeLine": -2.5,
+      "referenceAwayLine": 2.5
     },
     {
       "id": "14c4687a6704cdfd2e1fbec6e1830d9d",
@@ -3352,31 +3346,25 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:21Z",
+          "lastUpdate": "2026-12-08T00:01:29Z",
           "homeLine": -0.25,
           "awayLine": 0.25
         },
         {
-          "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:34Z",
-          "homeLine": -1.0,
-          "awayLine": 1.0
-        },
-        {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:48Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:55Z",
+          "lastUpdate": "2026-12-08T00:01:28Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:00:46Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         }
@@ -3396,19 +3384,25 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:01:24Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:27Z",
+          "lastUpdate": "2026-12-08T00:01:02Z",
           "homeLine": -1.5,
           "awayLine": 1.5
+        },
+        {
+          "bookmaker": "Marathon Bet",
+          "lastUpdate": "2026-12-07T23:58:42Z",
+          "homeLine": -1.0,
+          "awayLine": 1.0
         }
       ],
-      "referenceHomeLine": -1.5,
-      "referenceAwayLine": 1.5
+      "referenceHomeLine": -1.0,
+      "referenceAwayLine": 1.0
     },
     {
       "id": "e659a79df5633ddadf312a6330fbc67b",
@@ -3422,25 +3416,25 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:03Z",
+          "lastUpdate": "2026-12-08T00:01:13Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:19Z",
+          "lastUpdate": "2026-12-08T00:00:49Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:22Z",
+          "lastUpdate": "2026-12-08T00:00:42Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:51Z",
+          "lastUpdate": "2026-12-07T23:59:55Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         }
@@ -3460,25 +3454,25 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:03Z",
+          "lastUpdate": "2026-12-08T00:01:13Z",
           "homeLine": -0.25,
           "awayLine": 0.25
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:19Z",
+          "lastUpdate": "2026-12-08T00:00:49Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:22Z",
+          "lastUpdate": "2026-12-08T00:00:42Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:51Z",
+          "lastUpdate": "2026-12-07T23:59:55Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         }
@@ -3498,19 +3492,19 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:03Z",
+          "lastUpdate": "2026-12-08T00:01:13Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:19Z",
+          "lastUpdate": "2026-12-08T00:00:49Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:51Z",
+          "lastUpdate": "2026-12-07T23:59:55Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         }
@@ -3530,31 +3524,25 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:21Z",
+          "lastUpdate": "2026-12-08T00:01:29Z",
           "homeLine": -0.25,
           "awayLine": 0.25
         },
         {
-          "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:34Z",
-          "homeLine": -1.0,
-          "awayLine": 1.0
-        },
-        {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:48Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:55Z",
+          "lastUpdate": "2026-12-08T00:01:28Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:00:46Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         }
@@ -3574,31 +3562,25 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:21Z",
+          "lastUpdate": "2026-12-08T00:01:29Z",
           "homeLine": -0.25,
           "awayLine": 0.25
         },
         {
-          "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:34Z",
-          "homeLine": -1.0,
-          "awayLine": 1.0
-        },
-        {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:48Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:55Z",
+          "lastUpdate": "2026-12-08T00:01:28Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:00:46Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         }
@@ -3617,20 +3599,14 @@
       "provider": "The Odds API",
       "bookmakers": [
         {
-          "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:55Z",
-          "homeLine": -1.0,
-          "awayLine": 1.0
-        },
-        {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:01:25Z",
           "homeLine": -0.25,
           "awayLine": 0.25
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:00:52Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         }
@@ -3650,19 +3626,25 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:01:24Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:27Z",
+          "lastUpdate": "2026-12-08T00:01:02Z",
           "homeLine": 0.0,
           "awayLine": 0.0
+        },
+        {
+          "bookmaker": "Marathon Bet",
+          "lastUpdate": "2026-12-07T23:58:42Z",
+          "homeLine": 1.0,
+          "awayLine": -1.0
         }
       ],
-      "referenceHomeLine": 0.0,
-      "referenceAwayLine": -0.0
+      "referenceHomeLine": 0.5,
+      "referenceAwayLine": -0.5
     },
     {
       "id": "62a071dd8ec7c330800083b0cec9f74c",
@@ -3676,25 +3658,25 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:03Z",
+          "lastUpdate": "2026-12-08T00:01:13Z",
           "homeLine": -1.25,
           "awayLine": 1.25
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:19Z",
+          "lastUpdate": "2026-12-08T00:00:49Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:22Z",
+          "lastUpdate": "2026-12-08T00:00:42Z",
           "homeLine": -1.0,
           "awayLine": 1.0
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:51Z",
+          "lastUpdate": "2026-12-07T23:59:55Z",
           "homeLine": -1.5,
           "awayLine": 1.5
         }
@@ -3713,26 +3695,20 @@
       "provider": "The Odds API",
       "bookmakers": [
         {
-          "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:55Z",
-          "homeLine": 1.0,
-          "awayLine": -1.0
-        },
-        {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:01:25Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:00:52Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         }
       ],
-      "referenceHomeLine": 0.5,
-      "referenceAwayLine": -0.5
+      "referenceHomeLine": 0.0,
+      "referenceAwayLine": -0.0
     },
     {
       "id": "2876473402d898662157c4c2fbf7a033",
@@ -3746,31 +3722,25 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:21Z",
+          "lastUpdate": "2026-12-08T00:01:29Z",
           "homeLine": -0.25,
           "awayLine": 0.25
         },
         {
-          "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:34Z",
-          "homeLine": -1.0,
-          "awayLine": 1.0
-        },
-        {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:48Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:55Z",
+          "lastUpdate": "2026-12-08T00:01:28Z",
           "homeLine": -0.5,
           "awayLine": 0.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:00:46Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         }
@@ -3790,19 +3760,25 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:01:24Z",
           "homeLine": -0.75,
           "awayLine": 0.75
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:27Z",
+          "lastUpdate": "2026-12-08T00:01:02Z",
           "homeLine": -1.5,
           "awayLine": 1.5
+        },
+        {
+          "bookmaker": "Marathon Bet",
+          "lastUpdate": "2026-12-07T23:58:42Z",
+          "homeLine": -1.0,
+          "awayLine": 1.0
         }
       ],
-      "referenceHomeLine": -1.5,
-      "referenceAwayLine": 1.5
+      "referenceHomeLine": -1.0,
+      "referenceAwayLine": 1.0
     },
     {
       "id": "e37452b3e3fadd50727efd890672c99b",
@@ -3816,19 +3792,25 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:01:24Z",
           "homeLine": -0.25,
           "awayLine": 0.25
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:27Z",
+          "lastUpdate": "2026-12-08T00:01:02Z",
+          "homeLine": 0.0,
+          "awayLine": 0.0
+        },
+        {
+          "bookmaker": "Marathon Bet",
+          "lastUpdate": "2026-12-07T23:58:42Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         }
       ],
-      "referenceHomeLine": -0.25,
-      "referenceAwayLine": 0.25
+      "referenceHomeLine": 0.0,
+      "referenceAwayLine": -0.0
     },
     {
       "id": "005d267794d4bac59dfb8b4e7231c828",
@@ -3841,20 +3823,14 @@
       "provider": "The Odds API",
       "bookmakers": [
         {
-          "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:55Z",
-          "homeLine": -1.0,
-          "awayLine": 1.0
-        },
-        {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:01:25Z",
           "homeLine": -0.25,
           "awayLine": 0.25
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:51:12Z",
+          "lastUpdate": "2026-12-08T00:00:52Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         }
@@ -3874,37 +3850,31 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:21Z",
+          "lastUpdate": "2026-12-08T00:01:29Z",
           "homeLine": 0.25,
           "awayLine": -0.25
         },
         {
-          "bookmaker": "Coolbet",
-          "lastUpdate": "2026-12-06T23:50:34Z",
-          "homeLine": 1.0,
-          "awayLine": -1.0
-        },
-        {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:48Z",
+          "lastUpdate": "2026-12-08T00:01:19Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         },
         {
           "bookmaker": "MyBookie.ag",
-          "lastUpdate": "2026-12-06T23:49:55Z",
+          "lastUpdate": "2026-12-08T00:01:28Z",
           "homeLine": 0.5,
           "awayLine": -0.5
         },
         {
           "bookmaker": "Marathon Bet",
-          "lastUpdate": "2026-12-06T23:51:11Z",
+          "lastUpdate": "2026-12-08T00:00:46Z",
           "homeLine": 0.0,
           "awayLine": 0.0
         }
       ],
-      "referenceHomeLine": 0.25,
-      "referenceAwayLine": -0.25
+      "referenceHomeLine": 0.0,
+      "referenceAwayLine": -0.0
     },
     {
       "id": "f39ad3b2d7ee539f8c661ce41b931a29",
@@ -3918,19 +3888,89 @@
       "bookmakers": [
         {
           "bookmaker": "Pinnacle",
-          "lastUpdate": "2026-12-06T23:51:17Z",
+          "lastUpdate": "2026-12-08T00:01:24Z",
           "homeLine": 1.5,
           "awayLine": -1.5
         },
         {
           "bookmaker": "1xBet",
-          "lastUpdate": "2026-12-06T23:50:27Z",
+          "lastUpdate": "2026-12-08T00:01:02Z",
+          "homeLine": 1.5,
+          "awayLine": -1.5
+        },
+        {
+          "bookmaker": "Marathon Bet",
+          "lastUpdate": "2026-12-07T23:58:42Z",
           "homeLine": 1.5,
           "awayLine": -1.5
         }
       ],
       "referenceHomeLine": 1.5,
       "referenceAwayLine": -1.5
+    },
+    {
+      "id": "99bda48fd8bed04e7157ac15a1b50a9a",
+      "leagueId": "PL",
+      "league": "Premier League",
+      "sportKey": "soccer_epl",
+      "homeTeam": "Chelsea",
+      "awayTeam": "Aston Villa",
+      "commenceTime": "2026-12-21T20:00:00Z",
+      "provider": "The Odds API",
+      "bookmakers": [
+        {
+          "bookmaker": "Pinnacle",
+          "lastUpdate": "2026-12-08T00:01:13Z",
+          "homeLine": -0.5,
+          "awayLine": 0.5
+        },
+        {
+          "bookmaker": "1xBet",
+          "lastUpdate": "2026-12-08T00:00:49Z",
+          "homeLine": 0.0,
+          "awayLine": 0.0
+        },
+        {
+          "bookmaker": "Marathon Bet",
+          "lastUpdate": "2026-12-08T00:00:42Z",
+          "homeLine": -1.0,
+          "awayLine": 1.0
+        },
+        {
+          "bookmaker": "MyBookie.ag",
+          "lastUpdate": "2026-12-07T23:59:55Z",
+          "homeLine": -0.5,
+          "awayLine": 0.5
+        }
+      ],
+      "referenceHomeLine": -0.5,
+      "referenceAwayLine": 0.5
+    },
+    {
+      "id": "757d17128db67ba3b3eb351149229ff8",
+      "leagueId": "PD",
+      "league": "La Liga",
+      "sportKey": "soccer_spain_la_liga",
+      "homeTeam": "Athletic Bilbao",
+      "awayTeam": "Real Betis",
+      "commenceTime": "2026-12-21T20:00:00Z",
+      "provider": "The Odds API",
+      "bookmakers": [
+        {
+          "bookmaker": "Pinnacle",
+          "lastUpdate": "2026-12-08T00:01:24Z",
+          "homeLine": -0.5,
+          "awayLine": 0.5
+        },
+        {
+          "bookmaker": "1xBet",
+          "lastUpdate": "2026-12-08T00:01:02Z",
+          "homeLine": 0.0,
+          "awayLine": 0.0
+        }
+      ],
+      "referenceHomeLine": -0.5,
+      "referenceAwayLine": 0.5
     }
   ]
 }
