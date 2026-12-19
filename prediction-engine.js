@@ -11,6 +11,29 @@
     if (!Number.isFinite(s) || s <= 0) return [1/3, 1/3, 1/3];
     return p.map(x => x / s);
   }
+  function assessConfidence(probabilities, components, dataQuality=0.72) {
+    const vectors = [components?.elo, components?.poisson, components?.context].filter(v=>Array.isArray(v)&&v.length===3);
+    const top = v => v.indexOf(Math.max(...v));
+    const picks = vectors.map(top);
+    let agreement = 0.35;
+    if (picks.length >= 2) {
+      const counts = [0,1,2].map(i=>picks.filter(x=>x===i).length);
+      const maxCount = Math.max(...counts);
+      agreement = maxCount===3 ? 1 : (maxCount===2 ? 0.68 : 0.35);
+    }
+    const sorted = [...probabilities].sort((a,b)=>b-a);
+    const margin = Math.max(0, (sorted[0]||0)-(sorted[1]||0));
+    const separation = clamp(margin/28,0,1);
+    const quality = clamp(dataQuality,0,1);
+    const score = Math.round(40*agreement + 35*separation + 25*quality);
+    const confidence = score >= 78 ? "high" : (score >= 55 ? "medium" : "low");
+    const reasons = [
+      "ความเห็นตรงกันของโมเดลย่อย: "+(agreement>=0.99?"สูง":agreement>=0.6?"ปานกลาง":"ต่ำ"),
+      "ช่องว่างระหว่างผลอันดับ 1 และ 2: "+margin.toFixed(1)+" จุดเปอร์เซ็นต์",
+      "คุณภาพข้อมูลที่ใช้: "+Math.round(quality*100)+"%"
+    ];
+    return {confidence,confidenceScore:score,confidenceReasons:reasons};
+  }
   function poisson(k, lambda) {
     if (k === 0) return Math.exp(-lambda);
     let v = Math.exp(-lambda);
@@ -69,7 +92,7 @@
       {label:"ค่าเฉลี่ยเกมรุกทีมเยือน",detail:v.awayGF.toFixed(2)+" ประตู/นัด",weight:Math.abs(v.awayGF-v.leagueGoals)},
       {label:"ค่าเฉลี่ยเกมรับเจ้าบ้าน",detail:v.homeGA.toFixed(2)+" เสีย/นัด",weight:Math.abs(v.homeGA-v.leagueGoals)}
     ].sort((a,b)=>b.weight-a.weight).slice(0,5);
-    return {ok:true,probabilities:probs,expectedGoals:{home:lambdaHome,away:lambdaAway},confidence,missingData:["form_window_not_configured","player_availability","verified_context"],componentProbabilities:{elo:elo.map(x=>x*100),poisson:poi.map(x=>x*100),context:context.map(x=>x*100)},factors,weights:{elo:.35,poisson:.50,context:.15},modelVersion:"1.0.0"};
+    return {ok:true,probabilities:probs,expectedGoals:{home:lambdaHome,away:lambdaAway},...confidenceMeta,missingData:["form_window_not_configured","player_availability","verified_context"],componentProbabilities:{elo:elo.map(x=>x*100),poisson:poi.map(x=>x*100),context:context.map(x=>x*100)},factors,weights:{elo:.35,poisson:.50,context:.15},modelVersion:"1.0.0"};
   }
 
   const J1_2026 = {
@@ -118,12 +141,12 @@
     const residual=Math.round((1000-probs.reduce((s,x)=>s+Math.round(x*10),0))/10*10)/10;
     probs[probs.indexOf(Math.max(...probs))]=Math.round((Math.max(...probs)+residual)*10)/10;
     const formFactor="ฟอร์ม 5 นัด: "+h.form+" / "+a.form;
-    return {...base,probabilities:probs,componentProbabilities:{...base.componentProbabilities,context:context.map(x=>x*100)},factors:[
+    const confidenceMeta=assessConfidence(probs,{elo:elo.map(x=>x*100),poisson:poi.map(x=>x*100),context:context.map(x=>x*100)},0.72);\n    return {...base,probabilities:probs,...confidenceMeta,componentProbabilities:{...base.componentProbabilities,context:context.map(x=>x*100)},factors:[
       {label:"อันดับและผลงานฤดูกาล",detail:"คะแนน/เกม "+((h.w*3+h.d)/h.p).toFixed(2)+" vs "+((a.w*3+a.d)/a.p).toFixed(2)},
       {label:"ฟอร์ม 5 นัดล่าสุด",detail:formFactor},
       ...base.factors.slice(0,3)
-    ],source:"J.LEAGUE official standings (16 Dec 2026) + J League Scout team news (17 Dec 2026)",confidence:"low",modelVersion:"1.0.1",inputs:{homeElo:eloH,awayElo:eloA,homeGF:h.gf/h.p,homeGA:h.ga/h.p,awayGF:a.gf/a.p,awayGA:a.ga/a.p,leagueGoals},dataQuality:"season + last-five form; no live player tracking"};
+    ],source:"J.LEAGUE official standings (16 Dec 2026) + J League Scout team news (17 Dec 2026)",modelVersion:"1.0.2",inputs:{homeElo:eloH,awayElo:eloA,homeGF:h.gf/h.p,homeGA:h.ga/h.p,awayGF:a.gf/a.p,awayGA:a.ga/a.p,leagueGoals},dataQuality:"season + last-five form; no live player tracking"};
   }
-  root.FTPredictionEngine = {calculate,predictJ1Fixture,version:"1.0.1"};
+  root.FTPredictionEngine = {calculate,predictJ1Fixture,assessConfidence,version:"1.0.2"};
 
 })(window);
