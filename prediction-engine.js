@@ -125,5 +125,5 @@
     ],source:"J.LEAGUE official standings (16 Dec 2026) + J League Scout team news (17 Dec 2026)",confidence:"low",modelVersion:"1.0.1",inputs:{homeElo:eloH,awayElo:eloA,homeGF:h.gf/h.p,homeGA:h.ga/h.p,awayGF:a.gf/a.p,awayGA:a.ga/a.p,leagueGoals},dataQuality:"season + last-five form; no live player tracking"};
   }
   root.FTPredictionEngine = {calculate,predictJ1Fixture,version:"1.0.1"};
-\n  root.FTPredictionEngine = {calculate,version:"1.0.0"};
+
 })(window);
