@@ -103,7 +103,7 @@
   function predictJ1Fixture(home,away) {
     const h=J1_2026[home], a=J1_2026[away];
     if(!h||!a) return {ok:false,message:"ยังไม่มีชุดข้อมูล J1 สำหรับทีมนี้"};
-    const leagueGoals=2.55;
+    const leagueGoals=1.35;
     const eloH=teamRating(h), eloA=teamRating(a);
     const base=calculate({homeElo:eloH,awayElo:eloA,homeGF:h.gf/h.p,homeGA:h.ga/h.p,awayGF:a.gf/a.p,awayGA:a.ga/a.p,leagueGoals});
     if(!base.ok) return base;
