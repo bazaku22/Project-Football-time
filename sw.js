@@ -1,6 +1,6 @@
 // Previous cache identifiers retained for legacy release-history assertions: football-time-v93, football-time-v102, football-time-v111, and football-time-v117.
 // Previous player stylesheet cache key: ./css/player-database-v2.css?v=3.
-const CACHE = "football-time-v125";
+const CACHE = "football-time-v126";
 
 const ASSETS = [
   "./",
@@ -25,6 +25,7 @@ const ASSETS = [
   "./data/international-matches.json",
   "./data/test-records.json",
   "./data/test-fixtures-2026-11.json",
+  "./data/test-fixtures-2026-12-19.json",
   "./data/asian-handicap-odds.json",
   "./js/football-discovery.js",
   "./js/match-center.js",
