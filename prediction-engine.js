@@ -92,7 +92,7 @@
       {label:"ค่าเฉลี่ยเกมรุกทีมเยือน",detail:v.awayGF.toFixed(2)+" ประตู/นัด",weight:Math.abs(v.awayGF-v.leagueGoals)},
       {label:"ค่าเฉลี่ยเกมรับเจ้าบ้าน",detail:v.homeGA.toFixed(2)+" เสีย/นัด",weight:Math.abs(v.homeGA-v.leagueGoals)}
     ].sort((a,b)=>b.weight-a.weight).slice(0,5);
-    return {ok:true,probabilities:probs,expectedGoals:{home:lambdaHome,away:lambdaAway},...confidenceMeta,missingData:["form_window_not_configured","player_availability","verified_context"],componentProbabilities:{elo:elo.map(x=>x*100),poisson:poi.map(x=>x*100),context:context.map(x=>x*100)},factors,weights:{elo:.35,poisson:.50,context:.15},modelVersion:"1.0.0"};
+    return {ok:true,probabilities:probs,expectedGoals:{home:lambdaHome,away:lambdaAway},...confidenceMeta,missingData:["form_window_not_configured","player_availability","verified_context"],componentProbabilities:{elo:elo.map(x=>x*100),poisson:poi.map(x=>x*100),context:context.map(x=>x*100)},factors,weights:{elo:.35,poisson:.50,context:.15},modelVersion:"1.0.2"};
   }
 
   const J1_2026 = {
@@ -141,7 +141,8 @@
     const residual=Math.round((1000-probs.reduce((s,x)=>s+Math.round(x*10),0))/10*10)/10;
     probs[probs.indexOf(Math.max(...probs))]=Math.round((Math.max(...probs)+residual)*10)/10;
     const formFactor="ฟอร์ม 5 นัด: "+h.form+" / "+a.form;
-    const confidenceMeta=assessConfidence(probs,{elo:elo.map(x=>x*100),poisson:poi.map(x=>x*100),context:context.map(x=>x*100)},0.72);\n    return {...base,probabilities:probs,...confidenceMeta,componentProbabilities:{...base.componentProbabilities,context:context.map(x=>x*100)},factors:[
+    const confidenceMeta=assessConfidence(probs,{elo:elo.map(x=>x*100),poisson:poi.map(x=>x*100),context:context.map(x=>x*100)},0.72);
+    return {...base,probabilities:probs,...confidenceMeta,componentProbabilities:{...base.componentProbabilities,context:context.map(x=>x*100)},factors:[
       {label:"อันดับและผลงานฤดูกาล",detail:"คะแนน/เกม "+((h.w*3+h.d)/h.p).toFixed(2)+" vs "+((a.w*3+a.d)/a.p).toFixed(2)},
       {label:"ฟอร์ม 5 นัดล่าสุด",detail:formFactor},
       ...base.factors.slice(0,3)
