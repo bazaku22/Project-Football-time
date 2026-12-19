@@ -1134,7 +1134,8 @@ async function loadFootballDatabase(){
   if(!response.ok)throw Error("HTTP "+response.status);
   const data=await response.json();
   if(!data||!Array.isArray(data.leagues)||!Array.isArray(data.teams)||!Array.isArray(data.standings)||!Array.isArray(data.matches)||!Array.isArray(data.teamSeasons))throw Error("รูปแบบฐานข้อมูลไม่ถูกต้อง");
-  await loadManualFixtureSupplement(data);\n  footballDB=applyPhase6LeagueCatalog(data);
+  await loadManualFixtureSupplement(data);
+  footballDB=applyPhase6LeagueCatalog(data);
   footballDBDelivery=response.headers.get("X-PFT-Data-Source")||"unknown";
   document.getElementById("dbUpdated").textContent=dateTime(data.source?.lastSuccessfulSync||data.generatedAt)+(data.source?.manualFixtureSupplement?.updatedAt?" · โปรแกรมเสริม "+data.source.manualFixtureSupplement.updatedAt:"");
   document.getElementById("dbSource").textContent="แหล่งสถิติ: "+(data.source?.provider||"ไม่ระบุ")+" · โปรแกรมแข่งเสริมจากแหล่งทางการ "+(data.source?.manualFixtureSupplement?.addedCount??0)+" คู่ · schema "+(data.schemaVersion||"—");
