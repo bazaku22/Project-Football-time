@@ -244,7 +244,7 @@ thaiLeagueAnalysisBatch.forEach(([id,prob,pick,confidence,score])=>{
 });
 localStorage.setItem("fa_matches",JSON.stringify(matches));
 localStorage.setItem("fa_records",JSON.stringify(records));
-const save()=>{localStorage.setItem("fa_matches",JSON.stringify(matches));localStorage.setItem("fa_notices",JSON.stringify(notices));localStorage.setItem("fa_records",JSON.stringify(records))};
+const save=()=>{localStorage.setItem("fa_matches",JSON.stringify(matches));localStorage.setItem("fa_notices",JSON.stringify(notices));localStorage.setItem("fa_records",JSON.stringify(records))};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function toast(t){let x=document.getElementById("toast");x.textContent=t;x.classList.add("show");setTimeout(()=>x.classList.remove("show"),1900)}
 function notify(title,body,type="ระบบ"){notices.unshift({title,body,type,read:false,time:"เมื่อสักครู่"});save();renderNotices();updateUnread()}
