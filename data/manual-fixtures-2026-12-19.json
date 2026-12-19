@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-19",
+  "title": "Manual official fixture supplement — 19 December 2026",
+  "description": "Five missing fixtures added to the existing match-center database after cross-checking official league schedules. Existing provider records are retained; this file supplements rather than replaces them.",
+  "fixtures": [
+    {
+      "id": "manual:PL:2026-12-19:NOT-EVE",
+      "leagueId": "PL",
+      "season": "2026-2027",
+      "utcDate": "2026-12-19T15:00:00Z",
+      "status": "TIMED",
+      "homeTeamId": "football-data:351",
+      "awayTeamId": "football-data:62",
+      "homeTeamName": "Nottingham Forest FC",
+      "awayTeamName": "Everton FC",
+      "homeScore": null,
+      "awayScore": null,
+      "fixtureProvenance": {
+        "sourceName": "Premier League official fixtures",
+        "sourceUrl": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
+        "retrievedAt": "2026-12-19",
+        "method": "manual-research",
+        "verified": true
+      }
+    },
+    {
+      "id": "manual:PD:2026-12-19:SEV-RAC",
+      "leagueId": "PD",
+      "season": "2026-2027",
+      "utcDate": "2026-12-19T13:00:00Z",
+      "status": "TIMED",
+      "homeTeamId": "football-data:559",
+      "awayTeamId": "football-data:5335",
+      "homeTeamName": "Sevilla FC",
+      "awayTeamName": "Real Racing Club de Santander",
+      "homeScore": null,
+      "awayScore": null,
+      "fixtureProvenance": {
+        "sourceName": "LaLiga official fixtures",
+        "sourceUrl": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-17",
+        "retrievedAt": "2026-12-19",
+        "method": "manual-research",
+        "verified": true
+      }
+    },
+    {
+      "id": "manual:PD:2026-12-19:VAL-ESP",
+      "leagueId": "PD",
+      "season": "2026-2027",
+      "utcDate": "2026-12-19T15:15:00Z",
+      "status": "TIMED",
+      "homeTeamId": "football-data:95",
+      "awayTeamId": "football-data:80",
+      "homeTeamName": "Valencia CF",
+      "awayTeamName": "RCD Espanyol de Barcelona",
+      "homeScore": null,
+      "awayScore": null,
+      "fixtureProvenance": {
+        "sourceName": "LaLiga official fixtures",
+        "sourceUrl": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-17",
+        "retrievedAt": "2026-12-19",
+        "method": "manual-research",
+        "verified": true
+      }
+    },
+    {
+      "id": "manual:PD:2026-12-19:OSA-VIL",
+      "leagueId": "PD",
+      "season": "2026-2027",
+      "utcDate": "2026-12-19T17:30:00Z",
+      "status": "TIMED",
+      "homeTeamId": "football-data:79",
+      "awayTeamId": "football-data:94",
+      "homeTeamName": "CA Osasuna",
+      "awayTeamName": "Villarreal CF",
+      "homeScore": null,
+      "awayScore": null,
+      "fixtureProvenance": {
+        "sourceName": "LaLiga official fixtures",
+        "sourceUrl": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-17",
+        "retrievedAt": "2026-12-19",
+        "method": "manual-research",
+        "verified": true
+      }
+    },
+    {
+      "id": "manual:PD:2026-12-19:BAR-RSO",
+      "leagueId": "PD",
+      "season": "2026-2027",
+      "utcDate": "2026-12-19T20:00:00Z",
+      "status": "TIMED",
+      "homeTeamId": "football-data:81",
+      "awayTeamId": "football-data:92",
+      "homeTeamName": "FC Barcelona",
+      "awayTeamName": "Real Sociedad de Fútbol",
+      "homeScore": null,
+      "awayScore": null,
+      "fixtureProvenance": {
+        "sourceName": "LaLiga official fixtures",
+        "sourceUrl": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-17",
+        "retrievedAt": "2026-12-19",
+        "method": "manual-research",
+        "verified": true
+      }
+    }
+  ]
+}
