@@ -27,21 +27,23 @@
 <script>
 const todayKey=()=>{const d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-")};
 const j1Fixtures=[
-{id:"j1-20261219-chi-cer",home:"JEF United Chiba",away:"Cerezo Osaka",league:"J1 League • Matchweek 20",time:"11:00 น.",date:"2026-12-19",status:"กำหนดการแข่งขัน",prob:[34,32,34],confidence:"ต่ำ",source:"J.LEAGUE"},
-{id:"j1-20261219-ksf-oka",home:"Kyoto Sanga",away:"Fagiano Okayama",league:"J1 League • Matchweek 20",time:"11:00 น.",date:"2026-12-19",status:"กำหนดการแข่งขัน",prob:[39,30,31],confidence:"ต่ำ",source:"J.LEAGUE"},
-{id:"j1-20261219-mit-fct",home:"Mito Hollyhock",away:"FC Tokyo",league:"J1 League • Matchweek 20",time:"12:00 น.",date:"2026-12-19",status:"กำหนดการแข่งขัน",prob:[31,30,39],confidence:"ต่ำ",source:"J.LEAGUE"},
-{id:"j1-20261219-ngo-sfc",home:"Nagoya Grampus",away:"Sanfrecce Hiroshima",league:"J1 League • Matchweek 20",time:"12:00 น.",date:"2026-12-19",status:"กำหนดการแข่งขัน",prob:[30,29,41],confidence:"ต่ำ",source:"J.LEAGUE"},
-{id:"j1-20261219-avi-smz",home:"Avispa Fukuoka",away:"Shimizu S-Pulse",league:"J1 League • Matchweek 20",time:"12:30 น.",date:"2026-12-19",status:"กำหนดการแข่งขัน",prob:[36,31,33],confidence:"ต่ำ",source:"J.LEAGUE"},
-{id:"j1-20261219-ngs-ura",home:"V-Varen Nagasaki",away:"Urawa Reds",league:"J1 League • Matchweek 20",time:"12:30 น.",date:"2026-12-19",status:"กำหนดการแข่งขัน",prob:[29,29,42],confidence:"ต่ำ",source:"J.LEAGUE"},
-{id:"j1-20261219-ksm-tvd",home:"Kashima Antlers",away:"Tokyo Verdy",league:"J1 League • Matchweek 20",time:"13:00 น.",date:"2026-12-19",status:"กำหนดการแข่งขัน",prob:[44,29,27],confidence:"ต่ำ",source:"J.LEAGUE"},
-{id:"j1-20261219-kob-yfm",home:"Vissel Kobe",away:"Yokohama F. Marinos",league:"J1 League • Matchweek 20",time:"13:00 น.",date:"2026-12-19",status:"กำหนการแข่งขัน",prob:[40,28,32],confidence:"ต่ำ",source:"J.LEAGUE"},
-{id:"j1-20261219-kaw-rey",home:"Kawasaki Frontale",away:"Kashiwa Reysol",league:"J1 League • Matchweek 20",time:"14:00 น.",date:"2026-12-19",status:"กำหนดการแข่งขัน",prob:[37,30,33],confidence:"ต่ำ",source:"J.LEAGUE"},
-{id:"j1-20261219-gam-mcd",home:"Gamba Osaka",away:"FC Machida Zelvia",league:"J1 League • Matchweek 20",time:"14:00 น.",date:"2026-12-19",status:"กำหนดการแข่งขัน",prob:[33,30,37],confidence:"ต่ำ",source:"J.LEAGUE"}
+{id:"j1-20261219-chi-cer",home:"JEF United Chiba",away:"Cerezo Osaka",league:"J1 League • Matchweek 20",time:"11:00 น.",date:"2026-12-19",status:"กำหนดการแข่งขัน",prob:[34,32,34],confidence:"ต่ำ",homeCrest:"https://www.jleague.jp/image/clubs/chiba.svg",awayCrest:"https://www.jleague.jp/image/clubs/cosaka.svg",source:"J.LEAGUE"},
+{id:"j1-20261219-ksf-oka",home:"Kyoto Sanga",away:"Fagiano Okayama",league:"J1 League • Matchweek 20",time:"11:00 น.",date:"2026-12-19",status:"กำหนดการแข่งขัน",prob:[39,30,31],confidence:"ต่ำ",homeCrest:"https://www.jleague.jp/image/clubs/kyoto.svg",awayCrest:"https://www.jleague.jp/image/clubs/okayama.svg",source:"J.LEAGUE"},
+{id:"j1-20261219-mit-fct",home:"Mito Hollyhock",away:"FC Tokyo",league:"J1 League • Matchweek 20",time:"12:00 น.",date:"2026-12-19",status:"กำหนดการแข่งขัน",prob:[31,30,39],confidence:"ต่ำ",homeCrest:"https://www.jleague.jp/image/clubs/mito.svg",awayCrest:"https://www.jleague.jp/image/clubs/ftokyo.svg",source:"J.LEAGUE"},
+{id:"j1-20261219-ngo-sfc",home:"Nagoya Grampus",away:"Sanfrecce Hiroshima",league:"J1 League • Matchweek 20",time:"12:00 น.",date:"2026-12-19",status:"กำหนดการแข่งขัน",prob:[30,29,41],confidence:"ต่ำ",homeCrest:"https://www.jleague.jp/image/clubs/nagoya.svg",awayCrest:"https://www.jleague.jp/image/clubs/hiroshima.svg",source:"J.LEAGUE"},
+{id:"j1-20261219-avi-smz",home:"Avispa Fukuoka",away:"Shimizu S-Pulse",league:"J1 League • Matchweek 20",time:"12:30 น.",date:"2026-12-19",status:"กำหนดการแข่งขัน",prob:[36,31,33],confidence:"ต่ำ",homeCrest:"https://www.jleague.jp/image/clubs/fukuoka.svg",awayCrest:"https://www.jleague.jp/image/clubs/shimizu.svg",source:"J.LEAGUE"},
+{id:"j1-20261219-ngs-ura",home:"V-Varen Nagasaki",away:"Urawa Reds",league:"J1 League • Matchweek 20",time:"12:30 น.",date:"2026-12-19",status:"กำหนดการแข่งขัน",prob:[29,29,42],confidence:"ต่ำ",homeCrest:"https://www.jleague.jp/image/clubs/nagasaki.svg",awayCrest:"https://www.jleague.jp/image/clubs/urawa.svg",source:"J.LEAGUE"},
+{id:"j1-20261219-ksm-tvd",home:"Kashima Antlers",away:"Tokyo Verdy",league:"J1 League • Matchweek 20",time:"13:00 น.",date:"2026-12-19",status:"กำหนดการแข่งขัน",prob:[44,29,27],confidence:"ต่ำ",homeCrest:"https://www.jleague.jp/image/clubs/kashima.svg",awayCrest:"https://www.jleague.jp/image/clubs/tokyov.svg",source:"J.LEAGUE"},
+{id:"j1-20261219-kob-yfm",home:"Vissel Kobe",away:"Yokohama F. Marinos",league:"J1 League • Matchweek 20",time:"13:00 น.",date:"2026-12-19",status:"กำหนดการแข่งขัน",prob:[40,28,32],confidence:"ต่ำ",homeCrest:"https://www.jleague.jp/image/clubs/kobe.svg",awayCrest:"https://www.jleague.jp/image/clubs/yokohamafm.svg",source:"J.LEAGUE"},
+{id:"j1-20261219-kaw-rey",home:"Kawasaki Frontale",away:"Kashiwa Reysol",league:"J1 League • Matchweek 20",time:"14:00 น.",date:"2026-12-19",status:"กำหนดการแข่งขัน",prob:[37,30,33],confidence:"ต่ำ",homeCrest:"https://www.jleague.jp/image/clubs/kawasaki.svg",awayCrest:"https://www.jleague.jp/image/clubs/kashiwa.svg",source:"J.LEAGUE"},
+{id:"j1-20261219-gam-mcd",home:"Gamba Osaka",away:"FC Machida Zelvia",league:"J1 League • Matchweek 20",time:"14:00 น.",date:"2026-12-19",status:"กำหนดการแข่งขัน",prob:[33,30,37],confidence:"ต่ำ",homeCrest:"https://www.jleague.jp/image/clubs/gosaka.svg",awayCrest:"https://www.jleague.jp/image/clubs/machida.svg",source:"J.LEAGUE"}
 ];
 let matches=JSON.parse(localStorage.getItem("fa_matches")||"null")||[];
 // Remove only the three original demo fixtures; keep J1 and user-added matches.
 const originalDemoPairs=new Set(["แมนเชสเตอร์ ยูไนเต็ด|ลิเวอร์พูล","อาร์เซนอล|เชลซี","เรอัล มาดริด|แมนเชสเตอร์ ซิตี้"]);
 matches=matches.filter(m=>!originalDemoPairs.has(m.home+"|"+m.away));
+const j1ById=new Map(j1Fixtures.map(m=>[m.id,m]));
+matches=matches.map(m=>{const fixture=j1ById.get(m.id);return fixture?{...fixture,...m,homeCrest:fixture.homeCrest,awayCrest:fixture.awayCrest}:m});
 const existingIds=new Set(matches.map(m=>m.id));
 matches=matches.concat(j1Fixtures.filter(m=>!existingIds.has(m.id)));
 localStorage.setItem("fa_j1_seed_v101","1");
