@@ -75,7 +75,7 @@ const championshipCrests={
 "Wolverhampton Wanderers":"https://upload.wikimedia.org/wikipedia/en/f/fc/Wolverhampton_Wanderers.svg",
 "Southampton":"https://upload.wikimedia.org/wikipedia/en/c/c9/Southampton_FC.svg",
 "Blackburn Rovers":"https://upload.wikimedia.org/wikipedia/en/0/0f/Blackburn_Rovers.svg",
-"Wrexham":"https://upload.wikimedia.org/wikipedia/en/5/ ಸಂ/Wrexham_AFC.svg",
+"Wrexham":"https://upload.wikimedia.org/wikipedia/commons/7/76/Wrexham_Logo.png",
 "Queens Park Rangers":"https://upload.wikimedia.org/wikipedia/en/3/31/Queens_Park_Rangers_FC.svg"
 };
 championshipFixtures.forEach(m=>{m.homeCrest=championshipCrests[m.home]||"";m.awayCrest=championshipCrests[m.away]||"";});
@@ -182,7 +182,7 @@ function renderRecords(){const checked=records.filter(r=>r.checked);const correc
 function renderNotices(){document.getElementById("noticeList").innerHTML=notices.map((n,i)=>'<div class="notice '+(!n.read?"unread":"")+'"><div style="flex:1"><strong>'+esc(n.title)+'</strong><p>'+esc(n.body)+'</p><time>'+esc(n.type)+' • '+esc(n.time)+'</time></div><button class="textbtn" data-notice="'+i+'">'+(n.read?"อ่านแล้ว":"ทำเครื่องหมายว่าอ่าน")+'</button></div>').join("")||'<div class="empty">ไม่มีการแจ้งเตือน</div>';document.querySelectorAll("[data-notice]").forEach(b=>b.onclick=()=>{notices[+b.dataset.notice].read=true;save();renderNotices();updateUnread()})}
 function go(id){document.querySelectorAll(".page").forEach(p=>p.classList.toggle("active",p.id===id));document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.go===id));if(id==="notifications")renderNotices();window.scrollTo({top:0,behavior:"smooth"})}
 document.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>go(b.dataset.go)));
-document.getElementById("bell").onclick=()=>go("notifications");const quickNotice=document.getElementById("quickNotice");if(quickNotice)quickNotice.onclick=()=>go("notifications");document.getElementById("settings").onclick=()=>alert("Football Ace v1.0.22\nคำทำนาย J1 คำนวณอัตโนมัติจากชุดข้อมูลก่อนแข่ง\nข้อมูลสดยังไม่เชื่อมต่อ");
+document.getElementById("bell").onclick=()=>go("notifications");const quickNotice=document.getElementById("quickNotice");if(quickNotice)quickNotice.onclick=()=>go("notifications");document.getElementById("settings").onclick=()=>alert("Football Ace v1.0.23\nคำทำนาย J1 คำนวณอัตโนมัติจากชุดข้อมูลก่อนแข่ง\nข้อมูลสดยังไม่เชื่อมต่อ");
 document.getElementById("search").addEventListener("input",renderDB);
 document.getElementById("matchDate").addEventListener("change",renderHome);
 document.getElementById("leagueFilters").addEventListener("click",e=>{const b=e.target.closest("[data-league-filter]");if(!b)return;window.activeLeagueFilter=b.dataset.leagueFilter;document.querySelectorAll("#leagueFilters .league-filter").forEach(x=>x.classList.toggle("active",x===b));renderHome()});
