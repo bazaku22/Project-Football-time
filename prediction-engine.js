@@ -71,5 +71,59 @@
     ].sort((a,b)=>b.weight-a.weight).slice(0,5);
     return {ok:true,probabilities:probs,expectedGoals:{home:lambdaHome,away:lambdaAway},confidence,missingData:["form_window_not_configured","player_availability","verified_context"],componentProbabilities:{elo:elo.map(x=>x*100),poisson:poi.map(x=>x*100),context:context.map(x=>x*100)},factors,weights:{elo:.35,poisson:.50,context:.15},modelVersion:"1.0.0"};
   }
-  root.FTPredictionEngine = {calculate,version:"1.0.0"};
+
+  const J1_2026 = {
+    "JEF United Chiba":{p:19,w:6,d:4,l:9,gf:25,ga:32,form:"WLLWW",adjust:0},
+    "Cerezo Osaka":{p:19,w:4,d:7,l:8,gf:21,ga:37,form:"LDLDL",adjust:-12},
+    "Kyoto Sanga":{p:18,w:6,d:4,l:8,gf:26,ga:29,form:"WWWLL",adjust:12},
+    "Fagiano Okayama":{p:19,w:7,d:5,l:7,gf:21,ga:24,form:"WWDDD",adjust:0},
+    "Mito Hollyhock":{p:19,w:5,d:5,l:9,gf:18,ga:29,form:"WWWDD",adjust:10},
+    "FC Tokyo":{p:19,w:13,d:5,l:1,gf:43,ga:12,form:"WDDWW",adjust:0},
+    "Nagoya Grampus":{p:19,w:6,d:5,l:8,gf:19,ga:25,form:"DWWDD",adjust:0},
+    "Sanfrecce Hiroshima":{p:19,w:10,d:5,l:4,gf:40,ga:19,form:"DDLLW",adjust:-14},
+    "Avispa Fukuoka":{p:19,w:2,d:2,l:15,gf:16,ga:33,form:"LLLLL",adjust:0},
+    "Shimizu S-Pulse":{p:19,w:6,d:4,l:9,gf:17,ga:30,form:"DLWDW",adjust:0},
+    "V-Varen Nagasaki":{p:19,w:3,d:6,l:10,gf:20,ga:28,form:"DLLDL",adjust:0},
+    "Urawa Reds":{p:19,w:7,d:3,l:9,gf:26,ga:37,form:"LDLDL",adjust:-18},
+    "Kashima Antlers":{p:19,w:8,d:4,l:7,gf:35,ga:32,form:"DDLLW",adjust:-10},
+    "Tokyo Verdy":{p:19,w:4,d:6,l:9,gf:14,ga:28,form:"DLLWL",adjust:-12},
+    "Vissel Kobe":{p:18,w:10,d:3,l:5,gf:30,ga:20,form:"DLWWL",adjust:0},
+    "Yokohama F. Marinos":{p:19,w:7,d:10,l:2,gf:27,ga:19,form:"DWD DW".replace(/ /g,""),adjust:-12},
+    "Kawasaki Frontale":{p:19,w:9,d:4,l:6,gf:35,ga:28,form:"WWLLW",adjust:0},
+    "Kashiwa Reysol":{p:19,w:12,d:2,l:5,gf:35,ga:23,form:"LWWDL",adjust:-22},
+    "Gamba Osaka":{p:19,w:5,d:7,l:7,gf:20,ga:26,form:"LWDWW",adjust:-18},
+    "FC Machida Zelvia":{p:19,w:10,d:7,l:2,gf:37,ga:14,form:"DWDWL",adjust:-22}
+  };
+  const FORM_POINTS = {W:3,D:1,L:0};
+  function teamRating(t) {
+    const ppg=(t.w*3+t.d)/t.p, gd=(t.gf-t.ga)/t.p;
+    const form=t.form.split("").reduce((s,x)=>s+FORM_POINTS[x],0)/5;
+    return clamp(1500+(ppg-1.35)*145+gd*72+(form-1.35)*38+t.adjust,1250,1800);
+  }
+  function predictJ1Fixture(home,away) {
+    const h=J1_2026[home], a=J1_2026[away];
+    if(!h||!a) return {ok:false,message:"ยังไม่มีชุดข้อมูล J1 สำหรับทีมนี้"};
+    const leagueGoals=2.55;
+    const eloH=teamRating(h), eloA=teamRating(a);
+    const base=calculate({homeElo:eloH,awayElo:eloA,homeGF:h.gf/h.p,homeGA:h.ga/h.p,awayGF:a.gf/a.p,awayGA:a.ga/a.p,leagueGoals});
+    if(!base.ok) return base;
+    const homeForm=h.form.split("").reduce((s,x)=>s+FORM_POINTS[x],0);
+    const awayForm=a.form.split("").reduce((s,x)=>s+FORM_POINTS[x],0);
+    const contextRaw=[Math.exp((h.adjust-a.adjust)/260+((homeForm-awayForm)/5)*.055),1,Math.exp((a.adjust-h.adjust)/260+((awayForm-homeForm)/5)*.055)];
+    const context=normalize(contextRaw);
+    const elo=base.componentProbabilities.elo.map(x=>x/100);
+    const poi=base.componentProbabilities.poisson.map(x=>x/100);
+    const blended=normalize(elo.map((x,i)=>x*.35+poi[i]*.50+context[i]*.15));
+    const probs=blended.map(x=>Math.round(x*1000)/10);
+    const residual=Math.round((1000-probs.reduce((s,x)=>s+Math.round(x*10),0))/10*10)/10;
+    probs[probs.indexOf(Math.max(...probs))]=Math.round((Math.max(...probs)+residual)*10)/10;
+    const formFactor="ฟอร์ม 5 นัด: "+h.form+" / "+a.form;
+    return {...base,probabilities:probs,componentProbabilities:{...base.componentProbabilities,context:context.map(x=>x*100)},factors:[
+      {label:"อันดับและผลงานฤดูกาล",detail:"คะแนน/เกม "+((h.w*3+h.d)/h.p).toFixed(2)+" vs "+((a.w*3+a.d)/a.p).toFixed(2)},
+      {label:"ฟอร์ม 5 นัดล่าสุด",detail:formFactor},
+      ...base.factors.slice(0,3)
+    ],source:"J.LEAGUE official standings (16 Dec 2026) + J League Scout team news (17 Dec 2026)",confidence:"low",modelVersion:"1.0.1",inputs:{homeElo:eloH,awayElo:eloA,homeGF:h.gf/h.p,homeGA:h.ga/h.p,awayGF:a.gf/a.p,awayGA:a.ga/a.p,leagueGoals},dataQuality:"season + last-five form; no live player tracking"};
+  }
+  root.FTPredictionEngine = {calculate,predictJ1Fixture,version:"1.0.1"};
+\n  root.FTPredictionEngine = {calculate,version:"1.0.0"};
 })(window);
