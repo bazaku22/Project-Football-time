@@ -1101,7 +1101,7 @@ function renderTestFixtures(){
 async function loadTestFixtures(){
  const root=document.getElementById("testFixturesList");
  try{
-  const response=await fetch("./data/test-fixtures-2026-12-19.json?v=1",{cache:"no-store"});
+  const response=await fetch("./data/test-fixtures-2026-11.json?v=1",{cache:"no-store"});
   if(!response.ok)throw Error("HTTP "+response.status);
   const data=await response.json();
   if(!Array.isArray(data.fixtures))throw Error("Invalid fixtures file");
