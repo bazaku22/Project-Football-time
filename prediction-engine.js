@@ -92,6 +92,7 @@
       {label:"ค่าเฉลี่ยเกมรุกทีมเยือน",detail:v.awayGF.toFixed(2)+" ประตู/นัด",weight:Math.abs(v.awayGF-v.leagueGoals)},
       {label:"ค่าเฉลี่ยเกมรับเจ้าบ้าน",detail:v.homeGA.toFixed(2)+" เสีย/นัด",weight:Math.abs(v.homeGA-v.leagueGoals)}
     ].sort((a,b)=>b.weight-a.weight).slice(0,5);
+    const confidenceMeta=assessConfidence(probs,{elo:elo.map(x=>x*100),poisson:poi.map(x=>x*100),context:context.map(x=>x*100)},0.45);
     return {ok:true,probabilities:probs,expectedGoals:{home:lambdaHome,away:lambdaAway},...confidenceMeta,missingData:["form_window_not_configured","player_availability","verified_context"],componentProbabilities:{elo:elo.map(x=>x*100),poisson:poi.map(x=>x*100),context:context.map(x=>x*100)},factors,weights:{elo:.35,poisson:.50,context:.15},modelVersion:"1.0.2"};
   }
 
