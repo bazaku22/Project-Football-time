@@ -1108,6 +1108,25 @@ async function loadTestFixtures(){
   testFixturesData=data;renderTestFixtures();
  }catch(error){if(root)root.innerHTML='<div class="empty">โหลดโปรแกรมทดสอบไม่สำเร็จ กรุณาลองใหม่ภายหลัง</div>';console.error("Test fixtures load failed",error);}
 }
+async function loadManualFixtureSupplement(data){
+ try{
+  const response=await fetch("./data/manual-fixtures-2026-12-19.json?v=1",{cache:"no-store"});
+  if(!response.ok)throw Error("HTTP "+response.status);
+  const supplement=await response.json();
+  if(!supplement||!Array.isArray(supplement.fixtures))throw Error("รูปแบบไฟล์เสริมไม่ถูกต้อง");
+  const key=m=>[m.leagueId,m.utcDate,m.homeTeamId,m.awayTeamId].join("|");
+  const existing=new Set(data.matches.map(key));
+  const valid=supplement.fixtures.filter(m=>m&&typeof m.id==="string"&&typeof m.leagueId==="string"&&typeof m.utcDate==="string"&&typeof m.homeTeamId==="string"&&typeof m.awayTeamId==="string"&&typeof m.homeTeamName==="string"&&typeof m.awayTeamName==="string");
+  const additions=valid.filter(m=>!existing.has(key(m)));
+  data.matches.push(...additions);
+  data.source=data.source||{};
+  data.source.manualFixtureSupplement={updatedAt:supplement.updatedAt||"",fixtureCount:supplement.fixtures.length,addedCount:additions.length,description:"Manual official-schedule supplement; not an API sync or statistical-data refresh."};
+  return additions.length;
+ }catch(error){
+  console.warn("Manual fixture supplement unavailable",error);
+  return 0;
+ }
+}
 async function loadFootballDatabase(){
  const status=document.getElementById("dbStatus");
  try{
@@ -1115,10 +1134,10 @@ async function loadFootballDatabase(){
   if(!response.ok)throw Error("HTTP "+response.status);
   const data=await response.json();
   if(!data||!Array.isArray(data.leagues)||!Array.isArray(data.teams)||!Array.isArray(data.standings)||!Array.isArray(data.matches)||!Array.isArray(data.teamSeasons))throw Error("รูปแบบฐานข้อมูลไม่ถูกต้อง");
-  footballDB=applyPhase6LeagueCatalog(data);
+  await loadManualFixtureSupplement(data);\n  footballDB=applyPhase6LeagueCatalog(data);
   footballDBDelivery=response.headers.get("X-PFT-Data-Source")||"unknown";
-  document.getElementById("dbUpdated").textContent=dateTime(data.source?.lastSuccessfulSync||data.generatedAt);
-  document.getElementById("dbSource").textContent="แหล่งข้อมูล: "+(data.source?.provider||"ไม่ระบุ")+" · schema "+(data.schemaVersion||"—");
+  document.getElementById("dbUpdated").textContent=dateTime(data.source?.lastSuccessfulSync||data.generatedAt)+(data.source?.manualFixtureSupplement?.updatedAt?" · โปรแกรมเสริม "+data.source.manualFixtureSupplement.updatedAt:"");
+  document.getElementById("dbSource").textContent="แหล่งสถิติ: "+(data.source?.provider||"ไม่ระบุ")+" · โปรแกรมแข่งเสริมจากแหล่งทางการ "+(data.source?.manualFixtureSupplement?.addedCount??0)+" คู่ · schema "+(data.schemaVersion||"—");
   status.textContent=footballDBDelivery==="cache"?"ใช้ข้อมูลจากแคช (อาจไม่ใช่ข้อมูลล่าสุด)":footballDBDelivery==="network"?"รับข้อมูลจากเครือข่าย":"โหลดข้อมูลสำเร็จ (ไม่ทราบแหล่ง)";
   recordUpcomingProbabilities();renderLeagueSelector();renderLeagueData();renderTeamForm();renderTeamProfile();renderHomeAwayAnalysis();renderHeadToHead(true);renderLeagueAnalytics();renderProbabilityAnalysis();renderProbabilityAccuracy();p5Render(true);if(testFixturesData)renderTestFixtures();window.dispatchEvent(new CustomEvent("pft-football-database-ready",{detail:{generatedAt:data.generatedAt||"",lastSuccessfulSync:data.source?.lastSuccessfulSync||"",provider:data.source?.provider||"",delivery:footballDBDelivery}}));
  }catch(error){
