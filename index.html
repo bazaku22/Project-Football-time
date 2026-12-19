@@ -42,11 +42,9 @@ let matches=JSON.parse(localStorage.getItem("fa_matches")||"null")||[];
 // Remove only the three original demo fixtures; keep J1 and user-added matches.
 const originalDemoPairs=new Set(["แมนเชสเตอร์ ยูไนเต็ด|ลิเวอร์พูล","อาร์เซนอล|เชลซี","เรอัล มาดริด|แมนเชสเตอร์ ซิตี้"]);
 matches=matches.filter(m=>!originalDemoPairs.has(m.home+"|"+m.away));
-if(!localStorage.getItem("fa_j1_seed_v101")){
- const existingIds=new Set(matches.map(m=>m.id));
- matches=matches.concat(j1Fixtures.filter(m=>!existingIds.has(m.id)));
- localStorage.setItem("fa_j1_seed_v101","1");
-}
+const existingIds=new Set(matches.map(m=>m.id));
+matches=matches.concat(j1Fixtures.filter(m=>!existingIds.has(m.id)));
+localStorage.setItem("fa_j1_seed_v101","1");
 localStorage.setItem("fa_matches",JSON.stringify(matches));
 let notices=JSON.parse(localStorage.getItem("fa_notices")||"null")||seedNotices;
 let records=JSON.parse(localStorage.getItem("fa_records")||"[]");
