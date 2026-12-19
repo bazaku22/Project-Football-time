@@ -26,11 +26,28 @@
 <div class="modalback" id="modal"><div class="modal"><div class="modalhead"><h3 id="modalTitle">เพิ่มรายการแข่งขัน</h3><button class="close" id="closeModal">✕</button></div><form id="matchForm"><div class="formgrid"><input class="field" id="newHome" placeholder="ทีมเจ้าบ้าน" required><input class="field" id="newAway" placeholder="ทีมเยือน" required><input class="field" id="newLeague" class="full" placeholder="ลีก / รายการ" required><input class="field full" id="newTime" placeholder="วันและเวลา เช่น 20:00 น."></div><button class="btn" style="width:100%">บันทึกรายการ</button></form><div class="hint">ข้อมูลจะถูกบันทึกในเบราว์เซอร์ของอุปกรณ์นี้</div></div></div><div class="toast" id="toast"></div>
 <script>
 const todayKey=()=>{const d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-")};
-const sampleMatchIds=new Set(["j1-20261219-chi-cer","j1-20261219-ksf-oka","j1-20261219-mit-fct","j1-20261219-ngo-sfc","j1-20261219-avi-smz","j1-20261219-ngs-ura","j1-20261219-ksm-tvd","j1-20261219-kob-yfm","j1-20261219-kaw-rey","j1-20261219-gam-mcd"]);
+const j1Fixtures=[
+{id:"j1-20261219-chi-cer",home:"JEF United Chiba",away:"Cerezo Osaka",league:"J1 League • Matchweek 20",time:"11:00 น.",date:"2026-12-19",status:"กำหนดการแข่งขัน",prob:[34,32,34],confidence:"ต่ำ",source:"J.LEAGUE"},
+{id:"j1-20261219-ksf-oka",home:"Kyoto Sanga",away:"Fagiano Okayama",league:"J1 League • Matchweek 20",time:"11:00 น.",date:"2026-12-19",status:"กำหนดการแข่งขัน",prob:[39,30,31],confidence:"ต่ำ",source:"J.LEAGUE"},
+{id:"j1-20261219-mit-fct",home:"Mito Hollyhock",away:"FC Tokyo",league:"J1 League • Matchweek 20",time:"12:00 น.",date:"2026-12-19",status:"กำหนดการแข่งขัน",prob:[31,30,39],confidence:"ต่ำ",source:"J.LEAGUE"},
+{id:"j1-20261219-ngo-sfc",home:"Nagoya Grampus",away:"Sanfrecce Hiroshima",league:"J1 League • Matchweek 20",time:"12:00 น.",date:"2026-12-19",status:"กำหนดการแข่งขัน",prob:[30,29,41],confidence:"ต่ำ",source:"J.LEAGUE"},
+{id:"j1-20261219-avi-smz",home:"Avispa Fukuoka",away:"Shimizu S-Pulse",league:"J1 League • Matchweek 20",time:"12:30 น.",date:"2026-12-19",status:"กำหนดการแข่งขัน",prob:[36,31,33],confidence:"ต่ำ",source:"J.LEAGUE"},
+{id:"j1-20261219-ngs-ura",home:"V-Varen Nagasaki",away:"Urawa Reds",league:"J1 League • Matchweek 20",time:"12:30 น.",date:"2026-12-19",status:"กำหนดการแข่งขัน",prob:[29,29,42],confidence:"ต่ำ",source:"J.LEAGUE"},
+{id:"j1-20261219-ksm-tvd",home:"Kashima Antlers",away:"Tokyo Verdy",league:"J1 League • Matchweek 20",time:"13:00 น.",date:"2026-12-19",status:"กำหนดการแข่งขัน",prob:[44,29,27],confidence:"ต่ำ",source:"J.LEAGUE"},
+{id:"j1-20261219-kob-yfm",home:"Vissel Kobe",away:"Yokohama F. Marinos",league:"J1 League • Matchweek 20",time:"13:00 น.",date:"2026-12-19",status:"กำหนการแข่งขัน",prob:[40,28,32],confidence:"ต่ำ",source:"J.LEAGUE"},
+{id:"j1-20261219-kaw-rey",home:"Kawasaki Frontale",away:"Kashiwa Reysol",league:"J1 League • Matchweek 20",time:"14:00 น.",date:"2026-12-19",status:"กำหนดการแข่งขัน",prob:[37,30,33],confidence:"ต่ำ",source:"J.LEAGUE"},
+{id:"j1-20261219-gam-mcd",home:"Gamba Osaka",away:"FC Machida Zelvia",league:"J1 League • Matchweek 20",time:"14:00 น.",date:"2026-12-19",status:"กำหนดการแข่งขัน",prob:[33,30,37],confidence:"ต่ำ",source:"J.LEAGUE"}
+];
 let matches=JSON.parse(localStorage.getItem("fa_matches")||"null")||[];
-// Remove only the bundled J1 sample fixtures; retain all user-created matches.
-const cleanedMatches=matches.filter(m=>!sampleMatchIds.has(m.id));
-if(cleanedMatches.length!==matches.length){matches=cleanedMatches;localStorage.setItem("fa_matches",JSON.stringify(matches));}
+// Remove only the three original demo fixtures; keep J1 and user-added matches.
+const originalDemoPairs=new Set(["แมนเชสเตอร์ ยูไนเต็ด|ลิเวอร์พูล","อาร์เซนอล|เชลซี","เรอัล มาดริด|แมนเชสเตอร์ ซิตี้"]);
+matches=matches.filter(m=>!originalDemoPairs.has(m.home+"|"+m.away));
+if(!localStorage.getItem("fa_j1_seed_v101")){
+ const existingIds=new Set(matches.map(m=>m.id));
+ matches=matches.concat(j1Fixtures.filter(m=>!existingIds.has(m.id)));
+ localStorage.setItem("fa_j1_seed_v101","1");
+}
+localStorage.setItem("fa_matches",JSON.stringify(matches));
 let notices=JSON.parse(localStorage.getItem("fa_notices")||"null")||seedNotices;
 let records=JSON.parse(localStorage.getItem("fa_records")||"[]");
 const save=()=>{localStorage.setItem("fa_matches",JSON.stringify(matches));localStorage.setItem("fa_notices",JSON.stringify(notices));localStorage.setItem("fa_records",JSON.stringify(records))};
