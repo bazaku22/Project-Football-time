@@ -56,9 +56,10 @@
     // Context is deliberately neutral until sourced structured context is supplied.
     const context = [1/3,1/3,1/3];
     const blended = normalize(elo.map((x,i)=>x*.35 + poi[i]*.50 + context[i]*.15));
-    const rounded = blended.map(x=>Math.round(x*1000)/10);
-    rounded[rounded.indexOf(Math.max(...rounded))] = Math.round((1000-rounded.reduce((a,b)=>a+Math.round(b*10),0))/10 + Math.max(...rounded)*10)/10;
     const probs = blended.map(x=>Math.round(x*1000)/10);
+    const residual = Math.round((1000-probs.reduce((a,b)=>a+Math.round(b*10),0))/10*10)/10;
+    const largest = probs.indexOf(Math.max(...probs));
+    probs[largest] = Math.round((probs[largest]+residual)*10)/10;
     const diff = Math.abs(v.homeElo-v.awayElo);
     const confidence = missing.length ? "low" : (diff>180 ? "medium" : "low");
     const factors = [
