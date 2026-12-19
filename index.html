@@ -95,17 +95,30 @@ const officialJ1Results={
 "pl-20261219-bou-cov":"1-1",
 "pl-20261219-lee-ful":"3-0",
 "pl-20261219-mci-hul":"2-1",
+"pl-20261220-liv-tot":"2-1",
 "pd-20261219-sev-rac":"4-0",
+"pd-20261219-val-esp":"0-2",
+"pd-20261220-osa-vil":"1-3",
+"pd-20261220-bar-rso":"3-0",
 "sa-20261219-sas-par":"4-1",
+"sa-20261220-mil-com":"1-1",
+"sa-20261220-rom-juv":"0-3",
+"bl-20261219-fca-scp":"3-2",
 "bl-20261219-b04-ein":"4-1",
+"bl-20261219-m05-koe":"2-2",
+"bl-20261219-elv-hsv":"1-1",
 "bl-20261220-rbl-bvb":"2-0",
 "eflc-20261219-bir-whu":"0-2",
 "eflc-20261219-brc-car":"1-4",
 "eflc-20261219-mil-cha":"1-1",
 "eflc-20261219-swa-pre":"1-1",
 "eflc-20261219-wat-bol":"3-2",
+"eflc-20261219-bur-sto":"3-3",
+"eflc-20261219-der-lin":"1-1",
 "eflc-20261219-mid-por":"1-0",
-"eflc-20261219-nor-wol":"3-1"
+"eflc-20261219-nor-wol":"3-1",
+"eflc-20261219-sou-bla":"3-2",
+"eflc-20261219-wre-qpr":"2-1"
 };
 let matches=JSON.parse(localStorage.getItem("fa_matches")||"null")||[];
 // Remove only the three original demo fixtures; keep J1 and user-added matches.
@@ -197,7 +210,7 @@ function renderRecords(){const checked=records.filter(r=>r.checked);const correc
 function renderNotices(){document.getElementById("noticeList").innerHTML=notices.map((n,i)=>'<div class="notice '+(!n.read?"unread":"")+'"><div style="flex:1"><strong>'+esc(n.title)+'</strong><p>'+esc(n.body)+'</p><time>'+esc(n.type)+' • '+esc(n.time)+'</time></div><button class="textbtn" data-notice="'+i+'">'+(n.read?"อ่านแล้ว":"ทำเครื่องหมายว่าอ่าน")+'</button></div>').join("")||'<div class="empty">ไม่มีการแจ้งเตือน</div>';document.querySelectorAll("[data-notice]").forEach(b=>b.onclick=()=>{notices[+b.dataset.notice].read=true;save();renderNotices();updateUnread()})}
 function go(id){document.querySelectorAll(".page").forEach(p=>p.classList.toggle("active",p.id===id));document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.go===id));if(id==="notifications")renderNotices();window.scrollTo({top:0,behavior:"smooth"})}
 document.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>go(b.dataset.go)));
-document.getElementById("bell").onclick=()=>go("notifications");const quickNotice=document.getElementById("quickNotice");if(quickNotice)quickNotice.onclick=()=>go("notifications");document.getElementById("settings").onclick=()=>alert("Football Ace v1.0.24\nคำทำนาย J1 คำนวณอัตโนมัติจากชุดข้อมูลก่อนแข่ง\nข้อมูลสดยังไม่เชื่อมต่อ");
+document.getElementById("bell").onclick=()=>go("notifications");const quickNotice=document.getElementById("quickNotice");if(quickNotice)quickNotice.onclick=()=>go("notifications");document.getElementById("settings").onclick=()=>alert("Football Ace v1.0.25\nคำทำนาย J1 คำนวณอัตโนมัติจากชุดข้อมูลก่อนแข่ง\nข้อมูลสดยังไม่เชื่อมต่อ");
 document.getElementById("search").addEventListener("input",renderDB);
 document.getElementById("matchDate").addEventListener("change",renderHome);
 document.getElementById("leagueFilters").addEventListener("click",e=>{const b=e.target.closest("[data-league-filter]");if(!b)return;window.activeLeagueFilter=b.dataset.leagueFilter;document.querySelectorAll("#leagueFilters .league-filter").forEach(x=>x.classList.toggle("active",x===b));renderHome()});
