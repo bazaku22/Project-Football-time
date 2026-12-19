@@ -40,6 +40,7 @@ const demo=[
 ];
 const seedNotices=[{title:"ยินดีต้อนรับสู่ Football Ace",body:"Football Ace v1.0.1 • ชุดทดสอบ J1 ใช้ข้อมูลโปรแกรมจริงและเปอร์เซ็นต์จำลอง",type:"ประกาศ",read:false,time:"ตอนนี้"},{title:"ระบบแจ้งเตือนพร้อมใช้งาน",body:"คุณสามารถทดลองอ่านและล้างการแจ้งเตือนได้",type:"ระบบ",read:false,time:"ตอนนี้"},{title:"เริ่มทดลองระบบวิเคราะห์",body:"ไปที่เมนูวิเคราะห์เพื่อทดลองคำนวณเปอร์เซ็นต์",type:"วิเคราะห์",read:false,time:"ตอนนี้"}];
 let matches=JSON.parse(localStorage.getItem("fa_matches")||"null")||demo;
+if(!localStorage.getItem("fa_j1_seed_v101")){const ids=demo.map(m=>m.id);matches=matches.filter(m=>!ids.includes(m.id)).concat(demo);localStorage.setItem("fa_matches",JSON.stringify(matches));localStorage.setItem("fa_j1_seed_v101","1")}
 let notices=JSON.parse(localStorage.getItem("fa_notices")||"null")||seedNotices;
 let records=JSON.parse(localStorage.getItem("fa_records")||"[]");
 const save=()=>{localStorage.setItem("fa_matches",JSON.stringify(matches));localStorage.setItem("fa_notices",JSON.stringify(notices));localStorage.setItem("fa_records",JSON.stringify(records))};
