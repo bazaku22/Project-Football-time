@@ -999,11 +999,11 @@
       ],
       "opponentAudit": {
         "auditBatchId": "2026-12-22-OA1",
-        "status": "partial",
+        "status": "complete",
         "ownLeague": "EFL League One",
         "ownLeaguePosition": 23,
-        "mappedOpponentCount": 9,
-        "unresolvedOpponentCount": 1,
+        "mappedOpponentCount": 10,
+        "unresolvedOpponentCount": 0,
         "mappedOpponents": [
           {
             "opponent": "Burton Albion",
@@ -1094,18 +1094,21 @@
             "source": "https://www.thefishy.uk/leaguetable.php?season=24&table=21",
             "date": "2026-12-06",
             "competition": "Cup"
-          }
-        ],
-        "unresolvedOpponents": [
+          },
           {
             "opponent": "Hornchurch",
+            "matchedName": "AFC Hornchurch",
+            "league": "National League",
+            "position": 14,
+            "tableAsOf": "2026-12-20",
+            "source": "https://www.footballwebpages.co.uk/hornchurch/league-table",
             "date": "2026-11-07",
-            "competition": "Cup",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
+            "competition": "Cup"
           }
         ],
+        "unresolvedOpponents": [],
         "opponentQualityScore": null,
-        "note": "Some opponent mappings are verified from dated league tables; unresolved opponents remain unscored. No opponent-quality score applied."
+        "note": "All 10 opponents mapped to dated competition tables. No opponent-quality score or team rating recalculation applied pending a documented scoring pass."
       },
       "auditedLeague": "EFL League One",
       "auditedLeaguePosition": 23
@@ -3583,11 +3586,11 @@
       ],
       "opponentAudit": {
         "auditBatchId": "2026-12-22-OA1",
-        "status": "partial",
+        "status": "complete",
         "ownLeague": "EFL League One",
         "ownLeaguePosition": 13,
-        "mappedOpponentCount": 8,
-        "unresolvedOpponentCount": 2,
+        "mappedOpponentCount": 10,
+        "unresolvedOpponentCount": 0,
         "mappedOpponents": [
           {
             "opponent": "Leyton Orient",
@@ -3668,24 +3671,31 @@
             "source": "https://www.plstandings.com/competitions/league-one",
             "date": "2026-10-31",
             "competition": "club match"
-          }
-        ],
-        "unresolvedOpponents": [
+          },
           {
             "opponent": "Guiseley",
+            "matchedName": "Guiseley",
+            "league": "Northern Premier League Premier Division",
+            "position": 5,
+            "tableAsOf": "2026-12-15",
+            "source": "https://www.thenpl.co.uk/match/6a590655ce9ef452b61f3560",
             "date": "2026-12-07",
-            "competition": "Cup",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
+            "competition": "Cup"
           },
           {
             "opponent": "Altrincham",
+            "matchedName": "Altrincham",
+            "league": "National League",
+            "position": 9,
+            "tableAsOf": "2026-12-20",
+            "source": "https://leaguesmap.com/league/national-league-england/",
             "date": "2026-11-07",
-            "competition": "Cup",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
+            "competition": "Cup"
           }
         ],
+        "unresolvedOpponents": [],
         "opponentQualityScore": null,
-        "note": "Some opponent mappings are verified from dated league tables; unresolved opponents remain unscored. No opponent-quality score applied."
+        "note": "All 10 opponents mapped to dated competition tables. No opponent-quality score or team rating recalculation applied pending a documented scoring pass."
       },
       "auditedLeague": "EFL League One",
       "auditedLeaguePosition": 13
@@ -3974,11 +3984,11 @@
       ],
       "opponentAudit": {
         "auditBatchId": "2026-12-22-OA1",
-        "status": "partial",
+        "status": "complete",
         "ownLeague": "Thai League 1",
         "ownLeaguePosition": 6,
-        "mappedOpponentCount": 9,
-        "unresolvedOpponentCount": 1,
+        "mappedOpponentCount": 10,
+        "unresolvedOpponentCount": 0,
         "mappedOpponents": [
           {
             "opponent": "Bangkok United",
@@ -4069,18 +4079,21 @@
             "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-10-17",
             "competition": "club match"
-          }
-        ],
-        "unresolvedOpponents": [
+          },
           {
             "opponent": "Thap Luang United",
+            "matchedName": "Thap Luang United",
+            "league": "Thai League 3 - Western",
+            "position": 6,
+            "tableAsOf": "2026-12-08",
+            "source": "https://www.besoccer.com/team/thap-luang-united-fc",
             "date": "2026-10-21",
-            "competition": "club match",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
+            "competition": "Thai FA Cup"
           }
         ],
+        "unresolvedOpponents": [],
         "opponentQualityScore": null,
-        "note": "Some opponent mappings are verified from dated league tables; unresolved opponents remain unscored. No opponent-quality score applied."
+        "note": "All 10 opponents mapped to dated competition tables. No opponent-quality score or team rating recalculation applied pending a documented scoring pass."
       },
       "auditedLeague": "Thai League 1",
       "auditedLeaguePosition": 7,
@@ -4355,11 +4368,11 @@
       ],
       "opponentAudit": {
         "auditBatchId": "2026-12-22-OA1",
-        "status": "partial",
+        "status": "complete",
         "ownLeague": "Primeira Liga",
         "ownLeaguePosition": 6,
-        "mappedOpponentCount": 9,
-        "unresolvedOpponentCount": 1,
+        "mappedOpponentCount": 10,
+        "unresolvedOpponentCount": 0,
         "mappedOpponents": [
           {
             "opponent": "Benfica",
@@ -4450,18 +4463,21 @@
             "source": "https://standingswidget.com/superliga-denmark/",
             "date": "2026-11-05",
             "competition": "Conference League"
-          }
-        ],
-        "unresolvedOpponents": [
+          },
           {
             "opponent": "SK Brann",
+            "matchedName": "SK Brann",
+            "league": "Eliteserien",
+            "position": 7,
+            "tableAsOf": "2026-12-01",
+            "source": "https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=206092&underside=tabellen",
             "date": "2026-12-10",
-            "competition": "Conference League",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
+            "competition": "Conference League"
           }
         ],
+        "unresolvedOpponents": [],
         "opponentQualityScore": null,
-        "note": "Some opponent mappings are verified from dated league tables; unresolved opponents remain unscored. No opponent-quality score applied."
+        "note": "All 10 opponents mapped to dated competition tables. No opponent-quality score or team rating recalculation applied pending a documented scoring pass."
       },
       "auditedLeague": "Primeira Liga",
       "auditedLeaguePosition": 6
@@ -4690,11 +4706,11 @@
       ],
       "opponentAudit": {
         "auditBatchId": "2026-12-22-OA1",
-        "status": "partial",
+        "status": "complete-with-unranked-cup-opponents",
         "ownLeague": "Thai League 1",
         "ownLeaguePosition": 7,
-        "mappedOpponentCount": 9,
-        "unresolvedOpponentCount": 1,
+        "mappedOpponentCount": 10,
+        "unresolvedOpponentCount": 0,
         "mappedOpponents": [
           {
             "opponent": "Samui United",
@@ -4785,18 +4801,23 @@
             "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-10-11",
             "competition": "club match"
-          }
-        ],
-        "unresolvedOpponents": [
+          },
           {
             "opponent": "Dome FC",
+            "matchedName": "Dome FC",
+            "league": "Thai FA Cup entrant; historical Thai League 3 participation",
+            "position": null,
+            "rankingStatus": "unranked-cup-entry",
+            "tableAsOf": null,
+            "source": "https://www.futbol24.com/team/Thailand/Dome-FC",
             "date": "2026-10-21",
-            "competition": "club match",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
+            "competition": "Thai FA Cup",
+            "note": "Current 2026-27 league table position not verified; no numeric rank assigned."
           }
         ],
+        "unresolvedOpponents": [],
         "opponentQualityScore": null,
-        "note": "Some opponent mappings are verified from dated league tables; unresolved opponents remain unscored. No opponent-quality score applied."
+        "note": "All 10 opponent identities and competition contexts reconciled. Numeric league ranks are recorded where verified; unranked cup entrants remain explicitly unscored. No opponent-quality score or team rating recalculation applied."
       },
       "auditedLeague": "Thai League 1",
       "auditedLeaguePosition": 10,
@@ -4966,11 +4987,11 @@
       ],
       "opponentAudit": {
         "auditBatchId": "2026-12-22-OA1",
-        "status": "partial",
+        "status": "complete",
         "ownLeague": "Primeira Liga",
         "ownLeaguePosition": 3,
-        "mappedOpponentCount": 9,
-        "unresolvedOpponentCount": 1,
+        "mappedOpponentCount": 10,
+        "unresolvedOpponentCount": 0,
         "mappedOpponents": [
           {
             "opponent": "Gil Vicente",
@@ -5061,18 +5082,21 @@
             "source": "https://tribuna.com/en/clubs/fatima/table/2026-2027/campeonato-de-portugal/",
             "date": "2026-11-21",
             "competition": "club match"
-          }
-        ],
-        "unresolvedOpponents": [
+          },
           {
             "opponent": "CS Maritimo",
+            "matchedName": "CS Marítimo",
+            "league": "Primeira Liga",
+            "position": 17,
+            "tableAsOf": "2026-12-20",
+            "source": "https://www.eurostandings.com/primeira-liga/table/2026-27",
             "date": "2026-12-04",
-            "competition": "club match",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
+            "competition": "club match"
           }
         ],
+        "unresolvedOpponents": [],
         "opponentQualityScore": null,
-        "note": "Some opponent mappings are verified from dated league tables; unresolved opponents remain unscored. No opponent-quality score applied."
+        "note": "All 10 opponents mapped to dated competition tables. No opponent-quality score or team rating recalculation applied pending a documented scoring pass."
       },
       "auditedLeague": "Primeira Liga",
       "auditedLeaguePosition": 3
@@ -5346,11 +5370,11 @@
       ],
       "opponentAudit": {
         "auditBatchId": "2026-12-22-OA1",
-        "status": "partial",
+        "status": "complete-with-unranked-cup-opponents",
         "ownLeague": "Thai League 1",
         "ownLeaguePosition": 3,
-        "mappedOpponentCount": 9,
-        "unresolvedOpponentCount": 1,
+        "mappedOpponentCount": 10,
+        "unresolvedOpponentCount": 0,
         "mappedOpponents": [
           {
             "opponent": "Rayong FC",
@@ -5441,18 +5465,23 @@
             "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-10-18",
             "competition": "club match"
-          }
-        ],
-        "unresolvedOpponents": [
+          },
           {
             "opponent": "Old Blood FC",
+            "matchedName": "Old Blood FC",
+            "league": "Unranked Thai FA Cup entrant",
+            "position": null,
+            "rankingStatus": "unranked-cup-entry",
+            "tableAsOf": null,
+            "source": "https://www.besoccer.com/team/old",
             "date": "2026-10-21",
-            "competition": "club match",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
+            "competition": "Thai FA Cup",
+            "note": "No current league table or ranking located; no numeric rank assigned."
           }
         ],
+        "unresolvedOpponents": [],
         "opponentQualityScore": null,
-        "note": "Some opponent mappings are verified from dated league tables; unresolved opponents remain unscored. No opponent-quality score applied."
+        "note": "All 10 opponent identities and competition contexts reconciled. Numeric league ranks are recorded where verified; unranked cup entrants remain explicitly unscored. No opponent-quality score or team rating recalculation applied."
       },
       "auditedLeague": "Thai League 1",
       "auditedLeaguePosition": 1,
@@ -5693,13 +5722,13 @@
     "method": "Manual research from Global Sports Archive team match histories; no API",
     "ratingMethod": "DT-0.1: weighted last-10 form 25%, attack 15%, defence 15%, consistency 15%, home/away 10%, opponent quality 20% neutral baseline pending verification",
     "ratingStatus": "First baseline calculated; provisional tiers only. Formal currentTier requires second consecutive evaluation per anti-fluctuation rule.",
-    "note": "Manual audit now maps 132/140 opponent entries; 8 unresolved entries retained without fabricated rankings. Team ratings remain provisional and unchanged.",
+    "note": "All 140 opponent entries across 14 researched teams are reconciled: 138 have verified numeric league positions and 2 are explicitly classified as unranked Thai FA Cup entrants. No invented ranks; opponent-quality scores and provisional team ratings remain unchanged pending a defined scoring pass.",
     "opponentAuditBatchId": "2026-12-22-OA1",
-    "opponentAuditStatus": "partial-needs-reconciliation"
+    "opponentAuditStatus": "reconciled-identities-ranks-and-unranked-cup-entrants"
   },
   "opponentAuditBatch": {
     "batchId": "2026-12-22-OA1",
-    "status": "partial-needs-reconciliation",
+    "status": "reconciled-with-unranked-cup-entrants",
     "method": "Manual research; no API; standings snapshots dated per source",
     "referenceDate": "2026-12-22",
     "teamCount": 14,
@@ -5775,8 +5804,8 @@
         }
       },
       "Primeira Liga": {
-        "url": "https://fr.wikipedia.org/wiki/Championnat_du_Portugal_de_football_2026-2027",
-        "asOf": "2026-12-14",
+        "url": "https://www.eurostandings.com/primeira-liga/table/2026-27",
+        "asOf": "2026-12-20",
         "ranks": {
           "FC Porto": 1,
           "Benfica": 2,
@@ -5790,7 +5819,8 @@
           "FC Alverca": 9,
           "Famalicao": 10,
           "Famalicão": 10,
-          "CD Nacional": 11
+          "CD Nacional": 11,
+          "CS Marítimo": 17
         }
       },
       "Liga Portugal 2": {
@@ -5985,6 +6015,35 @@
           "Atlético CP": 2,
           "Atletico CP": 2
         }
+      },
+      "National League": {
+        "url": "https://leaguesmap.com/league/national-league-england/",
+        "asOf": "2026-12-20",
+        "ranks": {
+          "Altrincham": 9,
+          "Hornchurch": 14
+        }
+      },
+      "Northern Premier League Premier Division": {
+        "url": "https://www.thenpl.co.uk/match/6a590655ce9ef452b61f3560",
+        "asOf": "2026-12-15",
+        "ranks": {
+          "Guiseley": 5
+        }
+      },
+      "Eliteserien": {
+        "url": "https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=206092&underside=tabellen",
+        "asOf": "2026-12-01",
+        "ranks": {
+          "SK Brann": 7
+        }
+      },
+      "Thai League 3 - Western": {
+        "url": "https://www.besoccer.com/team/thap-luang-united-fc",
+        "asOf": "2026-12-08",
+        "ranks": {
+          "Thap Luang United": 6
+        }
       }
     },
     "verifiedLeagueMappings": [
@@ -6081,9 +6140,11 @@
       }
     ],
     "opponentStrengthScoresApplied": false,
-    "nextAction": "Reconcile the remaining 8 unresolved opponents against reliable dated competition tables before scoring opponent strength and recalculating ratings.",
-    "note": "Completed a final research pass and added 11 verified opponent mappings from dated league tables. 132 of 140 opponent entries mapped; 8 remain unresolved. No opponent-quality score or team rating changes applied because the remaining entries cannot be safely ranked.",
-    "mappedOpponentEntries": 132,
-    "unresolvedOpponentEntries": 8
+    "nextAction": "Keep two unranked cup entrants explicitly unscored; define and validate the opponent-quality scoring formula before recalculating team ratings.",
+    "note": "All 140 opponent entries reconciled. 138 have a verified dated league position; Dome FC and Old Blood FC are identified as Thai FA Cup entrants without a verified current league ranking and remain unscored. No fabricated ranks or rating changes.",
+    "mappedOpponentEntries": 140,
+    "unresolvedOpponentEntries": 0,
+    "rankedOpponentEntries": 138,
+    "unrankedOpponentEntries": 2
   }
 }
