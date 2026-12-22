@@ -32,7 +32,31 @@
       ]
     },
     "initialRatingStatus": "unrated",
-    "confidence": "unassigned until manual verification"
+    "confidence": "unassigned until manual verification",
+    "teamTierMethodology": {
+      "version": "TEAM-BASE-1.0",
+      "scope": "global",
+      "factors": [
+        "คุณภาพผู้เล่นตัวจริง",
+        "คุณภาพตัวสำรองและความลึกขุมกำลัง",
+        "ชื่อชั้นและประวัติสโมสร",
+        "ระดับการแข่งขันและประสบการณ์ระดับสูง"
+      ],
+      "note": "Team Tier เป็นคุณภาพพื้นฐานของสโมสร ไม่ใช้ฟอร์ม 10 นัดล่าสุดเป็นตัวกำหนด"
+    },
+    "teamFormMethodology": {
+      "version": "FORM-1.0",
+      "window": 10,
+      "factors": [
+        "ผลแพ้ชนะเสมอ",
+        "ประตูได้เสีย",
+        "ความสม่ำเสมอ",
+        "เหย้า/เยือน",
+        "คุณภาพคู่แข่ง"
+      ],
+      "note": "Team Form แยกจาก Team Tier; ต้องมีผลการแข่งขันที่ตรวจสอบได้เพียงพอ"
+    },
+    "legacyRatingRetainedAsHistory": true
   },
   "teamCount": 146,
   "teams": [
@@ -49,7 +73,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-002",
@@ -64,7 +102,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-003",
@@ -330,7 +382,21 @@
       "auditedLeaguePosition": 8,
       "auditedLeagueStatus": "league classification supported by existing 10-match team-history source; exact table rank not extracted",
       "auditedLeagueTableAsOf": "2026-12-14",
-      "auditedLeagueSource": "https://fr.wikipedia.org/wiki/Championnat_du_Portugal_de_football_2026-2027"
+      "auditedLeagueSource": "https://fr.wikipedia.org/wiki/Championnat_du_Portugal_de_football_2026-2027",
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": "D",
+        "score": 45.5,
+        "sampleSize": 10,
+        "status": "provisional-from-existing-last10-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-004",
@@ -345,7 +411,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-005",
@@ -360,7 +440,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-006",
@@ -375,7 +469,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-007",
@@ -390,7 +498,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-008",
@@ -405,7 +527,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-009",
@@ -420,7 +556,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-010",
@@ -435,7 +585,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-011",
@@ -450,7 +614,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-012",
@@ -465,7 +643,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-013",
@@ -480,7 +672,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-014",
@@ -495,7 +701,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-015",
@@ -510,7 +730,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-016",
@@ -525,7 +759,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "S",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-017",
@@ -788,7 +1036,21 @@
         "note": "All opponent entries mapped; pending cross-check before opponent-quality scoring."
       },
       "auditedLeague": "EFL League Two",
-      "auditedLeaguePosition": 1
+      "auditedLeaguePosition": 1,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": "C",
+        "score": 67.9,
+        "sampleSize": 10,
+        "status": "provisional-from-existing-last10-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-018",
@@ -803,7 +1065,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-019",
@@ -818,7 +1094,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-020",
@@ -833,7 +1123,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-021",
@@ -848,7 +1152,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-022",
@@ -1111,7 +1429,21 @@
         "note": "All 10 opponents mapped to dated competition tables. No opponent-quality score or team rating recalculation applied pending a documented scoring pass."
       },
       "auditedLeague": "EFL League One",
-      "auditedLeaguePosition": 23
+      "auditedLeaguePosition": 23,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": "D",
+        "score": 40.8,
+        "sampleSize": 10,
+        "status": "provisional-from-existing-last10-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-023",
@@ -1126,7 +1458,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-024",
@@ -1141,7 +1487,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-025",
@@ -1156,7 +1516,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-026",
@@ -1171,7 +1545,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-027",
@@ -1186,7 +1574,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-028",
@@ -1201,7 +1603,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-029",
@@ -1216,7 +1632,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-030",
@@ -1231,7 +1661,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-031",
@@ -1246,7 +1690,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-032",
@@ -1261,7 +1719,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "D",
+        "confidence": "low",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-033",
@@ -1276,7 +1748,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-034",
@@ -1291,7 +1777,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-035",
@@ -1306,7 +1806,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-036",
@@ -1321,7 +1835,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-037",
@@ -1336,7 +1864,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-038",
@@ -1351,7 +1893,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-039",
@@ -1366,7 +1922,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-040",
@@ -1630,7 +2200,21 @@
       },
       "auditedLeague": "Thai League 1",
       "auditedLeaguePosition": 13,
-      "auditedLeagueTableAsOf": "2026-12-07"
+      "auditedLeagueTableAsOf": "2026-12-07",
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": "D",
+        "score": 55.7,
+        "sampleSize": 10,
+        "status": "provisional-from-existing-last10-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-041",
@@ -1645,7 +2229,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-042",
@@ -1660,7 +2258,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-043",
@@ -1675,7 +2287,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-044",
@@ -1690,7 +2316,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-045",
@@ -1705,7 +2345,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-046",
@@ -1720,7 +2374,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-047",
@@ -1735,7 +2403,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-048",
@@ -1750,7 +2432,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-049",
@@ -1765,7 +2461,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-050",
@@ -2030,7 +2740,21 @@
       "auditedLeague": "Primeira Liga",
       "auditedLeaguePosition": 18,
       "auditedLeagueTableAsOf": "2026-12-14",
-      "auditedLeagueSource": "https://fr.wikipedia.org/wiki/Championnat_du_Portugal_de_football_2026-2027"
+      "auditedLeagueSource": "https://fr.wikipedia.org/wiki/Championnat_du_Portugal_de_football_2026-2027",
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": "D",
+        "score": 35.2,
+        "sampleSize": 10,
+        "status": "provisional-from-existing-last10-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-051",
@@ -2045,7 +2769,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-052",
@@ -2060,7 +2798,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-053",
@@ -2075,7 +2827,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-054",
@@ -2090,7 +2856,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-055",
@@ -2105,7 +2885,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-056",
@@ -2120,7 +2914,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-057",
@@ -2135,7 +2943,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-058",
@@ -2150,7 +2972,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-059",
@@ -2165,7 +3001,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-060",
@@ -2180,7 +3030,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-061",
@@ -2195,7 +3059,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-062",
@@ -2210,7 +3088,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-063",
@@ -2225,7 +3117,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-064",
@@ -2240,7 +3146,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-065",
@@ -2503,7 +3423,21 @@
         "note": "No opponent-quality score applied yet. A complete and reconciled opponent dataset is required before recalculating the 20% rating component."
       },
       "auditedLeague": "Serie A",
-      "auditedLeaguePosition": 2
+      "auditedLeaguePosition": 2,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": "C",
+        "score": 69.4,
+        "sampleSize": 10,
+        "status": "provisional-from-existing-last10-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-066",
@@ -2518,7 +3452,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "D",
+        "confidence": "low",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-067",
@@ -2533,7 +3481,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-068",
@@ -2548,7 +3510,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-069",
@@ -2563,7 +3539,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-070",
@@ -2578,7 +3568,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-071",
@@ -2593,7 +3597,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-072",
@@ -2608,7 +3626,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-073",
@@ -2623,7 +3655,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-074",
@@ -2638,7 +3684,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-075",
@@ -2901,7 +3961,21 @@
         "note": "No opponent-quality score applied yet. A complete and reconciled opponent dataset is required before recalculating the 20% rating component."
       },
       "auditedLeague": "Serie A",
-      "auditedLeaguePosition": 1
+      "auditedLeaguePosition": 1,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": "B",
+        "score": 78.7,
+        "sampleSize": 10,
+        "status": "provisional-from-existing-last10-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-076",
@@ -2916,7 +3990,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-077",
@@ -3180,7 +4268,21 @@
       },
       "auditedLeague": "EFL League One",
       "auditedLeaguePosition": 8,
-      "auditedLeagueTableAsOf": "2026-12-21"
+      "auditedLeagueTableAsOf": "2026-12-21",
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": "C",
+        "score": 64.1,
+        "sampleSize": 10,
+        "status": "provisional-from-existing-last10-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-078",
@@ -3195,7 +4297,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-079",
@@ -3210,7 +4326,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-080",
@@ -3225,7 +4355,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "S",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-081",
@@ -3240,7 +4384,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-082",
@@ -3255,7 +4413,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-083",
@@ -3270,7 +4442,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-084",
@@ -3285,7 +4471,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "S",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-085",
@@ -3300,7 +4500,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-086",
@@ -3315,7 +4529,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-087",
@@ -3330,7 +4558,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-088",
@@ -3345,7 +4587,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-089",
@@ -3360,7 +4616,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-090",
@@ -3375,7 +4645,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-091",
@@ -3390,7 +4674,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-092",
@@ -3405,7 +4703,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-093",
@@ -3420,7 +4732,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-094",
@@ -3435,7 +4761,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-095",
@@ -3698,7 +5038,21 @@
         "note": "All 10 opponents mapped to dated competition tables. No opponent-quality score or team rating recalculation applied pending a documented scoring pass."
       },
       "auditedLeague": "EFL League One",
-      "auditedLeaguePosition": 13
+      "auditedLeaguePosition": 13,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": "C",
+        "score": 68.8,
+        "sampleSize": 10,
+        "status": "provisional-from-existing-last10-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-096",
@@ -3713,7 +5067,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-097",
@@ -3728,7 +5096,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-098",
@@ -3743,7 +5125,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-099",
@@ -3758,7 +5154,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-100",
@@ -3773,7 +5183,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-101",
@@ -3788,7 +5212,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-102",
@@ -3803,7 +5241,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-103",
@@ -3818,7 +5270,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-104",
@@ -3833,7 +5299,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-105",
@@ -4097,7 +5577,21 @@
       },
       "auditedLeague": "Thai League 1",
       "auditedLeaguePosition": 7,
-      "auditedLeagueTableAsOf": "2026-12-07"
+      "auditedLeagueTableAsOf": "2026-12-07",
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": "D",
+        "score": 54.1,
+        "sampleSize": 10,
+        "status": "provisional-from-existing-last10-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-106",
@@ -4112,7 +5606,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-107",
@@ -4127,7 +5635,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-108",
@@ -4142,7 +5664,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "S",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-109",
@@ -4157,7 +5693,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-110",
@@ -4172,7 +5722,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-111",
@@ -4187,7 +5751,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-112",
@@ -4202,7 +5780,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-113",
@@ -4217,7 +5809,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-114",
@@ -4480,7 +6086,21 @@
         "note": "All 10 opponents mapped to dated competition tables. No opponent-quality score or team rating recalculation applied pending a documented scoring pass."
       },
       "auditedLeague": "Primeira Liga",
-      "auditedLeaguePosition": 6
+      "auditedLeaguePosition": 6,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": "C",
+        "score": 64.6,
+        "sampleSize": 10,
+        "status": "provisional-from-existing-last10-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-115",
@@ -4495,7 +6115,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-116",
@@ -4510,7 +6144,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-117",
@@ -4525,7 +6173,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-118",
@@ -4540,7 +6202,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-119",
@@ -4555,7 +6231,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-120",
@@ -4821,7 +6511,21 @@
       },
       "auditedLeague": "Thai League 1",
       "auditedLeaguePosition": 10,
-      "auditedLeagueTableAsOf": "2026-12-07"
+      "auditedLeagueTableAsOf": "2026-12-07",
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": "C",
+        "score": 67.4,
+        "sampleSize": 10,
+        "status": "provisional-from-existing-last10-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-121",
@@ -4836,7 +6540,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-122",
@@ -5099,7 +6817,21 @@
         "note": "All 10 opponents mapped to dated competition tables. No opponent-quality score or team rating recalculation applied pending a documented scoring pass."
       },
       "auditedLeague": "Primeira Liga",
-      "auditedLeaguePosition": 3
+      "auditedLeaguePosition": 3,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": "B",
+        "score": 72.3,
+        "sampleSize": 10,
+        "status": "provisional-from-existing-last10-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-123",
@@ -5114,7 +6846,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-124",
@@ -5129,7 +6875,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-125",
@@ -5144,7 +6904,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-126",
@@ -5159,7 +6933,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-127",
@@ -5174,7 +6962,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-128",
@@ -5189,7 +6991,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-129",
@@ -5204,7 +7020,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-130",
@@ -5219,7 +7049,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-131",
@@ -5485,7 +7329,21 @@
       },
       "auditedLeague": "Thai League 1",
       "auditedLeaguePosition": 1,
-      "auditedLeagueTableAsOf": "2026-12-07"
+      "auditedLeagueTableAsOf": "2026-12-07",
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": "D",
+        "score": 59.5,
+        "sampleSize": 10,
+        "status": "provisional-from-existing-last10-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-132",
@@ -5500,7 +7358,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-133",
@@ -5515,7 +7387,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-134",
@@ -5530,7 +7416,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-135",
@@ -5545,7 +7445,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-136",
@@ -5560,7 +7474,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-137",
@@ -5575,7 +7503,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-138",
@@ -5590,7 +7532,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-139",
@@ -5605,7 +7561,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-140",
@@ -5620,7 +7590,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-141",
@@ -5635,7 +7619,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-142",
@@ -5650,7 +7648,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-143",
@@ -5665,7 +7677,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "A",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-144",
@@ -5680,7 +7706,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-145",
@@ -5695,7 +7735,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "C",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     },
     {
       "teamId": "TEAM-146",
@@ -5710,7 +7764,21 @@
       "ratingStatus": "unrated",
       "confidence": null,
       "last10Matches": [],
-      "rating": null
+      "rating": null,
+      "teamTier": {
+        "tier": "B",
+        "confidence": "medium",
+        "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
+        "methodologyVersion": "TEAM-BASE-1.0",
+        "evaluatedAt": "2026-12-22"
+      },
+      "teamForm": {
+        "tier": null,
+        "score": null,
+        "sampleSize": 0,
+        "status": "insufficient-verified-match-data",
+        "methodologyVersion": "FORM-LEGACY-0.1"
+      }
     }
   ],
   "researchBatch": {
@@ -6146,5 +8214,6 @@
     "unresolvedOpponentEntries": 0,
     "rankedOpponentEntries": 138,
     "unrankedOpponentEntries": 2
-  }
+  },
+  "teamTierCoverage": 146
 }
