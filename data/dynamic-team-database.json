@@ -66,7 +66,49 @@
       ],
       "note": "Team Form แยกจาก Team Tier; ต้องมีผลการแข่งขันที่ตรวจสอบได้เพียงพอ"
     },
-    "legacyRatingRetainedAsHistory": true
+    "legacyRatingRetainedAsHistory": true,
+    "leagueTierMethodology": {
+      "version": "LEAGUE-BASE-1.0",
+      "scope": "global",
+      "weights": {
+        "averageClubStrength": 35,
+        "topClubStrength": 25,
+        "continentalPerformance": 20,
+        "depthAndCompetitiveness": 15,
+        "talentAndResources": 5
+      },
+      "tierBands": {
+        "S": [
+          85,
+          100
+        ],
+        "A": [
+          78,
+          84
+        ],
+        "B": [
+          65,
+          77
+        ],
+        "C": [
+          55,
+          64
+        ],
+        "D": [
+          0,
+          54
+        ]
+      },
+      "dimensions": [
+        "ค่าเฉลี่ยความแข็งแกร่งสโมสรทั้งลีก",
+        "คุณภาพสโมสรหัวตาราง Top 5/Top 10",
+        "ผลงานสโมสรในทวีป",
+        "ความลึกและการแข่งขันภายในลีก",
+        "คุณภาพนักเตะและทรัพยากร"
+      ],
+      "separation": "League Tier เป็นคุณภาพเฉลี่ยของลีก; Team Tier เป็นคุณภาพขุมกำลังของสโมสร; Team Form เป็นผลงานช่วงล่าสุด แยกกันทั้งหมด",
+      "note": "คะแนน Football Ace เป็นดัชนีสังเคราะห์ ไม่ใช่คะแนนดิบของแหล่งข้อมูลภายนอก; ลด confidence เมื่อไม่มีข้อมูลเทียบตรง"
+    }
   },
   "teamCount": 146,
   "teams": [
@@ -106,6 +148,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "บุนเดสลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 91,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -144,6 +193,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "เซเรียอา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 90,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -425,6 +481,13 @@
         "sampleSize": 10,
         "status": "provisional-from-existing-last10-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "Liga Portugal",
+      "leagueTier": {
+        "tier": "A",
+        "score": 82,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -463,6 +526,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "Saudi Pro League",
+      "leagueTier": {
+        "tier": "B",
+        "score": 74,
+        "confidence": "medium",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -501,6 +571,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "Saudi Pro League",
+      "leagueTier": {
+        "tier": "B",
+        "score": 74,
+        "confidence": "medium",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -531,6 +608,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "Saudi Pro League",
+      "leagueTier": {
+        "tier": "B",
+        "score": 74,
+        "confidence": "medium",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -569,6 +653,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "Saudi Pro League",
+      "leagueTier": {
+        "tier": "B",
+        "score": 74,
+        "confidence": "medium",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -599,6 +690,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "ลาลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 92,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -637,6 +735,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "พรีเมียร์ลีก",
+      "leagueTier": {
+        "tier": "S",
+        "score": 98,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -675,6 +780,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "พรีเมียร์ลีก",
+      "leagueTier": {
+        "tier": "S",
+        "score": 98,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -713,6 +825,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "เซเรียอา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 90,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -743,6 +862,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "ลาลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 92,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -781,6 +907,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "ลาลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 92,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -811,6 +944,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "J1 League",
+      "leagueTier": {
+        "tier": "B",
+        "score": 75,
+        "confidence": "medium",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -851,6 +991,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "ไทยลีก 1",
+      "leagueTier": {
+        "tier": "C",
+        "score": 61,
+        "confidence": "medium-low",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -889,6 +1036,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "ลาลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 92,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -1167,6 +1321,13 @@
         "sampleSize": 10,
         "status": "provisional-from-existing-last10-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "EFL League Two",
+      "leagueTier": {
+        "tier": "D",
+        "score": 52,
+        "confidence": "low",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -1205,6 +1366,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "บุนเดสลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 91,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -1243,6 +1411,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "Liga Portugal",
+      "leagueTier": {
+        "tier": "A",
+        "score": 82,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -1273,6 +1448,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "แชมเปี้ยนชิพ",
+      "leagueTier": {
+        "tier": "A",
+        "score": 81,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -1303,6 +1485,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "แชมเปี้ยนชิพ",
+      "leagueTier": {
+        "tier": "A",
+        "score": 81,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -1581,6 +1770,13 @@
         "sampleSize": 10,
         "status": "provisional-from-existing-last10-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "EFL League One",
+      "leagueTier": {
+        "tier": "C",
+        "score": 60,
+        "confidence": "low",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -1619,6 +1815,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "เซเรียอา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 90,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -1649,6 +1852,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "แชมเปี้ยนชิพ",
+      "leagueTier": {
+        "tier": "A",
+        "score": 81,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -1687,6 +1897,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "บุนเดสลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 91,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -1717,6 +1934,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "บุนเดสลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 91,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -1755,6 +1979,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "พรีเมียร์ลีก",
+      "leagueTier": {
+        "tier": "S",
+        "score": 98,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -1793,6 +2024,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "พรีเมียร์ลีก",
+      "leagueTier": {
+        "tier": "S",
+        "score": 98,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -1831,6 +2069,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "พรีเมียร์ลีก",
+      "leagueTier": {
+        "tier": "S",
+        "score": 98,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -1861,6 +2106,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "แชมเปี้ยนชิพ",
+      "leagueTier": {
+        "tier": "A",
+        "score": 81,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -1899,6 +2151,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "ไทยลีก 1",
+      "leagueTier": {
+        "tier": "C",
+        "score": 61,
+        "confidence": "medium-low",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -1929,6 +2188,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "แชมเปี้ยนชิพ",
+      "leagueTier": {
+        "tier": "A",
+        "score": 81,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -1967,6 +2233,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "เซเรียอา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 90,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -1997,6 +2270,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "แชมเปี้ยนชิพ",
+      "leagueTier": {
+        "tier": "A",
+        "score": 81,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -2035,6 +2315,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "ลาลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 92,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -2065,6 +2352,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "A-League",
+      "leagueTier": {
+        "tier": "C",
+        "score": 60,
+        "confidence": "medium-low",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -2095,6 +2389,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "J1 League",
+      "leagueTier": {
+        "tier": "B",
+        "score": 75,
+        "confidence": "medium",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -2125,6 +2426,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "แชมเปี้ยนชิพ",
+      "leagueTier": {
+        "tier": "A",
+        "score": 81,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -2163,6 +2471,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "พรีเมียร์ลีก",
+      "leagueTier": {
+        "tier": "S",
+        "score": 98,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -2450,6 +2765,13 @@
         "sampleSize": 10,
         "status": "provisional-from-existing-last10-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "ไทยลีก 1",
+      "leagueTier": {
+        "tier": "C",
+        "score": 61,
+        "confidence": "medium-low",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -2488,6 +2810,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "ไทยลีก 1",
+      "leagueTier": {
+        "tier": "C",
+        "score": 61,
+        "confidence": "medium-low",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -2526,6 +2855,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "เซเรียอา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 90,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -2564,6 +2900,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "พรีเมียร์ลีก",
+      "leagueTier": {
+        "tier": "S",
+        "score": 98,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -2602,6 +2945,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "พรีเมียร์ลีก",
+      "leagueTier": {
+        "tier": "S",
+        "score": 98,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -2632,6 +2982,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "ลาลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 92,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -2662,6 +3019,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "แชมเปี้ยนชิพ",
+      "leagueTier": {
+        "tier": "A",
+        "score": 81,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -2700,6 +3064,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "บุนเดสลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 91,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -2738,6 +3109,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "ลาลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 92,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -2776,6 +3154,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "ลาลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 92,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -3056,6 +3441,13 @@
         "sampleSize": 10,
         "status": "provisional-from-existing-last10-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "Liga Portugal",
+      "leagueTier": {
+        "tier": "A",
+        "score": 82,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -3094,6 +3486,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "พรีเมียร์ลีก",
+      "leagueTier": {
+        "tier": "S",
+        "score": 98,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -3124,6 +3523,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "J1 League",
+      "leagueTier": {
+        "tier": "B",
+        "score": 75,
+        "confidence": "medium",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -3154,6 +3560,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "Liga Portugal",
+      "leagueTier": {
+        "tier": "A",
+        "score": 82,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -3192,6 +3605,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "บุนเดสลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 91,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -3230,6 +3650,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "J1 League",
+      "leagueTier": {
+        "tier": "B",
+        "score": 75,
+        "confidence": "medium",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -3268,6 +3695,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "Liga Portugal",
+      "leagueTier": {
+        "tier": "A",
+        "score": 82,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -3306,6 +3740,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "J1 League",
+      "leagueTier": {
+        "tier": "B",
+        "score": 75,
+        "confidence": "medium",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -3344,6 +3785,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "เซเรียอา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 90,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -3382,6 +3830,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "พรีเมียร์ลีก",
+      "leagueTier": {
+        "tier": "S",
+        "score": 98,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -3420,6 +3875,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "J1 League",
+      "leagueTier": {
+        "tier": "B",
+        "score": 75,
+        "confidence": "medium",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -3450,6 +3912,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "เซเรียอา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 90,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -3480,6 +3949,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "ลาลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 92,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -3518,6 +3994,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "บุนเดสลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 91,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -3556,6 +4039,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "พรีเมียร์ลีก",
+      "leagueTier": {
+        "tier": "S",
+        "score": 98,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -3834,6 +4324,13 @@
         "sampleSize": 10,
         "status": "provisional-from-existing-last10-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "เซเรียอา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 90,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -3872,6 +4369,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "พรีเมียร์ลีก",
+      "leagueTier": {
+        "tier": "S",
+        "score": 98,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -3902,6 +4406,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "J1 League",
+      "leagueTier": {
+        "tier": "B",
+        "score": 75,
+        "confidence": "medium",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -3940,6 +4451,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "เซเรียอา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 90,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -3978,6 +4496,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "J1 League",
+      "leagueTier": {
+        "tier": "B",
+        "score": 75,
+        "confidence": "medium",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -4016,6 +4541,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "J1 League",
+      "leagueTier": {
+        "tier": "B",
+        "score": 75,
+        "confidence": "medium",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -4054,6 +4586,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "J1 League",
+      "leagueTier": {
+        "tier": "B",
+        "score": 75,
+        "confidence": "medium",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -4084,6 +4623,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "Süper Lig",
+      "leagueTier": {
+        "tier": "A",
+        "score": 79,
+        "confidence": "medium",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -4114,6 +4660,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "J1 League",
+      "leagueTier": {
+        "tier": "B",
+        "score": 75,
+        "confidence": "medium",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -4154,6 +4707,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "ไทยลีก 1",
+      "leagueTier": {
+        "tier": "C",
+        "score": 61,
+        "confidence": "medium-low",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -4440,6 +5000,13 @@
         "sampleSize": 10,
         "status": "provisional-from-existing-last10-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "เซเรียอา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 90,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -4478,6 +5045,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "พรีเมียร์ลีก",
+      "leagueTier": {
+        "tier": "S",
+        "score": 98,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -4757,6 +5331,13 @@
         "sampleSize": 10,
         "status": "provisional-from-existing-last10-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "EFL League One",
+      "leagueTier": {
+        "tier": "C",
+        "score": 60,
+        "confidence": "low",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -4787,6 +5368,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "ลาลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 92,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -4817,6 +5405,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "แชมเปี้ยนชิพ",
+      "leagueTier": {
+        "tier": "A",
+        "score": 81,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -4855,6 +5450,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "พรีเมียร์ลีก",
+      "leagueTier": {
+        "tier": "S",
+        "score": 98,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -4885,6 +5487,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "A-League",
+      "leagueTier": {
+        "tier": "C",
+        "score": 60,
+        "confidence": "medium-low",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -4923,6 +5532,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "บุนเดสลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 91,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -4953,6 +5569,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "ลาลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 92,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -4991,6 +5614,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "พรีเมียร์ลีก",
+      "leagueTier": {
+        "tier": "S",
+        "score": 98,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -5029,6 +5659,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "พรีเมียร์ลีก",
+      "leagueTier": {
+        "tier": "S",
+        "score": 98,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -5059,6 +5696,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "แชมเปี้ยนชิพ",
+      "leagueTier": {
+        "tier": "A",
+        "score": 81,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -5089,6 +5733,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "แชมเปี้ยนชิพ",
+      "leagueTier": {
+        "tier": "A",
+        "score": 81,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -5119,6 +5770,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "J1 League",
+      "leagueTier": {
+        "tier": "B",
+        "score": 75,
+        "confidence": "medium",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -5149,6 +5807,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "เซเรียอา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 90,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -5179,6 +5844,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "J1 League",
+      "leagueTier": {
+        "tier": "B",
+        "score": 75,
+        "confidence": "medium",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -5217,6 +5889,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "เซเรียอา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 90,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -5255,6 +5934,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "พรีเมียร์ลีก",
+      "leagueTier": {
+        "tier": "S",
+        "score": 98,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -5285,6 +5971,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "แชมเปี้ยนชิพ",
+      "leagueTier": {
+        "tier": "A",
+        "score": 81,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -5323,6 +6016,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "พรีเมียร์ลีก",
+      "leagueTier": {
+        "tier": "S",
+        "score": 98,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -5601,6 +6301,13 @@
         "sampleSize": 10,
         "status": "provisional-from-existing-last10-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "EFL League One",
+      "leagueTier": {
+        "tier": "C",
+        "score": 60,
+        "confidence": "low",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -5631,6 +6338,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "ลาลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 92,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -5669,6 +6383,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "เซเรียอา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 90,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -5709,6 +6430,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "ไทยลีก 1",
+      "leagueTier": {
+        "tier": "C",
+        "score": 61,
+        "confidence": "medium-low",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -5739,6 +6467,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "แชมเปี้ยนชิพ",
+      "leagueTier": {
+        "tier": "A",
+        "score": 81,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -5769,6 +6504,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "แชมเปี้ยนชิพ",
+      "leagueTier": {
+        "tier": "A",
+        "score": 81,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -5799,6 +6541,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "แชมเปี้ยนชิพ",
+      "leagueTier": {
+        "tier": "A",
+        "score": 81,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -5829,6 +6578,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "ลาลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 92,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -5867,6 +6623,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "ไทยลีก 1",
+      "leagueTier": {
+        "tier": "C",
+        "score": 61,
+        "confidence": "medium-low",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -5905,6 +6668,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "ลาลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 92,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -6194,6 +6964,13 @@
         "sampleSize": 10,
         "status": "provisional-from-existing-last10-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "ไทยลีก 1",
+      "leagueTier": {
+        "tier": "C",
+        "score": 61,
+        "confidence": "medium-low",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -6232,6 +7009,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "บุนเดสลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 91,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -6270,6 +7054,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "ลาลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 92,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -6308,6 +7099,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "ลาลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 92,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -6346,6 +7144,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "ลาลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 92,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -6376,6 +7181,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "Liga Portugal",
+      "leagueTier": {
+        "tier": "A",
+        "score": 82,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -6414,6 +7226,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "เซเรียอา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 90,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -6452,6 +7271,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "J1 League",
+      "leagueTier": {
+        "tier": "B",
+        "score": 75,
+        "confidence": "medium",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -6490,6 +7316,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "เซเรียอา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 90,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -6768,6 +7601,13 @@
         "sampleSize": 10,
         "status": "provisional-from-existing-last10-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "Liga Portugal",
+      "leagueTier": {
+        "tier": "A",
+        "score": 82,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -6806,6 +7646,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "บุนเดสลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 91,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -6836,6 +7683,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "บุนเดสลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 91,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -6866,6 +7720,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "บุนเดสลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 91,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -6904,6 +7765,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "ลาลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 92,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -6934,6 +7802,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "J1 League",
+      "leagueTier": {
+        "tier": "B",
+        "score": 75,
+        "confidence": "medium",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -7223,6 +8098,13 @@
         "sampleSize": 10,
         "status": "provisional-from-existing-last10-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "ไทยลีก 1",
+      "leagueTier": {
+        "tier": "C",
+        "score": 61,
+        "confidence": "medium-low",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -7253,6 +8135,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "แชมเปี้ยนชิพ",
+      "leagueTier": {
+        "tier": "A",
+        "score": 81,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -7539,6 +8428,13 @@
         "sampleSize": 10,
         "status": "provisional-from-existing-last10-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "Liga Portugal",
+      "leagueTier": {
+        "tier": "A",
+        "score": 82,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -7569,6 +8465,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "แชมเปี้ยนชิพ",
+      "leagueTier": {
+        "tier": "A",
+        "score": 81,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -7607,6 +8510,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "พรีเมียร์ลีก",
+      "leagueTier": {
+        "tier": "S",
+        "score": 98,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -7637,6 +8547,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "บุนเดสลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 91,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -7667,6 +8584,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "แชมเปี้ยนชิพ",
+      "leagueTier": {
+        "tier": "A",
+        "score": 81,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -7697,6 +8621,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "J1 League",
+      "leagueTier": {
+        "tier": "B",
+        "score": 75,
+        "confidence": "medium",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -7727,6 +8658,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "เซเรียอา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 90,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -7765,6 +8703,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "พรีเมียร์ลีก",
+      "leagueTier": {
+        "tier": "S",
+        "score": 98,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -7803,6 +8748,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "Süper Lig",
+      "leagueTier": {
+        "tier": "A",
+        "score": 79,
+        "confidence": "medium",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -8092,6 +9044,13 @@
         "sampleSize": 10,
         "status": "provisional-from-existing-last10-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "ไทยลีก 1",
+      "leagueTier": {
+        "tier": "C",
+        "score": 61,
+        "confidence": "medium-low",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -8122,6 +9081,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "บุนเดสลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 91,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -8160,6 +9126,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "เซเรียอา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 90,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -8190,6 +9163,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "บุนเดสลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 91,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -8220,6 +9200,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "J1 League",
+      "leagueTier": {
+        "tier": "B",
+        "score": 75,
+        "confidence": "medium",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -8250,6 +9237,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "J1 League",
+      "leagueTier": {
+        "tier": "B",
+        "score": 75,
+        "confidence": "medium",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -8288,6 +9282,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "ลาลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 92,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -8318,6 +9319,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "เซเรียอา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 90,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -8356,6 +9364,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "บุนเดสลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 91,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -8394,6 +9409,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "ลาลีกา",
+      "leagueTier": {
+        "tier": "S",
+        "score": 92,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -8432,6 +9454,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "J1 League",
+      "leagueTier": {
+        "tier": "B",
+        "score": 75,
+        "confidence": "medium",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -8462,6 +9491,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "แชมเปี้ยนชิพ",
+      "leagueTier": {
+        "tier": "A",
+        "score": 81,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -8500,6 +9536,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "แชมเปี้ยนชิพ",
+      "leagueTier": {
+        "tier": "A",
+        "score": 81,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -8530,6 +9573,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "แชมเปี้ยนชิพ",
+      "leagueTier": {
+        "tier": "A",
+        "score": 81,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -8560,6 +9610,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "แชมเปี้ยนชิพ",
+      "leagueTier": {
+        "tier": "A",
+        "score": 81,
+        "confidence": "high",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     },
     {
@@ -8590,6 +9647,13 @@
         "sampleSize": 0,
         "status": "insufficient-verified-match-data",
         "methodologyVersion": "FORM-LEGACY-0.1"
+      },
+      "domesticLeague": "J1 League",
+      "leagueTier": {
+        "tier": "B",
+        "score": 75,
+        "confidence": "medium",
+        "methodologyVersion": "LEAGUE-BASE-1.0"
       }
     }
   ],
@@ -9036,5 +10100,347 @@
     "evaluatedAt": "2026-12-22",
     "caveat": "ครบทุกทีมในฐานข้อมูล แต่มีเพียงทีมที่มีข้อมูลมูลค่าขุมกำลังอ้างอิงเท่านั้นที่ได้ confidence ระดับกลาง; ทีมที่เหลือยังเป็นค่าประมาณ confidence ต่ำและต้องตรวจรายชื่อนักเตะ",
     "lowCoverageValueSignals": 4
+  },
+  "leagueTierDatabase": {
+    "version": "LEAGUE-BASE-1.0",
+    "evaluatedAt": "2026-12-22",
+    "scope": "global",
+    "ratingScale": "0-100 Football Ace composite score; not raw Opta/Argus ratings",
+    "weights": {
+      "averageClubStrength": 35,
+      "topClubStrength": 25,
+      "continentalPerformance": 20,
+      "depthAndCompetitiveness": 15,
+      "talentAndResources": 5
+    },
+    "tierBands": {
+      "S": [
+        85,
+        100
+      ],
+      "A": [
+        78,
+        84
+      ],
+      "B": [
+        65,
+        77
+      ],
+      "C": [
+        55,
+        64
+      ],
+      "D": [
+        0,
+        54
+      ]
+    },
+    "notes": [
+      "คะแนนเป็นดัชนีประเมินของ Football Ace ที่สังเคราะห์อันดับ/ค่าเฉลี่ยจากหลายแหล่ง ไม่ใช่คะแนนดิบของ Opta หรือ Argus",
+      "ลีกที่ไม่มีข้อมูลจัดอันดับสากลตรงกันใช้การประเมินจากระดับการแข่งขันและมี confidence ต่ำ",
+      "Supercoppa Italiana และ EFL Trophy เป็นรายการถ้วย ไม่จัดเป็นลีก; ทีมได้รับ League Tier ตามลีกอาชีพหลักของสโมสร"
+    ],
+    "sources": [
+      "https://theanalyst.com/articles/strongest-football-leagues-in-the-world-opta-power-rankings",
+      "https://en.as.com/soccer/mls-snubbed-again-opta-analysts-ranking-of-the-worlds-best-leagues-is-raising-eyebrows-f202609-n/",
+      "https://argus.football/blog/football-league-rankings",
+      "https://matchdayinsights.com/leagues/thailand-thai-league-1.html",
+      "https://matchdayinsights.com/leagues/australia-a-league.html"
+    ],
+    "leagues": [
+      {
+        "leagueId": "LEAGUE-001",
+        "name": "พรีเมียร์ลีก",
+        "englishName": "Premier League",
+        "country": "England",
+        "tier": "S",
+        "score": 98,
+        "confidence": "high",
+        "components": {
+          "averageClubStrength": 98,
+          "topClubStrength": 100,
+          "continentalPerformance": 98,
+          "depthAndCompetitiveness": 96,
+          "talentAndResources": 100
+        },
+        "basis": "เป็นลีกอันดับ 1 ในทั้ง Opta league comparison และ Argus; ค่าเฉลี่ยทีมและกลุ่มหัวตารางทิ้งห่างชัดเจน",
+        "evidence": [
+          "https://theanalyst.com/articles/strongest-football-leagues-in-the-world-opta-power-rankings",
+          "https://argus.football/blog/football-league-rankings"
+        ]
+      },
+      {
+        "leagueId": "LEAGUE-002",
+        "name": "ลาลีกา",
+        "englishName": "La Liga",
+        "country": "Spain",
+        "tier": "S",
+        "score": 92,
+        "confidence": "high",
+        "components": {
+          "averageClubStrength": 91,
+          "topClubStrength": 94,
+          "continentalPerformance": 95,
+          "depthAndCompetitiveness": 89,
+          "talentAndResources": 91
+        },
+        "basis": "ติดกลุ่ม 2–3 ของโลกจาก Opta และ Argus; ความแข็งแกร่งทีมชั้นนำและผลงานยุโรปสูง",
+        "evidence": [
+          "https://theanalyst.com/articles/strongest-football-leagues-in-the-world-opta-power-rankings",
+          "https://argus.football/blog/football-league-rankings"
+        ]
+      },
+      {
+        "leagueId": "LEAGUE-003",
+        "name": "บุนเดสลีกา",
+        "englishName": "Bundesliga",
+        "country": "Germany",
+        "tier": "S",
+        "score": 91,
+        "confidence": "high",
+        "components": {
+          "averageClubStrength": 90,
+          "topClubStrength": 92,
+          "continentalPerformance": 92,
+          "depthAndCompetitiveness": 91,
+          "talentAndResources": 90
+        },
+        "basis": "อยู่ในห้าอันดับแรกของทั้ง Opta และ Argus; ค่าเฉลี่ยสโมสรและคุณภาพทีมระดับบนแข็งแกร่ง",
+        "evidence": [
+          "https://theanalyst.com/articles/strongest-football-leagues-in-the-world-opta-power-rankings",
+          "https://argus.football/blog/football-league-rankings"
+        ]
+      },
+      {
+        "leagueId": "LEAGUE-004",
+        "name": "เซเรียอา",
+        "englishName": "Serie A",
+        "country": "Italy",
+        "tier": "S",
+        "score": 90,
+        "confidence": "high",
+        "components": {
+          "averageClubStrength": 89,
+          "topClubStrength": 91,
+          "continentalPerformance": 94,
+          "depthAndCompetitiveness": 87,
+          "talentAndResources": 90
+        },
+        "basis": "อยู่ในห้าอันดับแรกจาก Opta และ Argus; ผลงานสโมสรอิตาลีในเวทียุโรปช่วยหนุนคะแนน",
+        "evidence": [
+          "https://theanalyst.com/articles/strongest-football-leagues-in-the-world-opta-power-rankings",
+          "https://argus.football/blog/football-league-rankings"
+        ]
+      },
+      {
+        "leagueId": "LEAGUE-005",
+        "name": "ลีกเอิง",
+        "englishName": "Ligue 1",
+        "country": "France",
+        "tier": "S",
+        "score": 88,
+        "confidence": "high",
+        "components": {
+          "averageClubStrength": 88,
+          "topClubStrength": 90,
+          "continentalPerformance": 88,
+          "depthAndCompetitiveness": 86,
+          "talentAndResources": 94
+        },
+        "basis": "ติดห้าอันดับแรกของ Opta และ Argus; คุณภาพนักเตะและสโมสรหัวตารางสูง แม้ความลึกของลีกยังตามบางลีก",
+        "evidence": [
+          "https://theanalyst.com/articles/strongest-football-leagues-in-the-world-opta-power-rankings",
+          "https://argus.football/blog/football-league-rankings"
+        ]
+      },
+      {
+        "leagueId": "LEAGUE-006",
+        "name": "แชมเปี้ยนชิพ",
+        "englishName": "EFL Championship",
+        "country": "England",
+        "tier": "A",
+        "score": 81,
+        "confidence": "high",
+        "components": {
+          "averageClubStrength": 81,
+          "topClubStrength": 84,
+          "continentalPerformance": 72,
+          "depthAndCompetitiveness": 86,
+          "talentAndResources": 82
+        },
+        "basis": "Opta จัดอันดับ 10 และ Argus อันดับ 6 ของโลกในชุดข้อมูลปี 2026; เป็นลีกระดับสองที่มีคุณภาพสโมสรและความลึกสูงมาก",
+        "evidence": [
+          "https://theanalyst.com/articles/strongest-football-leagues-in-the-world-opta-power-rankings",
+          "https://argus.football/blog/football-league-rankings"
+        ]
+      },
+      {
+        "leagueId": "LEAGUE-007",
+        "name": "Liga Portugal",
+        "englishName": "Primeira Liga",
+        "country": "Portugal",
+        "tier": "A",
+        "score": 82,
+        "confidence": "high",
+        "components": {
+          "averageClubStrength": 82,
+          "topClubStrength": 89,
+          "continentalPerformance": 88,
+          "depthAndCompetitiveness": 75,
+          "talentAndResources": 79
+        },
+        "basis": "Opta จัดอันดับ 9 และ Argus อันดับ 8; สโมสรหัวแถวแข็งแกร่งระดับยุโรป แต่ช่องว่างระหว่างหัวตารางกับทีมกลาง/ท้ายค่อนข้างชัด",
+        "evidence": [
+          "https://theanalyst.com/articles/strongest-football-leagues-in-the-world-opta-power-rankings",
+          "https://argus.football/blog/football-league-rankings"
+        ]
+      },
+      {
+        "leagueId": "LEAGUE-008",
+        "name": "Süper Lig",
+        "englishName": "Turkish Süper Lig",
+        "country": "Türkiye",
+        "tier": "A",
+        "score": 79,
+        "confidence": "medium",
+        "components": {
+          "averageClubStrength": 78,
+          "topClubStrength": 83,
+          "continentalPerformance": 74,
+          "depthAndCompetitiveness": 77,
+          "talentAndResources": 80
+        },
+        "basis": "Opta จัดอันดับราว 11–14 และ Argus อันดับ 10 ในข้อมูลปี 2026; จัด A แต่ต่ำกว่า Championship และ Portugal",
+        "evidence": [
+          "https://en.as.com/soccer/mls-snubbed-again-opta-analysts-ranking-of-the-worlds-best-leagues-is-raising-eyebrows-f202609-n/",
+          "https://argus.football/blog/football-league-rankings"
+        ]
+      },
+      {
+        "leagueId": "LEAGUE-009",
+        "name": "J1 League",
+        "englishName": "J1 League",
+        "country": "Japan",
+        "tier": "B",
+        "score": 75,
+        "confidence": "medium",
+        "components": {
+          "averageClubStrength": 73,
+          "topClubStrength": 77,
+          "continentalPerformance": 78,
+          "depthAndCompetitiveness": 77,
+          "talentAndResources": 72
+        },
+        "basis": "Argus จัดอันดับ 28; แหล่ง Opta/รายงานที่อัปเดตปลายปีจัด J1 สูงกว่า Saudi ในค่าเฉลี่ยทีม แต่ยังต่ำกว่ากลุ่มลีก A",
+        "evidence": [
+          "https://argus.football/blog/football-league-rankings",
+          "https://matchdayinsights.com/leagues/japan-j1-league.html"
+        ]
+      },
+      {
+        "leagueId": "LEAGUE-010",
+        "name": "Saudi Pro League",
+        "englishName": "Saudi Pro League",
+        "country": "Saudi Arabia",
+        "tier": "B",
+        "score": 74,
+        "confidence": "medium",
+        "components": {
+          "averageClubStrength": 71,
+          "topClubStrength": 83,
+          "continentalPerformance": 72,
+          "depthAndCompetitiveness": 65,
+          "talentAndResources": 89
+        },
+        "basis": "Argus จัดอันดับ 14 แต่ Opta/ข้อมูลเปรียบเทียบอื่นให้ตำแหน่งต่ำกว่าอย่างชัดเจน; คะแนนสะท้อนทีมชั้นนำและทรัพยากรสูง แต่ความลึกของลีกยังไม่เท่ากลุ่ม A",
+        "evidence": [
+          "https://argus.football/blog/football-league-rankings",
+          "https://theanalyst.com/articles/strongest-football-leagues-in-the-world-opta-power-rankings"
+        ]
+      },
+      {
+        "leagueId": "LEAGUE-011",
+        "name": "ไทยลีก 1",
+        "englishName": "Thai League 1",
+        "country": "Thailand",
+        "tier": "C",
+        "score": 61,
+        "confidence": "medium-low",
+        "components": {
+          "averageClubStrength": 63,
+          "topClubStrength": 67,
+          "continentalPerformance": 48,
+          "depthAndCompetitiveness": 65,
+          "talentAndResources": 57
+        },
+        "basis": "แหล่งจัดอันดับสโมสรทั่วโลกจัดค่าเฉลี่ยไทยลีก 1 ที่อันดับ 67 จาก 187 ลีก ณ 20 ธ.ค. 2026; อยู่กลุ่มกลางค่อนไปล่าง ไม่ควรเทียบกับลีกเอเชียชั้นนำ",
+        "evidence": [
+          "https://matchdayinsights.com/leagues/thailand-thai-league-1.html"
+        ]
+      },
+      {
+        "leagueId": "LEAGUE-012",
+        "name": "A-League",
+        "englishName": "A-League Men",
+        "country": "Australia / New Zealand",
+        "tier": "C",
+        "score": 60,
+        "confidence": "medium-low",
+        "components": {
+          "averageClubStrength": 59,
+          "topClubStrength": 62,
+          "continentalPerformance": 55,
+          "depthAndCompetitiveness": 62,
+          "talentAndResources": 58
+        },
+        "basis": "แหล่งจัดอันดับสโมสรทั่วโลกให้ A-League อันดับ 76 จาก 187 ลีก ณ 21 ธ.ค. 2026; คุณภาพอยู่กลุ่มกลางค่อนไปล่างและยังห่าง J1/K League",
+        "evidence": [
+          "https://matchdayinsights.com/leagues/australia-a-league.html",
+          "https://pfa.net.au/wp-content/uploads/2024/11/PFA-ALM-Report-2324-2.pdf"
+        ]
+      },
+      {
+        "leagueId": "LEAGUE-013",
+        "name": "EFL League One",
+        "englishName": "EFL League One",
+        "country": "England",
+        "tier": "C",
+        "score": 60,
+        "confidence": "low",
+        "components": {
+          "averageClubStrength": 61,
+          "topClubStrength": 64,
+          "continentalPerformance": 51,
+          "depthAndCompetitiveness": 66,
+          "talentAndResources": 59
+        },
+        "basis": "ประเมินจากตำแหน่งระดับสามของระบบอังกฤษและคุณภาพขุมกำลังโดยรวม; ยังไม่มีอันดับลีกโลกที่เทียบตรงจากแหล่งเดียวกับลีกหลัก",
+        "evidence": [
+          "https://www.lcfc.com/fixtures-results/league-table",
+          "https://theanalyst.com/articles/strongest-football-leagues-in-the-world-opta-power-rankings"
+        ]
+      },
+      {
+        "leagueId": "LEAGUE-014",
+        "name": "EFL League Two",
+        "englishName": "EFL League Two",
+        "country": "England",
+        "tier": "D",
+        "score": 52,
+        "confidence": "low",
+        "components": {
+          "averageClubStrength": 53,
+          "topClubStrength": 55,
+          "continentalPerformance": 44,
+          "depthAndCompetitiveness": 57,
+          "talentAndResources": 50
+        },
+        "basis": "ประเมินจากตำแหน่งระดับสี่ของระบบอังกฤษและระดับขุมกำลัง; ไม่มีค่าเฉลี่ย Opta ที่เผยแพร่ให้เทียบตรงในชุดข้อมูลนี้",
+        "evidence": [
+          "https://en.wikipedia.org/wiki/2026%E2%80%9327_EFL_League_Two",
+          "https://theanalyst.com/articles/strongest-football-leagues-in-the-world-opta-power-rankings"
+        ]
+      }
+    ]
   }
 }
