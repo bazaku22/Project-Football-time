@@ -674,8 +674,8 @@
         "status": "partial",
         "ownLeague": "EFL League Two",
         "ownLeaguePosition": 1,
-        "mappedOpponentCount": 7,
-        "unresolvedOpponentCount": 3,
+        "mappedOpponentCount": 9,
+        "unresolvedOpponentCount": 1,
         "mappedOpponents": [
           {
             "opponent": "Grimsby Town",
@@ -728,6 +728,16 @@
             "competition": "club match"
           },
           {
+            "opponent": "Port Vale",
+            "matchedName": "Port Vale",
+            "league": "EFL League Two",
+            "position": 6,
+            "tableAsOf": "2026-12-21",
+            "source": "https://leaguesmap.com/league/efl-league-two/",
+            "date": "2026-11-21",
+            "competition": "club match"
+          },
+          {
             "opponent": "Leyton Orient",
             "matchedName": "Leyton Orient",
             "league": "EFL League One",
@@ -746,6 +756,16 @@
             "source": "https://www.efl.com/news/2026/december/19/sky-bet-league-two-results--table---stats/",
             "date": "2026-11-07",
             "competition": "club match"
+          },
+          {
+            "opponent": "Crewe Alexandra",
+            "matchedName": "Crewe Alexandra",
+            "league": "EFL League Two",
+            "position": 12,
+            "tableAsOf": "2026-12-21",
+            "source": "https://leaguesmap.com/league/efl-league-two/",
+            "date": "2026-10-31",
+            "competition": "club match"
           }
         ],
         "unresolvedOpponents": [
@@ -753,18 +773,6 @@
             "opponent": "Plymouth Parkway",
             "date": "2026-12-06",
             "competition": "Cup",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
-          },
-          {
-            "opponent": "Port Vale",
-            "date": "2026-11-21",
-            "competition": "club match",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
-          },
-          {
-            "opponent": "Crewe Alexandra",
-            "date": "2026-10-31",
-            "competition": "club match",
             "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
           }
         ],
@@ -986,9 +994,19 @@
         "status": "partial",
         "ownLeague": "EFL League One",
         "ownLeaguePosition": 23,
-        "mappedOpponentCount": 4,
-        "unresolvedOpponentCount": 6,
+        "mappedOpponentCount": 8,
+        "unresolvedOpponentCount": 2,
         "mappedOpponents": [
+          {
+            "opponent": "Burton Albion",
+            "matchedName": "Burton Albion",
+            "league": "EFL League One",
+            "position": 15,
+            "tableAsOf": "2026-12-20",
+            "source": "https://www.plstandings.com/competitions/league-one",
+            "date": "2026-12-19",
+            "competition": "club match"
+          },
           {
             "opponent": "Oxford United",
             "matchedName": "Oxford United",
@@ -1010,6 +1028,16 @@
             "competition": "club match"
           },
           {
+            "opponent": "Stevenage",
+            "matchedName": "Stevenage",
+            "league": "EFL League One",
+            "position": 18,
+            "tableAsOf": "2026-12-20",
+            "source": "https://www.plstandings.com/competitions/league-one",
+            "date": "2026-11-28",
+            "competition": "club match"
+          },
+          {
             "opponent": "Leicester City",
             "matchedName": "Leicester City",
             "league": "EFL League One",
@@ -1017,6 +1045,26 @@
             "tableAsOf": "2026-12-21",
             "source": "https://leaguesmap.com/league/efl-league-one/",
             "date": "2026-11-24",
+            "competition": "club match"
+          },
+          {
+            "opponent": "Wigan Athletic",
+            "matchedName": "Wigan Athletic",
+            "league": "EFL League One",
+            "position": 17,
+            "tableAsOf": "2026-12-20",
+            "source": "https://www.plstandings.com/competitions/league-one",
+            "date": "2026-11-21",
+            "competition": "club match"
+          },
+          {
+            "opponent": "AFC Wimbledon",
+            "matchedName": "AFC Wimbledon",
+            "league": "EFL League One",
+            "position": 20,
+            "tableAsOf": "2026-12-20",
+            "source": "https://www.plstandings.com/competitions/league-one",
+            "date": "2026-11-14",
             "competition": "club match"
           },
           {
@@ -1032,33 +1080,9 @@
         ],
         "unresolvedOpponents": [
           {
-            "opponent": "Burton Albion",
-            "date": "2026-12-19",
-            "competition": "club match",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
-          },
-          {
             "opponent": "Salisbury",
             "date": "2026-12-06",
             "competition": "Cup",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
-          },
-          {
-            "opponent": "Stevenage",
-            "date": "2026-11-28",
-            "competition": "club match",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
-          },
-          {
-            "opponent": "Wigan Athletic",
-            "date": "2026-11-21",
-            "competition": "club match",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
-          },
-          {
-            "opponent": "AFC Wimbledon",
-            "date": "2026-11-14",
-            "competition": "club match",
             "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
           },
           {
@@ -3015,8 +3039,8 @@
         "status": "partial",
         "ownLeague": "EFL League One",
         "ownLeaguePosition": 8,
-        "mappedOpponentCount": 6,
-        "unresolvedOpponentCount": 4,
+        "mappedOpponentCount": 9,
+        "unresolvedOpponentCount": 1,
         "mappedOpponents": [
           {
             "opponent": "Reading",
@@ -3049,6 +3073,16 @@
             "competition": "club match"
           },
           {
+            "opponent": "Mansfield Town",
+            "matchedName": "Mansfield Town",
+            "league": "EFL League One",
+            "position": 19,
+            "tableAsOf": "2026-12-20",
+            "source": "https://www.plstandings.com/competitions/league-one",
+            "date": "2026-11-28",
+            "competition": "club match"
+          },
+          {
             "opponent": "Blackpool",
             "matchedName": "Blackpool",
             "league": "EFL League One",
@@ -3069,6 +3103,16 @@
             "competition": "club match"
           },
           {
+            "opponent": "Walsall",
+            "matchedName": "Walsall",
+            "league": "EFL League Two",
+            "position": 7,
+            "tableAsOf": "2026-12-21",
+            "source": "https://leaguesmap.com/league/efl-league-two/",
+            "date": "2026-11-10",
+            "competition": "club match"
+          },
+          {
             "opponent": "Oxford City",
             "matchedName": "Oxford City",
             "league": "National League North",
@@ -3077,6 +3121,16 @@
             "source": "https://www.sportsmole.co.uk/football/national-league-north/table.html",
             "date": "2026-11-06",
             "competition": "Cup"
+          },
+          {
+            "opponent": "Stevenage",
+            "matchedName": "Stevenage",
+            "league": "EFL League One",
+            "position": 18,
+            "tableAsOf": "2026-12-20",
+            "source": "https://www.plstandings.com/competitions/league-one",
+            "date": "2026-10-31",
+            "competition": "club match"
           }
         ],
         "unresolvedOpponents": [
@@ -3084,24 +3138,6 @@
             "opponent": "Dover Athletic",
             "date": "2026-12-05",
             "competition": "Cup",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
-          },
-          {
-            "opponent": "Mansfield Town",
-            "date": "2026-11-28",
-            "competition": "club match",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
-          },
-          {
-            "opponent": "Walsall",
-            "date": "2026-11-10",
-            "competition": "club match",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
-          },
-          {
-            "opponent": "Stevenage",
-            "date": "2026-10-31",
-            "competition": "club match",
             "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
           }
         ],
@@ -3519,8 +3555,8 @@
         "status": "partial",
         "ownLeague": "EFL League One",
         "ownLeaguePosition": 13,
-        "mappedOpponentCount": 3,
-        "unresolvedOpponentCount": 7,
+        "mappedOpponentCount": 8,
+        "unresolvedOpponentCount": 2,
         "mappedOpponents": [
           {
             "opponent": "Leyton Orient",
@@ -3533,6 +3569,16 @@
             "competition": "club match"
           },
           {
+            "opponent": "Peterborough United",
+            "matchedName": "Peterborough United",
+            "league": "EFL League One",
+            "position": 21,
+            "tableAsOf": "2026-12-20",
+            "source": "https://www.plstandings.com/competitions/league-one",
+            "date": "2026-12-15",
+            "competition": "Cup"
+          },
+          {
             "opponent": "Plymouth Argyle",
             "matchedName": "Plymouth Argyle",
             "league": "EFL League One",
@@ -3540,6 +3586,16 @@
             "tableAsOf": "2026-12-21",
             "source": "https://leaguesmap.com/league/efl-league-one/",
             "date": "2026-12-12",
+            "competition": "club match"
+          },
+          {
+            "opponent": "AFC Wimbledon",
+            "matchedName": "AFC Wimbledon",
+            "league": "EFL League One",
+            "position": 20,
+            "tableAsOf": "2026-12-20",
+            "source": "https://www.plstandings.com/competitions/league-one",
+            "date": "2026-12-01",
             "competition": "club match"
           },
           {
@@ -3551,15 +3607,39 @@
             "source": "https://leaguesmap.com/league/efl-league-one/",
             "date": "2026-11-28",
             "competition": "club match"
+          },
+          {
+            "opponent": "Stevenage",
+            "matchedName": "Stevenage",
+            "league": "EFL League One",
+            "position": 18,
+            "tableAsOf": "2026-12-20",
+            "source": "https://www.plstandings.com/competitions/league-one",
+            "date": "2026-11-21",
+            "competition": "club match"
+          },
+          {
+            "opponent": "Burton Albion",
+            "matchedName": "Burton Albion",
+            "league": "EFL League One",
+            "position": 15,
+            "tableAsOf": "2026-12-20",
+            "source": "https://www.plstandings.com/competitions/league-one",
+            "date": "2026-11-10",
+            "competition": "club match"
+          },
+          {
+            "opponent": "Mansfield Town",
+            "matchedName": "Mansfield Town",
+            "league": "EFL League One",
+            "position": 19,
+            "tableAsOf": "2026-12-20",
+            "source": "https://www.plstandings.com/competitions/league-one",
+            "date": "2026-10-31",
+            "competition": "club match"
           }
         ],
         "unresolvedOpponents": [
-          {
-            "opponent": "Peterborough United",
-            "date": "2026-12-15",
-            "competition": "Cup",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
-          },
           {
             "opponent": "Guiseley",
             "date": "2026-12-07",
@@ -3567,33 +3647,9 @@
             "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
           },
           {
-            "opponent": "AFC Wimbledon",
-            "date": "2026-12-01",
-            "competition": "club match",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
-          },
-          {
-            "opponent": "Stevenage",
-            "date": "2026-11-21",
-            "competition": "club match",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
-          },
-          {
-            "opponent": "Burton Albion",
-            "date": "2026-11-10",
-            "competition": "club match",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
-          },
-          {
             "opponent": "Altrincham",
             "date": "2026-11-07",
             "competition": "Cup",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
-          },
-          {
-            "opponent": "Mansfield Town",
-            "date": "2026-10-31",
-            "competition": "club match",
             "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
           }
         ],
@@ -5893,8 +5949,8 @@
     ],
     "opponentStrengthScoresApplied": false,
     "nextAction": "Complete standings for remaining lower-division/cup opponents and verify all league assignments; only then compute opponent-quality scores and rerun DT-0.1.",
-    "note": "Added dated EFL, Thai League 1/2, National League North and UEFA Champions League table snapshots. Thai League 1 ranks are from data through 7 Dec, not a 22 Dec live table. No opponent-quality score applied because unresolved cup and lower-division opponents remain.",
-    "mappedOpponentEntries": 104,
-    "unresolvedOpponentEntries": 36
+    "note": "Added dated EFL, Thai League 1/2, National League North and UEFA Champions League table snapshots. Thai League 1 ranks are from data through 7 Dec, not a 22 Dec live table. No opponent-quality score applied because unresolved cup and lower-division opponents remain. Previously mapped opponents from the first audit were preserved where the expanded table snapshots did not cover them.",
+    "mappedOpponentEntries": 118,
+    "unresolvedOpponentEntries": 22
   }
 }
