@@ -215,11 +215,11 @@
       ],
       "opponentAudit": {
         "auditBatchId": "2026-12-22-OA1",
-        "status": "partial",
+        "status": "complete",
         "ownLeague": "Primeira Liga",
         "ownLeaguePosition": 8,
-        "mappedOpponentCount": 9,
-        "unresolvedOpponentCount": 1,
+        "mappedOpponentCount": 10,
+        "unresolvedOpponentCount": 0,
         "mappedOpponents": [
           {
             "opponent": "FC Arouca",
@@ -310,18 +310,21 @@
             "source": "https://sportstats.ru/en/tournaments/primeira-liga/table",
             "date": "2026-09-20",
             "competition": "club match"
-          }
-        ],
-        "unresolvedOpponents": [
+          },
           {
             "opponent": "CD Fatima",
+            "matchedName": "CD Fatima",
+            "league": "Campeonato de Portugal - Group C",
+            "position": 6,
+            "tableAsOf": "2026-12-20",
+            "source": "https://tribuna.com/en/clubs/fatima/table/2026-2027/campeonato-de-portugal/",
             "date": "2026-10-18",
-            "competition": "club match",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
+            "competition": "club match"
           }
         ],
+        "unresolvedOpponents": [],
         "opponentQualityScore": null,
-        "note": "No opponent-quality score applied yet. A complete and reconciled opponent dataset is required before recalculating the 20% rating component."
+        "note": "All opponent entries mapped; pending cross-check before opponent-quality scoring."
       },
       "auditedLeague": "Primeira Liga",
       "auditedLeaguePosition": 8,
@@ -673,11 +676,11 @@
       ],
       "opponentAudit": {
         "auditBatchId": "2026-12-22-OA1",
-        "status": "partial",
+        "status": "complete",
         "ownLeague": "EFL League Two",
         "ownLeaguePosition": 1,
-        "mappedOpponentCount": 9,
-        "unresolvedOpponentCount": 1,
+        "mappedOpponentCount": 10,
+        "unresolvedOpponentCount": 0,
         "mappedOpponents": [
           {
             "opponent": "Grimsby Town",
@@ -768,18 +771,21 @@
             "source": "https://leaguesmap.com/league/efl-league-two/",
             "date": "2026-10-31",
             "competition": "club match"
-          }
-        ],
-        "unresolvedOpponents": [
+          },
           {
             "opponent": "Plymouth Parkway",
+            "matchedName": "Plymouth Parkway",
+            "league": "Southern League Premier South",
+            "position": 6,
+            "tableAsOf": "2026-12-19",
+            "source": "https://www.southern-football-league.co.uk/clubs/plymouth-parkway",
             "date": "2026-12-06",
-            "competition": "Cup",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
+            "competition": "Cup"
           }
         ],
+        "unresolvedOpponents": [],
         "opponentQualityScore": null,
-        "note": "No opponent-quality score applied yet. A complete and reconciled opponent dataset is required before recalculating the 20% rating component."
+        "note": "All opponent entries mapped; pending cross-check before opponent-quality scoring."
       },
       "auditedLeague": "EFL League Two",
       "auditedLeaguePosition": 1
@@ -996,8 +1002,8 @@
         "status": "partial",
         "ownLeague": "EFL League One",
         "ownLeaguePosition": 23,
-        "mappedOpponentCount": 8,
-        "unresolvedOpponentCount": 2,
+        "mappedOpponentCount": 9,
+        "unresolvedOpponentCount": 1,
         "mappedOpponents": [
           {
             "opponent": "Burton Albion",
@@ -1078,15 +1084,19 @@
             "source": "https://leaguesmap.com/league/efl-league-one/",
             "date": "2026-11-01",
             "competition": "club match"
+          },
+          {
+            "opponent": "Salisbury",
+            "matchedName": "Salisbury",
+            "league": "National League South",
+            "position": 9,
+            "tableAsOf": "2026-12-19",
+            "source": "https://www.thefishy.uk/leaguetable.php?season=24&table=21",
+            "date": "2026-12-06",
+            "competition": "Cup"
           }
         ],
         "unresolvedOpponents": [
-          {
-            "opponent": "Salisbury",
-            "date": "2026-12-06",
-            "competition": "Cup",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
-          },
           {
             "opponent": "Hornchurch",
             "date": "2026-11-07",
@@ -1095,7 +1105,7 @@
           }
         ],
         "opponentQualityScore": null,
-        "note": "No opponent-quality score applied yet. A complete and reconciled opponent dataset is required before recalculating the 20% rating component."
+        "note": "Some opponent mappings are verified from dated league tables; unresolved opponents remain unscored. No opponent-quality score applied."
       },
       "auditedLeague": "EFL League One",
       "auditedLeaguePosition": 23
@@ -1504,11 +1514,11 @@
       ],
       "opponentAudit": {
         "auditBatchId": "2026-12-22-OA1",
-        "status": "partial",
+        "status": "complete",
         "ownLeague": "Thai League 1",
         "ownLeaguePosition": 14,
-        "mappedOpponentCount": 9,
-        "unresolvedOpponentCount": 1,
+        "mappedOpponentCount": 10,
+        "unresolvedOpponentCount": 0,
         "mappedOpponents": [
           {
             "opponent": "Rasi Salai United",
@@ -1599,18 +1609,21 @@
             "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-10-24",
             "competition": "club match"
-          }
-        ],
-        "unresolvedOpponents": [
+          },
           {
             "opponent": "Burapha United",
+            "matchedName": "Burapha United",
+            "league": "Thai League 3 - Eastern",
+            "position": 1,
+            "tableAsOf": "2026-11-29",
+            "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Thai_League_3",
             "date": "2026-10-21",
-            "competition": "club match",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
+            "competition": "club match"
           }
         ],
+        "unresolvedOpponents": [],
         "opponentQualityScore": null,
-        "note": "No opponent-quality score applied yet. A complete and reconciled opponent dataset is required before recalculating the 20% rating component."
+        "note": "All opponent entries mapped; pending cross-check before opponent-quality scoring."
       },
       "auditedLeague": "Thai League 1",
       "auditedLeaguePosition": 13,
@@ -1900,11 +1913,11 @@
       ],
       "opponentAudit": {
         "auditBatchId": "2026-12-22-OA1",
-        "status": "partial",
+        "status": "complete",
         "ownLeague": "Primeira Liga",
         "ownLeaguePosition": 18,
-        "mappedOpponentCount": 9,
-        "unresolvedOpponentCount": 1,
+        "mappedOpponentCount": 10,
+        "unresolvedOpponentCount": 0,
         "mappedOpponents": [
           {
             "opponent": "CD Santa Clara",
@@ -1995,18 +2008,21 @@
             "source": "https://fr.wikipedia.org/wiki/Championnat_du_Portugal_de_football_2026-2027",
             "date": "2026-09-14",
             "competition": "club match"
-          }
-        ],
-        "unresolvedOpponents": [
+          },
           {
             "opponent": "SC Salgueiros",
+            "matchedName": "SC Salgueiros",
+            "league": "Campeonato de Portugal - Group B",
+            "position": 6,
+            "tableAsOf": "2026-12-19",
+            "source": "https://scoremondo.com/en/competition/campeonato-de-portugal-prio-group-b-afl458/standings",
             "date": "2026-10-18",
-            "competition": "club match",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
+            "competition": "club match"
           }
         ],
+        "unresolvedOpponents": [],
         "opponentQualityScore": null,
-        "note": "No opponent-quality score applied yet. A complete and reconciled opponent dataset is required before recalculating the 20% rating component."
+        "note": "All opponent entries mapped; pending cross-check before opponent-quality scoring."
       },
       "auditedLeague": "Primeira Liga",
       "auditedLeaguePosition": 18,
@@ -3048,11 +3064,11 @@
       ],
       "opponentAudit": {
         "auditBatchId": "2026-12-22-OA1",
-        "status": "partial",
+        "status": "complete",
         "ownLeague": "EFL League One",
         "ownLeaguePosition": 8,
-        "mappedOpponentCount": 9,
-        "unresolvedOpponentCount": 1,
+        "mappedOpponentCount": 10,
+        "unresolvedOpponentCount": 0,
         "mappedOpponents": [
           {
             "opponent": "Reading",
@@ -3143,18 +3159,21 @@
             "source": "https://www.plstandings.com/competitions/league-one",
             "date": "2026-10-31",
             "competition": "club match"
-          }
-        ],
-        "unresolvedOpponents": [
+          },
           {
             "opponent": "Dover Athletic",
+            "matchedName": "Dover Athletic",
+            "league": "National League South",
+            "position": 12,
+            "tableAsOf": "2026-12-19",
+            "source": "https://www.thefishy.uk/leaguetable.php?season=24&table=21",
             "date": "2026-12-05",
-            "competition": "Cup",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
+            "competition": "Cup"
           }
         ],
+        "unresolvedOpponents": [],
         "opponentQualityScore": null,
-        "note": "No opponent-quality score applied yet. A complete and reconciled opponent dataset is required before recalculating the 20% rating component."
+        "note": "All opponent entries mapped; pending cross-check before opponent-quality scoring."
       },
       "auditedLeague": "EFL League One",
       "auditedLeaguePosition": 8,
@@ -3666,7 +3685,7 @@
           }
         ],
         "opponentQualityScore": null,
-        "note": "No opponent-quality score applied yet. A complete and reconciled opponent dataset is required before recalculating the 20% rating component."
+        "note": "Some opponent mappings are verified from dated league tables; unresolved opponents remain unscored. No opponent-quality score applied."
       },
       "auditedLeague": "EFL League One",
       "auditedLeaguePosition": 13
@@ -4061,7 +4080,7 @@
           }
         ],
         "opponentQualityScore": null,
-        "note": "No opponent-quality score applied yet. A complete and reconciled opponent dataset is required before recalculating the 20% rating component."
+        "note": "Some opponent mappings are verified from dated league tables; unresolved opponents remain unscored. No opponent-quality score applied."
       },
       "auditedLeague": "Thai League 1",
       "auditedLeaguePosition": 7,
@@ -4339,8 +4358,8 @@
         "status": "partial",
         "ownLeague": "Primeira Liga",
         "ownLeaguePosition": 6,
-        "mappedOpponentCount": 6,
-        "unresolvedOpponentCount": 4,
+        "mappedOpponentCount": 9,
+        "unresolvedOpponentCount": 1,
         "mappedOpponents": [
           {
             "opponent": "Benfica",
@@ -4401,36 +4420,48 @@
             "source": "https://fr.wikipedia.org/wiki/Championnat_du_Portugal_de_football_2026-2027",
             "date": "2026-11-01",
             "competition": "club match"
+          },
+          {
+            "opponent": "KF Egnatia",
+            "matchedName": "KF Egnatia",
+            "league": "Albanian Superliga",
+            "position": 1,
+            "tableAsOf": "2026-12-21",
+            "source": "https://scangoal.com/league/superliga",
+            "date": "2026-12-17",
+            "competition": "Conference League"
+          },
+          {
+            "opponent": "KuPS",
+            "matchedName": "KuPS",
+            "league": "Veikkausliiga - Relegation Round",
+            "position": 1,
+            "tableAsOf": "2026-12-21",
+            "source": "https://scoremondo.com/en/competition/finland-veikkausliiga-relegation-round-1870/standings",
+            "date": "2026-11-26",
+            "competition": "Conference League"
+          },
+          {
+            "opponent": "Aarhus GF",
+            "matchedName": "Aarhus GF",
+            "league": "Danish Superliga",
+            "position": 7,
+            "tableAsOf": "2026-12-20",
+            "source": "https://standingswidget.com/superliga-denmark/",
+            "date": "2026-11-05",
+            "competition": "Conference League"
           }
         ],
         "unresolvedOpponents": [
-          {
-            "opponent": "KF Egnatia",
-            "date": "2026-12-17",
-            "competition": "Conference League",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
-          },
           {
             "opponent": "SK Brann",
             "date": "2026-12-10",
             "competition": "Conference League",
             "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
-          },
-          {
-            "opponent": "KuPS",
-            "date": "2026-11-26",
-            "competition": "Conference League",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
-          },
-          {
-            "opponent": "Aarhus GF",
-            "date": "2026-11-05",
-            "competition": "Conference League",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
           }
         ],
         "opponentQualityScore": null,
-        "note": "No opponent-quality score applied yet. A complete and reconciled opponent dataset is required before recalculating the 20% rating component."
+        "note": "Some opponent mappings are verified from dated league tables; unresolved opponents remain unscored. No opponent-quality score applied."
       },
       "auditedLeague": "Primeira Liga",
       "auditedLeaguePosition": 6
@@ -4765,7 +4796,7 @@
           }
         ],
         "opponentQualityScore": null,
-        "note": "No opponent-quality score applied yet. A complete and reconciled opponent dataset is required before recalculating the 20% rating component."
+        "note": "Some opponent mappings are verified from dated league tables; unresolved opponents remain unscored. No opponent-quality score applied."
       },
       "auditedLeague": "Thai League 1",
       "auditedLeaguePosition": 10,
@@ -4938,8 +4969,8 @@
         "status": "partial",
         "ownLeague": "Primeira Liga",
         "ownLeaguePosition": 3,
-        "mappedOpponentCount": 7,
-        "unresolvedOpponentCount": 3,
+        "mappedOpponentCount": 9,
+        "unresolvedOpponentCount": 1,
         "mappedOpponents": [
           {
             "opponent": "Gil Vicente",
@@ -5010,30 +5041,38 @@
             "source": "https://sportstats.ru/en/tournaments/primeira-liga/table",
             "date": "2026-10-30",
             "competition": "club match"
+          },
+          {
+            "opponent": "Atletico CP",
+            "matchedName": "Atletico CP",
+            "league": "Liga 3 - Group B",
+            "position": 2,
+            "tableAsOf": "2026-12-20",
+            "source": "https://www.besoccer.com/competition/table/liga-3-portugal",
+            "date": "2026-12-16",
+            "competition": "club match"
+          },
+          {
+            "opponent": "UD Serra",
+            "matchedName": "UD Serra",
+            "league": "Campeonato de Portugal - Group C",
+            "position": 4,
+            "tableAsOf": "2026-12-20",
+            "source": "https://tribuna.com/en/clubs/fatima/table/2026-2027/campeonato-de-portugal/",
+            "date": "2026-11-21",
+            "competition": "club match"
           }
         ],
         "unresolvedOpponents": [
-          {
-            "opponent": "Atletico CP",
-            "date": "2026-12-16",
-            "competition": "club match",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
-          },
           {
             "opponent": "CS Maritimo",
             "date": "2026-12-04",
             "competition": "club match",
             "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
-          },
-          {
-            "opponent": "UD Serra",
-            "date": "2026-11-21",
-            "competition": "club match",
-            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
           }
         ],
         "opponentQualityScore": null,
-        "note": "No opponent-quality score applied yet. A complete and reconciled opponent dataset is required before recalculating the 20% rating component."
+        "note": "Some opponent mappings are verified from dated league tables; unresolved opponents remain unscored. No opponent-quality score applied."
       },
       "auditedLeague": "Primeira Liga",
       "auditedLeaguePosition": 3
@@ -5413,7 +5452,7 @@
           }
         ],
         "opponentQualityScore": null,
-        "note": "No opponent-quality score applied yet. A complete and reconciled opponent dataset is required before recalculating the 20% rating component."
+        "note": "Some opponent mappings are verified from dated league tables; unresolved opponents remain unscored. No opponent-quality score applied."
       },
       "auditedLeague": "Thai League 1",
       "auditedLeaguePosition": 1,
@@ -5654,7 +5693,7 @@
     "method": "Manual research from Global Sports Archive team match histories; no API",
     "ratingMethod": "DT-0.1: weighted last-10 form 25%, attack 15%, defence 15%, consistency 15%, home/away 10%, opponent quality 20% neutral baseline pending verification",
     "ratingStatus": "First baseline calculated; provisional tiers only. Formal currentTier requires second consecutive evaluation per anti-fluctuation rule.",
-    "note": "Opponent audit expanded with dated EFL, Thai League 1/2/3, National League North, UEFA Champions League and Portuguese league tables. Cup/lower-division opponents remain unresolved; no opponent-quality score or revised team rating applied.",
+    "note": "Manual audit now maps 132/140 opponent entries; 8 unresolved entries retained without fabricated rankings. Team ratings remain provisional and unchanged.",
     "opponentAuditBatchId": "2026-12-22-OA1",
     "opponentAuditStatus": "partial-needs-reconciliation"
   },
@@ -5877,6 +5916,75 @@
           "Ranong PJ United": 9,
           "Chumphon United": 10
         }
+      },
+      "Campeonato de Portugal - Group B": {
+        "url": "https://scoremondo.com/en/competition/campeonato-de-portugal-prio-group-b-afl458/standings",
+        "asOf": "2026-12-19",
+        "ranks": {
+          "SC Salgueiros": 6
+        }
+      },
+      "Campeonato de Portugal - Group C": {
+        "url": "https://tribuna.com/en/clubs/fatima/table/2026-2027/campeonato-de-portugal/",
+        "asOf": "2026-12-20",
+        "ranks": {
+          "CD Fatima": 6,
+          "UD da Serra": 4,
+          "UD Serra": 4
+        }
+      },
+      "Southern League Premier South": {
+        "url": "https://www.southern-football-league.co.uk/clubs/plymouth-parkway",
+        "asOf": "2026-12-19",
+        "ranks": {
+          "Plymouth Parkway": 6
+        }
+      },
+      "National League South": {
+        "url": "https://www.thefishy.uk/leaguetable.php?season=24&table=21",
+        "asOf": "2026-12-19",
+        "ranks": {
+          "Salisbury": 9,
+          "Dover Athletic": 12
+        }
+      },
+      "Thai League 3 - Eastern": {
+        "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Thai_League_3",
+        "asOf": "2026-11-29",
+        "ranks": {
+          "Burapha United": 1
+        }
+      },
+      "Albanian Superliga": {
+        "url": "https://scangoal.com/league/superliga",
+        "asOf": "2026-12-21",
+        "ranks": {
+          "KF Egnatia": 1,
+          "Egnatia": 1
+        }
+      },
+      "Veikkausliiga - Relegation Round": {
+        "url": "https://scoremondo.com/en/competition/finland-veikkausliiga-relegation-round-1870/standings",
+        "asOf": "2026-12-21",
+        "ranks": {
+          "KuPS": 1,
+          "KuPS Kuopio": 1
+        }
+      },
+      "Danish Superliga": {
+        "url": "https://standingswidget.com/superliga-denmark/",
+        "asOf": "2026-12-20",
+        "ranks": {
+          "Aarhus GF": 7
+        }
+      },
+      "Liga 3 - Group B": {
+        "url": "https://www.besoccer.com/competition/table/liga-3-portugal",
+        "asOf": "2026-12-20",
+        "ranks": {
+          "Atlético CP": 2,
+          "Atletico CP": 2
+        }
       }
     },
     "verifiedLeagueMappings": [
@@ -5973,9 +6081,9 @@
       }
     ],
     "opponentStrengthScoresApplied": false,
-    "nextAction": "Continue verifying cup opponents and lower-tier clubs whose league tables are not reliable or available; then score opponent strength and rerun team ratings.",
-    "note": "Added dated EFL, Thai League 1/2, National League North and UEFA Champions League table snapshots. Thai League 1 ranks are from data through 7 Dec, not a 22 Dec live table. No opponent-quality score applied because unresolved cup and lower-division opponents remain. Previously mapped opponents from the first audit were preserved where the expanded table snapshots did not cover them. Added Portugal Primeira Liga and Liga Portugal 2 tables (14/21 Dec) and Thai League 3 Southern snapshot (22 Nov); unresolved entries remain unscored.",
-    "mappedOpponentEntries": 121,
-    "unresolvedOpponentEntries": 19
+    "nextAction": "Reconcile the remaining 8 unresolved opponents against reliable dated competition tables before scoring opponent strength and recalculating ratings.",
+    "note": "Completed a final research pass and added 11 verified opponent mappings from dated league tables. 132 of 140 opponent entries mapped; 8 remain unresolved. No opponent-quality score or team rating changes applied because the remaining entries cannot be safely ranked.",
+    "mappedOpponentEntries": 132,
+    "unresolvedOpponentEntries": 8
   }
 }
