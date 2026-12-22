@@ -462,7 +462,9 @@ async function loadTeamTierDatabase(){
   const db=await response.json();
   teamTierTeams=db.teams||[];
   const formCount=teamTierTeams.filter(t=>t.teamForm?.tier).length;
-  if(summary)summary.textContent="ประเมิน Team Tier แล้ว "+teamTierTeams.length+" ทีม · มีข้อมูล Team Form เบื้องต้น "+formCount+" ทีม · มาตรฐานเทียร์เดียวกันทั่วโลก";
+  const valueCount=teamTierTeams.filter(t=>t.teamTier?.confidence==="medium").length;
+  const estimateCount=teamTierTeams.length-valueCount;
+  if(summary)summary.textContent="Team Tier TEAM-BASE-2.0 · "+teamTierTeams.length+" ทีม · มีข้อมูลมูลค่าขุมกำลังอ้างอิง "+valueCount+" ทีม · ค่าประมาณรอตรวจสอบ "+estimateCount+" ทีม · Team Form แยกจาก Tier ("+formCount+" ทีม)";
   renderTeamTier();
   if(typeof renderHome==="function")renderHome();
  }catch(error){
