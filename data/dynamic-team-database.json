@@ -9050,8 +9050,8 @@
   "teamTierCoverage": {
     "totalTeams": 146,
     "assignedTier": 146,
-    "withCurrentSquadValueReference": 142,
-    "estimatedWithoutFullSquadValue": 65,
+    "withCurrentSquadValueReference": 77,
+    "estimatedWithoutFullSquadValue": 69,
     "methodologyVersion": "TEAM-BASE-2.0",
     "evaluatedAt": "2026-12-22",
     "caveat": "ครบทุกทีมในฐานข้อมูล แต่มีเพียงทีมที่มีข้อมูลมูลค่าขุมกำลังอ้างอิงเท่านั้นที่ได้ confidence ระดับกลาง; ทีมที่เหลือยังเป็นค่าประมาณ confidence ต่ำและต้องตรวจรายชื่อนักเตะ",
