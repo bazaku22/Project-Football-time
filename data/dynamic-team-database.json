@@ -849,15 +849,17 @@
       "rating": null,
       "teamTier": {
         "tier": "D",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "จัดเทียร์จากมูลค่าขุมกำลังปัจจุบันเป็นตัวแทนคุณภาพผู้เล่นและความลึกทีม ร่วมกับระดับลีกและชื่อชั้นสโมสร; ไม่ใช้ฟอร์ม 10 นัด",
         "methodologyVersion": "TEAM-BASE-2.0",
         "evaluatedAt": "2026-12-22",
-        "note": "มีข้อมูลมูลค่าขุมกำลังอ้างอิง แต่เป็นค่าประเมินตลาด ไม่ใช่คะแนนนักเตะหรือราคาซื้อขาย; confidence ระดับกลาง",
+        "note": "มีตัวเลขมูลค่าขุมกำลังบางส่วน แต่ coverage ต่ำกว่าเกณฑ์ 70% จึงใช้เป็นเพียงสัญญาณประกอบ; เทียร์ยังเป็นค่าประมาณ confidence ต่ำ",
         "marketValueEstimate": {
           "valueEUR": 3.1,
           "asOf": "2026-12-02",
-          "source": "Sport Eden squad valuation"
+          "source": "Sport Eden squad valuation",
+          "coverage": "18/29",
+          "qualifiedForRanking": false
         },
         "evidenceSources": [
           "https://sporteden.com/football/most-valuable-clubs"
@@ -4150,15 +4152,17 @@
       "rating": null,
       "teamTier": {
         "tier": "D",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "จัดเทียร์จากมูลค่าขุมกำลังปัจจุบันเป็นตัวแทนคุณภาพผู้เล่นและความลึกทีม ร่วมกับระดับลีกและชื่อชั้นสโมสร; ไม่ใช้ฟอร์ม 10 นัด",
         "methodologyVersion": "TEAM-BASE-2.0",
         "evaluatedAt": "2026-12-22",
-        "note": "มีข้อมูลมูลค่าขุมกำลังอ้างอิง แต่เป็นค่าประเมินตลาด ไม่ใช่คะแนนนักเตะหรือราคาซื้อขาย; confidence ระดับกลาง",
+        "note": "มีตัวเลขมูลค่าขุมกำลังบางส่วน แต่ coverage ต่ำกว่าเกณฑ์ 70% จึงใช้เป็นเพียงสัญญาณประกอบ; เทียร์ยังเป็นค่าประมาณ confidence ต่ำ",
         "marketValueEstimate": {
           "valueEUR": 4.2,
           "asOf": "2026-12-02",
-          "source": "Sport Eden squad valuation"
+          "source": "Sport Eden squad valuation",
+          "coverage": "18/30",
+          "qualifiedForRanking": false
         },
         "evidenceSources": [
           "https://sporteden.com/football/most-valuable-clubs"
@@ -5703,15 +5707,17 @@
       "rating": null,
       "teamTier": {
         "tier": "D",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "จัดเทียร์จากมูลค่าขุมกำลังปัจจุบันเป็นตัวแทนคุณภาพผู้เล่นและความลึกทีม ร่วมกับระดับลีกและชื่อชั้นสโมสร; ไม่ใช้ฟอร์ม 10 นัด",
         "methodologyVersion": "TEAM-BASE-2.0",
         "evaluatedAt": "2026-12-22",
-        "note": "มีข้อมูลมูลค่าขุมกำลังอ้างอิง แต่เป็นค่าประเมินตลาด ไม่ใช่คะแนนนักเตะหรือราคาซื้อขาย; confidence ระดับกลาง",
+        "note": "มีตัวเลขมูลค่าขุมกำลังบางส่วน แต่ coverage ต่ำกว่าเกณฑ์ 70% จึงใช้เป็นเพียงสัญญาณประกอบ; เทียร์ยังเป็นค่าประมาณ confidence ต่ำ",
         "marketValueEstimate": {
           "valueEUR": 0.875,
           "asOf": "2026-12-02",
-          "source": "Sport Eden squad valuation"
+          "source": "Sport Eden squad valuation",
+          "coverage": "9/20",
+          "qualifiedForRanking": false
         },
         "evidenceSources": [
           "https://sporteden.com/football/most-valuable-clubs"
@@ -6186,15 +6192,17 @@
       "auditedLeagueTableAsOf": "2026-12-07",
       "teamTier": {
         "tier": "D",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "จัดเทียร์จากมูลค่าขุมกำลังปัจจุบันเป็นตัวแทนคุณภาพผู้เล่นและความลึกทีม ร่วมกับระดับลีกและชื่อชั้นสโมสร; ไม่ใช้ฟอร์ม 10 นัด",
         "methodologyVersion": "TEAM-BASE-2.0",
         "evaluatedAt": "2026-12-22",
-        "note": "มีข้อมูลมูลค่าขุมกำลังอ้างอิง แต่เป็นค่าประเมินตลาด ไม่ใช่คะแนนนักเตะหรือราคาซื้อขาย; confidence ระดับกลาง",
+        "note": "มีตัวเลขมูลค่าขุมกำลังบางส่วน แต่ coverage ต่ำกว่าเกณฑ์ 70% จึงใช้เป็นเพียงสัญญาณประกอบ; เทียร์ยังเป็นค่าประมาณ confidence ต่ำ",
         "marketValueEstimate": {
           "valueEUR": 3.3,
           "asOf": "2026-12-02",
-          "source": "Sport Eden squad valuation"
+          "source": "Sport Eden squad valuation",
+          "coverage": "21/31",
+          "qualifiedForRanking": false
         },
         "evidenceSources": [
           "https://sporteden.com/football/most-valuable-clubs"
@@ -9042,10 +9050,11 @@
   "teamTierCoverage": {
     "totalTeams": 146,
     "assignedTier": 146,
-    "withCurrentSquadValueReference": 81,
+    "withCurrentSquadValueReference": 142,
     "estimatedWithoutFullSquadValue": 65,
     "methodologyVersion": "TEAM-BASE-2.0",
     "evaluatedAt": "2026-12-22",
-    "caveat": "ครบทุกทีมในฐานข้อมูล แต่มีเพียงทีมที่มีข้อมูลมูลค่าขุมกำลังอ้างอิงเท่านั้นที่ได้ confidence ระดับกลาง; ทีมที่เหลือยังเป็นค่าประมาณ confidence ต่ำและต้องตรวจรายชื่อนักเตะ"
+    "caveat": "ครบทุกทีมในฐานข้อมูล แต่มีเพียงทีมที่มีข้อมูลมูลค่าขุมกำลังอ้างอิงเท่านั้นที่ได้ confidence ระดับกลาง; ทีมที่เหลือยังเป็นค่าประมาณ confidence ต่ำและต้องตรวจรายชื่อนักเตะ",
+    "lowCoverageValueSignals": 4
   }
 }
