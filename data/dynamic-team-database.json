@@ -1,0 +1,2230 @@
+{
+  "schemaVersion": "1.0",
+  "database": "Football Ace Dynamic Team Database",
+  "generatedFrom": "Existing Football Ace fixture registry",
+  "generatedAt": "2026-12-22",
+  "policy": {
+    "researchMode": "manual",
+    "recentMatchesWindow": 10,
+    "noApi": true,
+    "noFabricatedStats": true,
+    "ratingScale": "0-100",
+    "tiers": {
+      "S": [
+        90,
+        100
+      ],
+      "A": [
+        80,
+        89
+      ],
+      "B": [
+        70,
+        79
+      ],
+      "C": [
+        60,
+        69
+      ],
+      "D": [
+        0,
+        59
+      ]
+    },
+    "initialRatingStatus": "unrated",
+    "confidence": "unassigned until manual verification"
+  },
+  "teamCount": 146,
+  "teams": [
+    {
+      "teamId": "TEAM-001",
+      "canonicalName": "1. FC Köln",
+      "competitions": [
+        "บุนเดสลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-002",
+      "canonicalName": "AC Milan",
+      "competitions": [
+        "เซเรียอา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-003",
+      "canonicalName": "Academico de Viseu",
+      "competitions": [
+        "Liga Portugal"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-004",
+      "canonicalName": "Al Hilal",
+      "competitions": [
+        "Saudi Pro League"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-005",
+      "canonicalName": "Al Ittihad",
+      "competitions": [
+        "Saudi Pro League"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-006",
+      "canonicalName": "Al Riyadh",
+      "competitions": [
+        "Saudi Pro League"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-007",
+      "canonicalName": "Al Shabab",
+      "competitions": [
+        "Saudi Pro League"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-008",
+      "canonicalName": "Alaves",
+      "competitions": [
+        "ลาลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-009",
+      "canonicalName": "Arsenal",
+      "competitions": [
+        "พรีเมียร์ลีก"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-010",
+      "canonicalName": "Aston Villa",
+      "competitions": [
+        "พรีเมียร์ลีก"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-011",
+      "canonicalName": "Atalanta",
+      "competitions": [
+        "เซเรียอา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-012",
+      "canonicalName": "Athletic Club",
+      "competitions": [
+        "ลาลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-013",
+      "canonicalName": "Atletico Madrid",
+      "competitions": [
+        "ลาลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-014",
+      "canonicalName": "Avispa Fukuoka",
+      "competitions": [
+        "J1 League • Matchweek 20"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-015",
+      "canonicalName": "Ayutthaya United",
+      "competitions": [
+        "ไทยลีก 1"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-016",
+      "canonicalName": "Barcelona",
+      "competitions": [
+        "ลาลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-017",
+      "canonicalName": "Barnet",
+      "competitions": [
+        "ลีกอื่นๆ"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-018",
+      "canonicalName": "Bayer Leverkusen",
+      "competitions": [
+        "บุนเดสลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-019",
+      "canonicalName": "Benfica",
+      "competitions": [
+        "Liga Portugal"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-020",
+      "canonicalName": "Birmingham City",
+      "competitions": [
+        "แชมเปี้ยนชิพ"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-021",
+      "canonicalName": "Blackburn Rovers",
+      "competitions": [
+        "แชมเปี้ยนชิพ"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-022",
+      "canonicalName": "Blackpool",
+      "competitions": [
+        "ลีกอื่นๆ"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-023",
+      "canonicalName": "Bologna",
+      "competitions": [
+        "เซเรียอา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-024",
+      "canonicalName": "Bolton Wanderers",
+      "competitions": [
+        "แชมเปี้ยนชิพ"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-025",
+      "canonicalName": "Borussia Dortmund",
+      "competitions": [
+        "บุนเดสลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-026",
+      "canonicalName": "Borussia Monchengladbach",
+      "competitions": [
+        "บุนเดสลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-027",
+      "canonicalName": "Bournemouth",
+      "competitions": [
+        "พรีเมียร์ลีก"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-028",
+      "canonicalName": "Brentford",
+      "competitions": [
+        "พรีเมียร์ลีก"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-029",
+      "canonicalName": "Brighton and Hove Albion",
+      "competitions": [
+        "พรีเมียร์ลีก"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-030",
+      "canonicalName": "Bristol City",
+      "competitions": [
+        "แชมเปี้ยนชิพ"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-031",
+      "canonicalName": "Buriram United",
+      "competitions": [
+        "ไทยลีก 1"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-032",
+      "canonicalName": "Burnley",
+      "competitions": [
+        "แชมเปี้ยนชิพ"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-033",
+      "canonicalName": "Cagliari",
+      "competitions": [
+        "เซเรียอา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-034",
+      "canonicalName": "Cardiff City",
+      "competitions": [
+        "แชมเปี้ยนชิพ"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-035",
+      "canonicalName": "Celta Vigo",
+      "competitions": [
+        "ลาลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-036",
+      "canonicalName": "Central Coast Mariners",
+      "competitions": [
+        "A-League"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-037",
+      "canonicalName": "Cerezo Osaka",
+      "competitions": [
+        "J1 League • Matchweek 20"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-038",
+      "canonicalName": "Charlton Athletic",
+      "competitions": [
+        "แชมเปี้ยนชิพ"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-039",
+      "canonicalName": "Chelsea",
+      "competitions": [
+        "พรีเมียร์ลีก"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-040",
+      "canonicalName": "Chiangrai United",
+      "competitions": [
+        "ไทยลีก 1"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-041",
+      "canonicalName": "Chonburi FC",
+      "competitions": [
+        "ไทยลีก 1"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-042",
+      "canonicalName": "Como",
+      "competitions": [
+        "เซเรียอา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-043",
+      "canonicalName": "Coventry City",
+      "competitions": [
+        "พรีเมียร์ลีก"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-044",
+      "canonicalName": "Crystal Palace",
+      "competitions": [
+        "พรีเมียร์ลีก"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-045",
+      "canonicalName": "Deportivo La Coruna",
+      "competitions": [
+        "ลาลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-046",
+      "canonicalName": "Derby County",
+      "competitions": [
+        "แชมเปี้ยนชิพ"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-047",
+      "canonicalName": "Eintracht Frankfurt",
+      "competitions": [
+        "บุนเดสลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-048",
+      "canonicalName": "Elche",
+      "competitions": [
+        "ลาลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-049",
+      "canonicalName": "Espanyol",
+      "competitions": [
+        "ลาลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-050",
+      "canonicalName": "Estoril",
+      "competitions": [
+        "Liga Portugal"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-051",
+      "canonicalName": "Everton",
+      "competitions": [
+        "พรีเมียร์ลีก"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-052",
+      "canonicalName": "Fagiano Okayama",
+      "competitions": [
+        "J1 League • Matchweek 20"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-053",
+      "canonicalName": "Famalicão",
+      "competitions": [
+        "Liga Portugal"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-054",
+      "canonicalName": "FC Augsburg",
+      "competitions": [
+        "บุนเดสลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-055",
+      "canonicalName": "FC Machida Zelvia",
+      "competitions": [
+        "J1 League • Matchweek 20"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-056",
+      "canonicalName": "FC Porto",
+      "competitions": [
+        "Liga Portugal"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-057",
+      "canonicalName": "FC Tokyo",
+      "competitions": [
+        "J1 League • Matchweek 20"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-058",
+      "canonicalName": "Fiorentina",
+      "competitions": [
+        "เซเรียอา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-059",
+      "canonicalName": "Fulham",
+      "competitions": [
+        "พรีเมียร์ลีก"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-060",
+      "canonicalName": "Gamba Osaka",
+      "competitions": [
+        "J1 League • Matchweek 20"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-061",
+      "canonicalName": "Genoa",
+      "competitions": [
+        "เซเรียอา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-062",
+      "canonicalName": "Getafe",
+      "competitions": [
+        "ลาลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-063",
+      "canonicalName": "Hamburger SV",
+      "competitions": [
+        "บุนเดสลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-064",
+      "canonicalName": "Hull City",
+      "competitions": [
+        "พรีเมียร์ลีก"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-065",
+      "canonicalName": "Inter Milan",
+      "competitions": [
+        "Supercoppa Italiana"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-066",
+      "canonicalName": "Ipswich Town",
+      "competitions": [
+        "พรีเมียร์ลีก"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-067",
+      "canonicalName": "JEF United Chiba",
+      "competitions": [
+        "J1 League • Matchweek 20"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-068",
+      "canonicalName": "Juventus",
+      "competitions": [
+        "เซเรียอา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-069",
+      "canonicalName": "Kashima Antlers",
+      "competitions": [
+        "J1 League • Matchweek 20"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-070",
+      "canonicalName": "Kashiwa Reysol",
+      "competitions": [
+        "J1 League • Matchweek 20"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-071",
+      "canonicalName": "Kawasaki Frontale",
+      "competitions": [
+        "J1 League • Matchweek 20"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-072",
+      "canonicalName": "Kocaelispor",
+      "competitions": [
+        "Süper Lig"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-073",
+      "canonicalName": "Kyoto Sanga",
+      "competitions": [
+        "J1 League • Matchweek 20"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-074",
+      "canonicalName": "Lamphun Warriors",
+      "competitions": [
+        "ไทยลีก 1"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-075",
+      "canonicalName": "Lazio",
+      "competitions": [
+        "Supercoppa Italiana"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-076",
+      "canonicalName": "Leeds United",
+      "competitions": [
+        "พรีเมียร์ลีก"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-077",
+      "canonicalName": "Leicester City",
+      "competitions": [
+        "ลีกอื่นๆ"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-078",
+      "canonicalName": "Levante",
+      "competitions": [
+        "ลาลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-079",
+      "canonicalName": "Lincoln City",
+      "competitions": [
+        "แชมเปี้ยนชิพ"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-080",
+      "canonicalName": "Liverpool",
+      "competitions": [
+        "พรีเมียร์ลีก"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-081",
+      "canonicalName": "Macarthur FC",
+      "competitions": [
+        "A-League"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-082",
+      "canonicalName": "Mainz 05",
+      "competitions": [
+        "บุนเดสลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-083",
+      "canonicalName": "Malaga",
+      "competitions": [
+        "ลาลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-084",
+      "canonicalName": "Manchester City",
+      "competitions": [
+        "พรีเมียร์ลีก"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-085",
+      "canonicalName": "Manchester United",
+      "competitions": [
+        "พรีเมียร์ลีก"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-086",
+      "canonicalName": "Middlesbrough",
+      "competitions": [
+        "แชมเปี้ยนชิพ"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-087",
+      "canonicalName": "Millwall",
+      "competitions": [
+        "แชมเปี้ยนชิพ"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-088",
+      "canonicalName": "Mito Hollyhock",
+      "competitions": [
+        "J1 League • Matchweek 20"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-089",
+      "canonicalName": "Monza",
+      "competitions": [
+        "เซเรียอา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-090",
+      "canonicalName": "Nagoya Grampus",
+      "competitions": [
+        "J1 League • Matchweek 20"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-091",
+      "canonicalName": "Napoli",
+      "competitions": [
+        "เซเรียอา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-092",
+      "canonicalName": "Newcastle United",
+      "competitions": [
+        "พรีเมียร์ลีก"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-093",
+      "canonicalName": "Norwich City",
+      "competitions": [
+        "แชมเปี้ยนชิพ"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-094",
+      "canonicalName": "Nottingham Forest",
+      "competitions": [
+        "พรีเมียร์ลีก"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-095",
+      "canonicalName": "Notts County",
+      "competitions": [
+        "ลีกอื่นๆ"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-096",
+      "canonicalName": "Osasuna",
+      "competitions": [
+        "ลาลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-097",
+      "canonicalName": "Parma",
+      "competitions": [
+        "เซเรียอา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-098",
+      "canonicalName": "Pattani FC",
+      "competitions": [
+        "ไทยลีก 1"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-099",
+      "canonicalName": "Portsmouth",
+      "competitions": [
+        "แชมเปี้ยนชิพ"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-100",
+      "canonicalName": "Preston North End",
+      "competitions": [
+        "แชมเปี้ยนชิพ"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-101",
+      "canonicalName": "Queens Park Rangers",
+      "competitions": [
+        "แชมเปี้ยนชิพ"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-102",
+      "canonicalName": "Racing Santander",
+      "competitions": [
+        "ลาลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-103",
+      "canonicalName": "Ratchaburi FC",
+      "competitions": [
+        "ไทยลีก 1"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-104",
+      "canonicalName": "Rayo Vallecano",
+      "competitions": [
+        "ลาลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-105",
+      "canonicalName": "Rayong FC",
+      "competitions": [
+        "ไทยลีก 1"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-106",
+      "canonicalName": "RB Leipzig",
+      "competitions": [
+        "บุนเดสลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-107",
+      "canonicalName": "Real Betis",
+      "competitions": [
+        "ลาลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-108",
+      "canonicalName": "Real Madrid",
+      "competitions": [
+        "ลาลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-109",
+      "canonicalName": "Real Sociedad",
+      "competitions": [
+        "ลาลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-110",
+      "canonicalName": "Rio Ave",
+      "competitions": [
+        "Liga Portugal"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-111",
+      "canonicalName": "Roma",
+      "competitions": [
+        "เซเรียอา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-112",
+      "canonicalName": "Sanfrecce Hiroshima",
+      "competitions": [
+        "J1 League • Matchweek 20"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-113",
+      "canonicalName": "Sassuolo",
+      "competitions": [
+        "เซเรียอา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-114",
+      "canonicalName": "SC Braga",
+      "competitions": [
+        "Liga Portugal"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-115",
+      "canonicalName": "SC Freiburg",
+      "competitions": [
+        "บุนเดสลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-116",
+      "canonicalName": "SC Paderborn 07",
+      "competitions": [
+        "บุนเดสลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-117",
+      "canonicalName": "Schalke 04",
+      "competitions": [
+        "บุนเดสลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-118",
+      "canonicalName": "Sevilla",
+      "competitions": [
+        "ลาลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-119",
+      "canonicalName": "Shimizu S-Pulse",
+      "competitions": [
+        "J1 League • Matchweek 20"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-120",
+      "canonicalName": "Sisaket United",
+      "competitions": [
+        "ไทยลีก 1"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-121",
+      "canonicalName": "Southampton",
+      "competitions": [
+        "แชมเปี้ยนชิพ"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-122",
+      "canonicalName": "Sporting CP",
+      "competitions": [
+        "Liga Portugal"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-123",
+      "canonicalName": "Stoke City",
+      "competitions": [
+        "แชมเปี้ยนชิพ"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-124",
+      "canonicalName": "Sunderland",
+      "competitions": [
+        "พรีเมียร์ลีก"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-125",
+      "canonicalName": "SV Elversberg",
+      "competitions": [
+        "บุนเดสลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-126",
+      "canonicalName": "Swansea City",
+      "competitions": [
+        "แชมเปี้ยนชิพ"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-127",
+      "canonicalName": "Tokyo Verdy",
+      "competitions": [
+        "J1 League • Matchweek 20"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-128",
+      "canonicalName": "Torino",
+      "competitions": [
+        "เซเรียอา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-129",
+      "canonicalName": "Tottenham Hotspur",
+      "competitions": [
+        "พรีเมียร์ลีก"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-130",
+      "canonicalName": "Trabzonspor",
+      "competitions": [
+        "Süper Lig"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-131",
+      "canonicalName": "True Bangkok United",
+      "competitions": [
+        "ไทยลีก 1"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-132",
+      "canonicalName": "TSG Hoffenheim",
+      "competitions": [
+        "บุนเดสลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-133",
+      "canonicalName": "Udinese",
+      "competitions": [
+        "เซเรียอา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-134",
+      "canonicalName": "Union Berlin",
+      "competitions": [
+        "บุนเดสลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-135",
+      "canonicalName": "Urawa Reds",
+      "competitions": [
+        "J1 League • Matchweek 20"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-136",
+      "canonicalName": "V-Varen Nagasaki",
+      "competitions": [
+        "J1 League • Matchweek 20"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-137",
+      "canonicalName": "Valencia",
+      "competitions": [
+        "ลาลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-138",
+      "canonicalName": "Venezia",
+      "competitions": [
+        "เซเรียอา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-139",
+      "canonicalName": "VfB Stuttgart",
+      "competitions": [
+        "บุนเดสลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-140",
+      "canonicalName": "Villarreal",
+      "competitions": [
+        "ลาลีกา"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-141",
+      "canonicalName": "Vissel Kobe",
+      "competitions": [
+        "J1 League • Matchweek 20"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-142",
+      "canonicalName": "Watford",
+      "competitions": [
+        "แชมเปี้ยนชิพ"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-143",
+      "canonicalName": "West Ham United",
+      "competitions": [
+        "แชมเปี้ยนชิพ"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-144",
+      "canonicalName": "Wolverhampton Wanderers",
+      "competitions": [
+        "แชมเปี้ยนชิพ"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-145",
+      "canonicalName": "Wrexham",
+      "competitions": [
+        "แชมเปี้ยนชิพ"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    },
+    {
+      "teamId": "TEAM-146",
+      "canonicalName": "Yokohama F. Marinos",
+      "competitions": [
+        "J1 League • Matchweek 20"
+      ],
+      "country": null,
+      "primaryLeague": null,
+      "crestUrl": null,
+      "researchStatus": "pending",
+      "ratingStatus": "unrated",
+      "confidence": null,
+      "last10Matches": [],
+      "rating": null
+    }
+  ]
+}
