@@ -72,11 +72,11 @@
       "competitions": [
         "Liga Portugal"
       ],
-      "country": null,
-      "primaryLeague": null,
+      "country": "Portugal",
+      "primaryLeague": "Liga Portugal 2 Meu Super",
       "crestUrl": null,
-      "researchStatus": "10-match-history-collected",
-      "ratingStatus": "awaiting-full-factor-review",
+      "researchStatus": "10-match-history-verified",
+      "ratingStatus": "provisional-awaiting-second-evaluation",
       "confidence": null,
       "last10Matches": [
         {
@@ -85,7 +85,7 @@
           "venue": "H",
           "goalsFor": 1,
           "goalsAgainst": 1,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "D"
         },
         {
@@ -94,7 +94,7 @@
           "venue": "A",
           "goalsFor": 1,
           "goalsAgainst": 3,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "L"
         },
         {
@@ -103,7 +103,7 @@
           "venue": "H",
           "goalsFor": 1,
           "goalsAgainst": 2,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "L"
         },
         {
@@ -112,7 +112,7 @@
           "venue": "A",
           "goalsFor": 0,
           "goalsAgainst": 1,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "L"
         },
         {
@@ -121,7 +121,7 @@
           "venue": "H",
           "goalsFor": 2,
           "goalsAgainst": 1,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         },
         {
@@ -130,7 +130,7 @@
           "venue": "A",
           "goalsFor": 0,
           "goalsAgainst": 1,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "L"
         },
         {
@@ -139,7 +139,7 @@
           "venue": "A",
           "goalsFor": 2,
           "goalsAgainst": 1,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         },
         {
@@ -148,7 +148,7 @@
           "venue": "A",
           "goalsFor": 0,
           "goalsAgainst": 1,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "L"
         },
         {
@@ -157,7 +157,7 @@
           "venue": "H",
           "goalsFor": 2,
           "goalsAgainst": 1,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         },
         {
@@ -166,15 +166,53 @@
           "venue": "A",
           "goalsFor": 2,
           "goalsAgainst": 0,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         }
       ],
-      "rating": null,
+      "rating": {
+        "score": 45.5,
+        "provisionalTier": "D",
+        "breakdown": {
+          "form": 29.7,
+          "attack": 36.7,
+          "defense": 60,
+          "consistency": 60,
+          "homeAway": 45.8,
+          "opponentQuality": 50
+        },
+        "summary": {
+          "W": 4,
+          "D": 1,
+          "L": 5,
+          "goalsFor": 11,
+          "goalsAgainst": 12,
+          "homeMatches": 4,
+          "awayMatches": 6
+        },
+        "confidence": "low",
+        "status": "provisional",
+        "methodologyVersion": "DT-0.1",
+        "calculatedAt": "2026-12-22",
+        "limitations": [
+          "No verified xG/shots/chance-creation data",
+          "Opponent-quality component held neutral at 50 until league-table strength is audited",
+          "Cup and league matches both included in last 10 completed competitive matches"
+        ]
+      },
       "sources": [
         "https://globalsportsarchive.com/en/soccer/team/academico-de-viseu-fc/1585/matches"
       ],
-      "researchedAt": "2026-12-22"
+      "researchedAt": "2026-12-22",
+      "currentTier": null,
+      "ratingHistory": [
+        {
+          "date": "2026-12-22",
+          "score": 45.5,
+          "provisionalTier": "D",
+          "status": "first-baseline"
+        }
+      ]
     },
     {
       "teamId": "TEAM-004",
@@ -377,11 +415,11 @@
       "competitions": [
         "ลีกอื่นๆ"
       ],
-      "country": null,
-      "primaryLeague": null,
+      "country": "England",
+      "primaryLeague": "Sky Bet League Two",
       "crestUrl": null,
-      "researchStatus": "10-match-history-collected",
-      "ratingStatus": "awaiting-full-factor-review",
+      "researchStatus": "10-match-history-verified",
+      "ratingStatus": "provisional-awaiting-second-evaluation",
       "confidence": null,
       "last10Matches": [
         {
@@ -390,7 +428,7 @@
           "venue": "A",
           "goalsFor": 1,
           "goalsAgainst": 1,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "D"
         },
         {
@@ -399,7 +437,7 @@
           "venue": "H",
           "goalsFor": 1,
           "goalsAgainst": 0,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         },
         {
@@ -417,7 +455,7 @@
           "venue": "H",
           "goalsFor": 3,
           "goalsAgainst": 0,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         },
         {
@@ -426,7 +464,7 @@
           "venue": "A",
           "goalsFor": 1,
           "goalsAgainst": 2,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "L"
         },
         {
@@ -435,7 +473,7 @@
           "venue": "A",
           "goalsFor": 0,
           "goalsAgainst": 0,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "D"
         },
         {
@@ -444,7 +482,7 @@
           "venue": "H",
           "goalsFor": 2,
           "goalsAgainst": 1,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         },
         {
@@ -453,7 +491,7 @@
           "venue": "H",
           "goalsFor": 4,
           "goalsAgainst": 2,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         },
         {
@@ -462,7 +500,7 @@
           "venue": "H",
           "goalsFor": 3,
           "goalsAgainst": 0,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         },
         {
@@ -471,15 +509,53 @@
           "venue": "A",
           "goalsFor": 1,
           "goalsAgainst": 1,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "D"
         }
       ],
-      "rating": null,
+      "rating": {
+        "score": 67.9,
+        "provisionalTier": "C",
+        "breakdown": {
+          "form": 69.7,
+          "attack": 56.7,
+          "defense": 76.7,
+          "consistency": 90,
+          "homeAway": 70,
+          "opponentQuality": 50
+        },
+        "summary": {
+          "W": 6,
+          "D": 3,
+          "L": 1,
+          "goalsFor": 17,
+          "goalsAgainst": 7,
+          "homeMatches": 5,
+          "awayMatches": 5
+        },
+        "confidence": "low",
+        "status": "provisional",
+        "methodologyVersion": "DT-0.1",
+        "calculatedAt": "2026-12-22",
+        "limitations": [
+          "No verified xG/shots/chance-creation data",
+          "Opponent-quality component held neutral at 50 until league-table strength is audited",
+          "Cup and league matches both included in last 10 completed competitive matches"
+        ]
+      },
       "sources": [
-        "https://www.11v11.com/teams/barnet/option/fixtures/"
+        "https://globalsportsarchive.com/en/soccer/team/barnet-fc/19554/matches"
       ],
-      "researchedAt": "2026-12-22"
+      "researchedAt": "2026-12-22",
+      "currentTier": null,
+      "ratingHistory": [
+        {
+          "date": "2026-12-22",
+          "score": 67.9,
+          "provisionalTier": "C",
+          "status": "first-baseline"
+        }
+      ]
     },
     {
       "teamId": "TEAM-018",
@@ -547,11 +623,11 @@
       "competitions": [
         "ลีกอื่นๆ"
       ],
-      "country": null,
-      "primaryLeague": null,
+      "country": "England",
+      "primaryLeague": "Sky Bet League One",
       "crestUrl": null,
-      "researchStatus": "10-match-history-collected",
-      "ratingStatus": "awaiting-full-factor-review",
+      "researchStatus": "10-match-history-verified",
+      "ratingStatus": "provisional-awaiting-second-evaluation",
       "confidence": null,
       "last10Matches": [
         {
@@ -560,7 +636,7 @@
           "venue": "H",
           "goalsFor": 0,
           "goalsAgainst": 1,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "L"
         },
         {
@@ -569,12 +645,12 @@
           "venue": "A",
           "goalsFor": 1,
           "goalsAgainst": 3,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "L"
         },
         {
           "date": "2026-12-06",
-          "opponent": "Salisbury FC",
+          "opponent": "Salisbury",
           "venue": "A",
           "goalsFor": 3,
           "goalsAgainst": 0,
@@ -587,7 +663,7 @@
           "venue": "H",
           "goalsFor": 0,
           "goalsAgainst": 2,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "L"
         },
         {
@@ -596,7 +672,7 @@
           "venue": "A",
           "goalsFor": 0,
           "goalsAgainst": 0,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "D"
         },
         {
@@ -605,7 +681,7 @@
           "venue": "H",
           "goalsFor": 1,
           "goalsAgainst": 1,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "D"
         },
         {
@@ -614,7 +690,7 @@
           "venue": "H",
           "goalsFor": 1,
           "goalsAgainst": 2,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "L"
         },
         {
@@ -623,7 +699,7 @@
           "venue": "A",
           "goalsFor": 0,
           "goalsAgainst": 1,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "L"
         },
         {
@@ -641,15 +717,53 @@
           "venue": "A",
           "goalsFor": 1,
           "goalsAgainst": 1,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "D"
         }
       ],
-      "rating": null,
+      "rating": {
+        "score": 40.8,
+        "provisionalTier": "D",
+        "breakdown": {
+          "form": 25.5,
+          "attack": 30,
+          "defense": 60,
+          "consistency": 55,
+          "homeAway": 26.4,
+          "opponentQuality": 50
+        },
+        "summary": {
+          "W": 2,
+          "D": 3,
+          "L": 5,
+          "goalsFor": 9,
+          "goalsAgainst": 12,
+          "homeMatches": 4,
+          "awayMatches": 6
+        },
+        "confidence": "low",
+        "status": "provisional",
+        "methodologyVersion": "DT-0.1",
+        "calculatedAt": "2026-12-22",
+        "limitations": [
+          "No verified xG/shots/chance-creation data",
+          "Opponent-quality component held neutral at 50 until league-table strength is audited",
+          "Cup and league matches both included in last 10 completed competitive matches"
+        ]
+      },
       "sources": [
-        "https://www.11v11.com/teams/blackpool/option/fixtures/"
+        "https://globalsportsarchive.com/en/soccer/team/blackpool-fc/499/matches"
       ],
-      "researchedAt": "2026-12-22"
+      "researchedAt": "2026-12-22",
+      "currentTier": null,
+      "ratingHistory": [
+        {
+          "date": "2026-12-22",
+          "score": 40.8,
+          "provisionalTier": "D",
+          "status": "first-baseline"
+        }
+      ]
     },
     {
       "teamId": "TEAM-023",
@@ -912,21 +1026,30 @@
       "competitions": [
         "ไทยลีก 1"
       ],
-      "country": null,
-      "primaryLeague": null,
+      "country": "Thailand",
+      "primaryLeague": "BYD Sealion 6 League I",
       "crestUrl": null,
-      "researchStatus": "partial-5-of-10",
-      "ratingStatus": "unrated-insufficient-history",
+      "researchStatus": "10-match-history-verified",
+      "ratingStatus": "provisional-awaiting-second-evaluation",
       "confidence": null,
       "last10Matches": [
         {
           "date": "2026-12-19",
-          "opponent": "Rasisalai United",
+          "opponent": "Rasi Salai United",
           "venue": "H",
           "goalsFor": 0,
           "goalsAgainst": 1,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "L"
+        },
+        {
+          "date": "2026-12-15",
+          "opponent": "Mahasarakham Sam Bai Tao",
+          "venue": "H",
+          "goalsFor": 3,
+          "goalsAgainst": 0,
+          "competition": "League Cup",
+          "result": "W"
         },
         {
           "date": "2026-12-12",
@@ -934,7 +1057,7 @@
           "venue": "A",
           "goalsFor": 2,
           "goalsAgainst": 2,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "D"
         },
         {
@@ -952,7 +1075,7 @@
           "venue": "H",
           "goalsFor": 1,
           "goalsAgainst": 1,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "D"
         },
         {
@@ -961,15 +1084,89 @@
           "venue": "A",
           "goalsFor": 5,
           "goalsAgainst": 1,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
+        },
+        {
+          "date": "2026-11-22",
+          "opponent": "Lamphun Warriors",
+          "venue": "H",
+          "goalsFor": 5,
+          "goalsAgainst": 0,
+          "competition": "club match",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-07",
+          "opponent": "Uthai Thani FC",
+          "venue": "A",
+          "goalsFor": 2,
+          "goalsAgainst": 2,
+          "competition": "club match",
+          "result": "D"
+        },
+        {
+          "date": "2026-10-24",
+          "opponent": "BG Pathum United",
+          "venue": "A",
+          "goalsFor": 0,
+          "goalsAgainst": 2,
+          "competition": "club match",
+          "result": "L"
+        },
+        {
+          "date": "2026-10-21",
+          "opponent": "Burapha United",
+          "venue": "A",
+          "goalsFor": 1,
+          "goalsAgainst": 1,
+          "competition": "club match",
+          "result": "D"
         }
       ],
-      "rating": null,
+      "rating": {
+        "score": 55.7,
+        "provisionalTier": "D",
+        "breakdown": {
+          "form": 43.6,
+          "attack": 66.7,
+          "defense": 60,
+          "consistency": 75,
+          "homeAway": 45.8,
+          "opponentQuality": 50
+        },
+        "summary": {
+          "W": 3,
+          "D": 4,
+          "L": 3,
+          "goalsFor": 20,
+          "goalsAgainst": 12,
+          "homeMatches": 4,
+          "awayMatches": 6
+        },
+        "confidence": "low",
+        "status": "provisional",
+        "methodologyVersion": "DT-0.1",
+        "calculatedAt": "2026-12-22",
+        "limitations": [
+          "No verified xG/shots/chance-creation data",
+          "Opponent-quality component held neutral at 50 until league-table strength is audited",
+          "Cup and league matches both included in last 10 completed competitive matches"
+        ]
+      },
       "sources": [
-        "https://www.fotmob.com/teams/243243/overview/chiangrai-united"
+        "https://globalsportsarchive.com/en/soccer/team/chiang-rai-united-fc/1223/matches"
       ],
-      "researchedAt": "2026-12-22"
+      "researchedAt": "2026-12-22",
+      "currentTier": null,
+      "ratingHistory": [
+        {
+          "date": "2026-12-22",
+          "score": 55.7,
+          "provisionalTier": "D",
+          "status": "first-baseline"
+        }
+      ]
     },
     {
       "teamId": "TEAM-041",
@@ -1112,14 +1309,147 @@
       "competitions": [
         "Liga Portugal"
       ],
-      "country": null,
-      "primaryLeague": null,
+      "country": "Portugal",
+      "primaryLeague": "Liga Portugal Betclic",
       "crestUrl": null,
-      "researchStatus": "pending",
-      "ratingStatus": "unrated",
+      "researchStatus": "10-match-history-verified",
+      "ratingStatus": "provisional-awaiting-second-evaluation",
       "confidence": null,
-      "last10Matches": [],
-      "rating": null
+      "last10Matches": [
+        {
+          "date": "2026-12-12",
+          "opponent": "CD Santa Clara",
+          "venue": "H",
+          "goalsFor": 2,
+          "goalsAgainst": 0,
+          "competition": "club match",
+          "result": "W"
+        },
+        {
+          "date": "2026-12-06",
+          "opponent": "Vitoria SC",
+          "venue": "H",
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "competition": "club match",
+          "result": "D"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Gil Vicente",
+          "venue": "A",
+          "goalsFor": 1,
+          "goalsAgainst": 4,
+          "competition": "club match",
+          "result": "L"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "FC Felgueiras",
+          "venue": "H",
+          "goalsFor": 2,
+          "goalsAgainst": 3,
+          "competition": "club match",
+          "result": "L"
+        },
+        {
+          "date": "2026-10-31",
+          "opponent": "FC Porto",
+          "venue": "A",
+          "goalsFor": 0,
+          "goalsAgainst": 4,
+          "competition": "club match",
+          "result": "L"
+        },
+        {
+          "date": "2026-10-25",
+          "opponent": "Moreirense",
+          "venue": "H",
+          "goalsFor": 1,
+          "goalsAgainst": 3,
+          "competition": "club match",
+          "result": "L"
+        },
+        {
+          "date": "2026-10-18",
+          "opponent": "SC Salgueiros",
+          "venue": "A",
+          "goalsFor": 1,
+          "goalsAgainst": 1,
+          "competition": "club match",
+          "result": "D"
+        },
+        {
+          "date": "2026-10-10",
+          "opponent": "Academico de Viseu",
+          "venue": "A",
+          "goalsFor": 1,
+          "goalsAgainst": 2,
+          "competition": "club match",
+          "result": "L"
+        },
+        {
+          "date": "2026-09-20",
+          "opponent": "Casa Pia",
+          "venue": "H",
+          "goalsFor": 1,
+          "goalsAgainst": 2,
+          "competition": "club match",
+          "result": "L"
+        },
+        {
+          "date": "2026-09-14",
+          "opponent": "SC Braga",
+          "venue": "A",
+          "goalsFor": 0,
+          "goalsAgainst": 1,
+          "competition": "club match",
+          "result": "L"
+        }
+      ],
+      "rating": {
+        "score": 35.2,
+        "provisionalTier": "D",
+        "breakdown": {
+          "form": 26.1,
+          "attack": 30,
+          "defense": 33.3,
+          "consistency": 50,
+          "homeAway": 16.7,
+          "opponentQuality": 50
+        },
+        "summary": {
+          "W": 1,
+          "D": 2,
+          "L": 7,
+          "goalsFor": 9,
+          "goalsAgainst": 20,
+          "homeMatches": 5,
+          "awayMatches": 5
+        },
+        "confidence": "low",
+        "status": "provisional",
+        "methodologyVersion": "DT-0.1",
+        "calculatedAt": "2026-12-22",
+        "limitations": [
+          "No verified xG/shots/chance-creation data",
+          "Opponent-quality component held neutral at 50 until league-table strength is audited",
+          "Cup and league matches both included in last 10 completed competitive matches"
+        ]
+      },
+      "sources": [
+        "https://globalsportsarchive.com/en/soccer/team/estoril-praia/1542/matches"
+      ],
+      "researchedAt": "2026-12-22",
+      "currentTier": null,
+      "ratingHistory": [
+        {
+          "date": "2026-12-22",
+          "score": 35.2,
+          "provisionalTier": "D",
+          "status": "first-baseline"
+        }
+      ]
     },
     {
       "teamId": "TEAM-051",
@@ -1337,14 +1667,147 @@
       "competitions": [
         "Supercoppa Italiana"
       ],
-      "country": null,
-      "primaryLeague": null,
+      "country": "Italy",
+      "primaryLeague": "Serie A Enilive",
       "crestUrl": null,
-      "researchStatus": "pending",
-      "ratingStatus": "unrated",
+      "researchStatus": "10-match-history-verified",
+      "ratingStatus": "provisional-awaiting-second-evaluation",
       "confidence": null,
-      "last10Matches": [],
-      "rating": null
+      "last10Matches": [
+        {
+          "date": "2026-12-18",
+          "opponent": "US Lecce",
+          "venue": "A",
+          "goalsFor": 5,
+          "goalsAgainst": 1,
+          "competition": "club match",
+          "result": "W"
+        },
+        {
+          "date": "2026-12-13",
+          "opponent": "Torino",
+          "venue": "H",
+          "goalsFor": 3,
+          "goalsAgainst": 3,
+          "competition": "club match",
+          "result": "D"
+        },
+        {
+          "date": "2026-12-09",
+          "opponent": "Borussia Dortmund",
+          "venue": "A",
+          "goalsFor": 1,
+          "goalsAgainst": 2,
+          "competition": "UEFA Champions League",
+          "result": "L"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Frosinone",
+          "venue": "A",
+          "goalsFor": 4,
+          "goalsAgainst": 4,
+          "competition": "club match",
+          "result": "D"
+        },
+        {
+          "date": "2026-12-01",
+          "opponent": "Genoa",
+          "venue": "H",
+          "goalsFor": 1,
+          "goalsAgainst": 0,
+          "competition": "club match",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Genoa",
+          "venue": "H",
+          "goalsFor": 4,
+          "goalsAgainst": 0,
+          "competition": "club match",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-25",
+          "opponent": "VfB Stuttgart",
+          "venue": "H",
+          "goalsFor": 2,
+          "goalsAgainst": 0,
+          "competition": "UEFA Champions League",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-22",
+          "opponent": "Atalanta",
+          "venue": "A",
+          "goalsFor": 4,
+          "goalsAgainst": 4,
+          "competition": "club match",
+          "result": "D"
+        },
+        {
+          "date": "2026-11-08",
+          "opponent": "Como",
+          "venue": "H",
+          "goalsFor": 2,
+          "goalsAgainst": 0,
+          "competition": "club match",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-03",
+          "opponent": "Feyenoord",
+          "venue": "A",
+          "goalsFor": 3,
+          "goalsAgainst": 0,
+          "competition": "UEFA Champions League",
+          "result": "W"
+        }
+      ],
+      "rating": {
+        "score": 69.4,
+        "provisionalTier": "C",
+        "breakdown": {
+          "form": 62.4,
+          "attack": 96.7,
+          "defense": 53.3,
+          "consistency": 95,
+          "homeAway": 70,
+          "opponentQuality": 50
+        },
+        "summary": {
+          "W": 6,
+          "D": 3,
+          "L": 1,
+          "goalsFor": 29,
+          "goalsAgainst": 14,
+          "homeMatches": 5,
+          "awayMatches": 5
+        },
+        "confidence": "low",
+        "status": "provisional",
+        "methodologyVersion": "DT-0.1",
+        "calculatedAt": "2026-12-22",
+        "limitations": [
+          "No verified xG/shots/chance-creation data",
+          "Opponent-quality component held neutral at 50 until league-table strength is audited",
+          "Cup and league matches both included in last 10 completed competitive matches"
+        ]
+      },
+      "sources": [
+        "https://globalsportsarchive.com/en/soccer/team/fc-internazionale-milano/788/matches"
+      ],
+      "researchedAt": "2026-12-22",
+      "currentTier": null,
+      "ratingHistory": [
+        {
+          "date": "2026-12-22",
+          "score": 69.4,
+          "provisionalTier": "C",
+          "status": "first-baseline"
+        }
+      ]
     },
     {
       "teamId": "TEAM-066",
@@ -1487,11 +1950,11 @@
       "competitions": [
         "Supercoppa Italiana"
       ],
-      "country": null,
-      "primaryLeague": null,
+      "country": "Italy",
+      "primaryLeague": "Serie A Enilive",
       "crestUrl": null,
-      "researchStatus": "10-match-history-collected",
-      "ratingStatus": "awaiting-full-factor-review",
+      "researchStatus": "10-match-history-verified",
+      "ratingStatus": "provisional-awaiting-second-evaluation",
       "confidence": null,
       "last10Matches": [
         {
@@ -1500,7 +1963,7 @@
           "venue": "A",
           "goalsFor": 6,
           "goalsAgainst": 2,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         },
         {
@@ -1509,7 +1972,7 @@
           "venue": "H",
           "goalsFor": 2,
           "goalsAgainst": 1,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         },
         {
@@ -1518,7 +1981,7 @@
           "venue": "H",
           "goalsFor": 2,
           "goalsAgainst": 2,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "D"
         },
         {
@@ -1527,7 +1990,7 @@
           "venue": "A",
           "goalsFor": 2,
           "goalsAgainst": 1,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         },
         {
@@ -1536,7 +1999,7 @@
           "venue": "H",
           "goalsFor": 3,
           "goalsAgainst": 0,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         },
         {
@@ -1545,7 +2008,7 @@
           "venue": "A",
           "goalsFor": 1,
           "goalsAgainst": 1,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "D"
         },
         {
@@ -1554,7 +2017,7 @@
           "venue": "H",
           "goalsFor": 2,
           "goalsAgainst": 1,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         },
         {
@@ -1563,7 +2026,7 @@
           "venue": "A",
           "goalsFor": 6,
           "goalsAgainst": 2,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         },
         {
@@ -1572,7 +2035,7 @@
           "venue": "H",
           "goalsFor": 2,
           "goalsAgainst": 1,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         },
         {
@@ -1581,15 +2044,53 @@
           "venue": "A",
           "goalsFor": 3,
           "goalsAgainst": 0,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         }
       ],
-      "rating": null,
+      "rating": {
+        "score": 78.7,
+        "provisionalTier": "B",
+        "breakdown": {
+          "form": 84.2,
+          "attack": 96.7,
+          "defense": 63.3,
+          "consistency": 100,
+          "homeAway": 86.7,
+          "opponentQuality": 50
+        },
+        "summary": {
+          "W": 8,
+          "D": 2,
+          "L": 0,
+          "goalsFor": 29,
+          "goalsAgainst": 11,
+          "homeMatches": 5,
+          "awayMatches": 5
+        },
+        "confidence": "low",
+        "status": "provisional",
+        "methodologyVersion": "DT-0.1",
+        "calculatedAt": "2026-12-22",
+        "limitations": [
+          "No verified xG/shots/chance-creation data",
+          "Opponent-quality component held neutral at 50 until league-table strength is audited",
+          "Cup and league matches both included in last 10 completed competitive matches"
+        ]
+      },
       "sources": [
-        "https://www.betgps.com/italy-serie-a/2026-12-13-lazio-vs-roma"
+        "https://globalsportsarchive.com/en/soccer/team/ss-lazio/790/matches"
       ],
-      "researchedAt": "2026-12-22"
+      "researchedAt": "2026-12-22",
+      "currentTier": null,
+      "ratingHistory": [
+        {
+          "date": "2026-12-22",
+          "score": 78.7,
+          "provisionalTier": "B",
+          "status": "first-baseline"
+        }
+      ]
     },
     {
       "teamId": "TEAM-076",
@@ -1612,11 +2113,11 @@
       "competitions": [
         "ลีกอื่นๆ"
       ],
-      "country": null,
-      "primaryLeague": null,
+      "country": "England",
+      "primaryLeague": "Sky Bet Championship",
       "crestUrl": null,
-      "researchStatus": "10-match-history-collected",
-      "ratingStatus": "awaiting-full-factor-review",
+      "researchStatus": "10-match-history-verified",
+      "ratingStatus": "provisional-awaiting-second-evaluation",
       "confidence": null,
       "last10Matches": [
         {
@@ -1625,7 +2126,7 @@
           "venue": "A",
           "goalsFor": 1,
           "goalsAgainst": 2,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "L"
         },
         {
@@ -1634,7 +2135,7 @@
           "venue": "H",
           "goalsFor": 2,
           "goalsAgainst": 0,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         },
         {
@@ -1652,7 +2153,7 @@
           "venue": "A",
           "goalsFor": 0,
           "goalsAgainst": 3,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "L"
         },
         {
@@ -1661,7 +2162,7 @@
           "venue": "H",
           "goalsFor": 1,
           "goalsAgainst": 0,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         },
         {
@@ -1670,7 +2171,7 @@
           "venue": "A",
           "goalsFor": 1,
           "goalsAgainst": 1,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "D"
         },
         {
@@ -1679,7 +2180,7 @@
           "venue": "A",
           "goalsFor": 1,
           "goalsAgainst": 0,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         },
         {
@@ -1688,7 +2189,7 @@
           "venue": "H",
           "goalsFor": 2,
           "goalsAgainst": 1,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         },
         {
@@ -1706,15 +2207,53 @@
           "venue": "H",
           "goalsFor": 2,
           "goalsAgainst": 2,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "D"
         }
       ],
-      "rating": null,
+      "rating": {
+        "score": 64.1,
+        "provisionalTier": "C",
+        "breakdown": {
+          "form": 61.8,
+          "attack": 63.3,
+          "defense": 63.3,
+          "consistency": 85,
+          "homeAway": 69.4,
+          "opponentQuality": 50
+        },
+        "summary": {
+          "W": 6,
+          "D": 2,
+          "L": 2,
+          "goalsFor": 19,
+          "goalsAgainst": 11,
+          "homeMatches": 4,
+          "awayMatches": 6
+        },
+        "confidence": "low",
+        "status": "provisional",
+        "methodologyVersion": "DT-0.1",
+        "calculatedAt": "2026-12-22",
+        "limitations": [
+          "No verified xG/shots/chance-creation data",
+          "Opponent-quality component held neutral at 50 until league-table strength is audited",
+          "Cup and league matches both included in last 10 completed competitive matches"
+        ]
+      },
       "sources": [
-        "https://www.11v11.com/teams/leicester-city/option/fixtures/"
+        "https://globalsportsarchive.com/en/soccer/team/leicester-city-fc/489/matches"
       ],
-      "researchedAt": "2026-12-22"
+      "researchedAt": "2026-12-22",
+      "currentTier": null,
+      "ratingHistory": [
+        {
+          "date": "2026-12-22",
+          "score": 64.1,
+          "provisionalTier": "C",
+          "status": "first-baseline"
+        }
+      ]
     },
     {
       "teamId": "TEAM-078",
@@ -1977,11 +2516,11 @@
       "competitions": [
         "ลีกอื่นๆ"
       ],
-      "country": null,
-      "primaryLeague": null,
+      "country": "England",
+      "primaryLeague": "Sky Bet League One",
       "crestUrl": null,
-      "researchStatus": "10-match-history-collected",
-      "ratingStatus": "awaiting-full-factor-review",
+      "researchStatus": "10-match-history-verified",
+      "ratingStatus": "provisional-awaiting-second-evaluation",
       "confidence": null,
       "last10Matches": [
         {
@@ -1990,7 +2529,7 @@
           "venue": "A",
           "goalsFor": 1,
           "goalsAgainst": 0,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         },
         {
@@ -2008,7 +2547,7 @@
           "venue": "H",
           "goalsFor": 1,
           "goalsAgainst": 0,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         },
         {
@@ -2026,7 +2565,7 @@
           "venue": "H",
           "goalsFor": 1,
           "goalsAgainst": 1,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "D"
         },
         {
@@ -2035,7 +2574,7 @@
           "venue": "A",
           "goalsFor": 0,
           "goalsAgainst": 0,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "D"
         },
         {
@@ -2044,7 +2583,7 @@
           "venue": "H",
           "goalsFor": 0,
           "goalsAgainst": 1,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "L"
         },
         {
@@ -2053,7 +2592,7 @@
           "venue": "A",
           "goalsFor": 3,
           "goalsAgainst": 0,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         },
         {
@@ -2062,7 +2601,7 @@
           "venue": "A",
           "goalsFor": 2,
           "goalsAgainst": 2,
-          "competition": "ลีก",
+          "competition": "Cup",
           "result": "D"
         },
         {
@@ -2071,15 +2610,53 @@
           "venue": "A",
           "goalsFor": 2,
           "goalsAgainst": 0,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         }
       ],
-      "rating": null,
+      "rating": {
+        "score": 68.8,
+        "provisionalTier": "C",
+        "breakdown": {
+          "form": 77,
+          "attack": 60,
+          "defense": 76.7,
+          "consistency": 85,
+          "homeAway": 62.7,
+          "opponentQuality": 50
+        },
+        "summary": {
+          "W": 6,
+          "D": 3,
+          "L": 1,
+          "goalsFor": 18,
+          "goalsAgainst": 7,
+          "homeMatches": 3,
+          "awayMatches": 7
+        },
+        "confidence": "low",
+        "status": "provisional",
+        "methodologyVersion": "DT-0.1",
+        "calculatedAt": "2026-12-22",
+        "limitations": [
+          "No verified xG/shots/chance-creation data",
+          "Opponent-quality component held neutral at 50 until league-table strength is audited",
+          "Cup and league matches both included in last 10 completed competitive matches"
+        ]
+      },
       "sources": [
-        "https://www.11v11.com/teams/notts-county/option/fixtures/"
+        "https://globalsportsarchive.com/en/soccer/team/notts-county-fc/484/matches"
       ],
-      "researchedAt": "2026-12-22"
+      "researchedAt": "2026-12-22",
+      "currentTier": null,
+      "ratingHistory": [
+        {
+          "date": "2026-12-22",
+          "score": 68.8,
+          "provisionalTier": "C",
+          "status": "first-baseline"
+        }
+      ]
     },
     {
       "teamId": "TEAM-096",
@@ -2222,20 +2799,20 @@
       "competitions": [
         "ไทยลีก 1"
       ],
-      "country": null,
-      "primaryLeague": null,
+      "country": "Thailand",
+      "primaryLeague": "BYD Sealion 6 League I",
       "crestUrl": null,
-      "researchStatus": "10-match-history-collected",
-      "ratingStatus": "awaiting-full-factor-review",
+      "researchStatus": "10-match-history-verified",
+      "ratingStatus": "provisional-awaiting-second-evaluation",
       "confidence": null,
       "last10Matches": [
         {
           "date": "2026-12-19",
-          "opponent": "True Bangkok United",
+          "opponent": "Bangkok United",
           "venue": "H",
           "goalsFor": 2,
           "goalsAgainst": 1,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         },
         {
@@ -2244,7 +2821,7 @@
           "venue": "A",
           "goalsFor": 2,
           "goalsAgainst": 2,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "D"
         },
         {
@@ -2253,7 +2830,7 @@
           "venue": "H",
           "goalsFor": 5,
           "goalsAgainst": 1,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         },
         {
@@ -2262,16 +2839,16 @@
           "venue": "A",
           "goalsFor": 2,
           "goalsAgainst": 2,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "D"
         },
         {
           "date": "2026-11-22",
-          "opponent": "Rasisalai United",
+          "opponent": "Rasi Salai United",
           "venue": "H",
           "goalsFor": 1,
           "goalsAgainst": 0,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         },
         {
@@ -2280,7 +2857,7 @@
           "venue": "A",
           "goalsFor": 0,
           "goalsAgainst": 3,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "L"
         },
         {
@@ -2289,7 +2866,7 @@
           "venue": "H",
           "goalsFor": 0,
           "goalsAgainst": 4,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "L"
         },
         {
@@ -2298,7 +2875,7 @@
           "venue": "A",
           "goalsFor": 1,
           "goalsAgainst": 4,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "L"
         },
         {
@@ -2307,7 +2884,7 @@
           "venue": "A",
           "goalsFor": 2,
           "goalsAgainst": 1,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         },
         {
@@ -2316,15 +2893,53 @@
           "venue": "H",
           "goalsFor": 1,
           "goalsAgainst": 1,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "D"
         }
       ],
-      "rating": null,
+      "rating": {
+        "score": 54.1,
+        "provisionalTier": "D",
+        "breakdown": {
+          "form": 57.6,
+          "attack": 53.3,
+          "defense": 36.7,
+          "consistency": 75,
+          "homeAway": 50,
+          "opponentQuality": 50
+        },
+        "summary": {
+          "W": 4,
+          "D": 3,
+          "L": 3,
+          "goalsFor": 16,
+          "goalsAgainst": 19,
+          "homeMatches": 5,
+          "awayMatches": 5
+        },
+        "confidence": "low",
+        "status": "provisional",
+        "methodologyVersion": "DT-0.1",
+        "calculatedAt": "2026-12-22",
+        "limitations": [
+          "No verified xG/shots/chance-creation data",
+          "Opponent-quality component held neutral at 50 until league-table strength is audited",
+          "Cup and league matches both included in last 10 completed competitive matches"
+        ]
+      },
       "sources": [
         "https://globalsportsarchive.com/en/soccer/team/rayong-fc/20532/matches"
       ],
-      "researchedAt": "2026-12-22"
+      "researchedAt": "2026-12-22",
+      "currentTier": null,
+      "ratingHistory": [
+        {
+          "date": "2026-12-22",
+          "score": 54.1,
+          "provisionalTier": "D",
+          "status": "first-baseline"
+        }
+      ]
     },
     {
       "teamId": "TEAM-106",
@@ -2452,11 +3067,11 @@
       "competitions": [
         "Liga Portugal"
       ],
-      "country": null,
-      "primaryLeague": null,
+      "country": "Portugal",
+      "primaryLeague": "Liga Portugal Betclic",
       "crestUrl": null,
-      "researchStatus": "10-match-history-collected",
-      "ratingStatus": "awaiting-full-factor-review",
+      "researchStatus": "10-match-history-verified",
+      "ratingStatus": "provisional-awaiting-second-evaluation",
       "confidence": null,
       "last10Matches": [
         {
@@ -2474,7 +3089,7 @@
           "venue": "A",
           "goalsFor": 2,
           "goalsAgainst": 3,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "L"
         },
         {
@@ -2488,11 +3103,11 @@
         },
         {
           "date": "2026-12-05",
-          "opponent": "Arouca",
+          "opponent": "FC Arouca",
           "venue": "H",
           "goalsFor": 3,
           "goalsAgainst": 2,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         },
         {
@@ -2501,7 +3116,7 @@
           "venue": "A",
           "goalsFor": 1,
           "goalsAgainst": 1,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "D"
         },
         {
@@ -2528,7 +3143,7 @@
           "venue": "A",
           "goalsFor": 1,
           "goalsAgainst": 0,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         },
         {
@@ -2546,15 +3161,53 @@
           "venue": "H",
           "goalsFor": 3,
           "goalsAgainst": 0,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         }
       ],
-      "rating": null,
+      "rating": {
+        "score": 64.6,
+        "provisionalTier": "C",
+        "breakdown": {
+          "form": 59.4,
+          "attack": 66.7,
+          "defense": 70,
+          "consistency": 80,
+          "homeAway": 72.2,
+          "opponentQuality": 50
+        },
+        "summary": {
+          "W": 6,
+          "D": 2,
+          "L": 2,
+          "goalsFor": 20,
+          "goalsAgainst": 9,
+          "homeMatches": 4,
+          "awayMatches": 6
+        },
+        "confidence": "low",
+        "status": "provisional",
+        "methodologyVersion": "DT-0.1",
+        "calculatedAt": "2026-12-22",
+        "limitations": [
+          "No verified xG/shots/chance-creation data",
+          "Opponent-quality component held neutral at 50 until league-table strength is audited",
+          "Cup and league matches both included in last 10 completed competitive matches"
+        ]
+      },
       "sources": [
         "https://globalsportsarchive.com/en/soccer/team/sc-braga/1493/matches"
       ],
-      "researchedAt": "2026-12-22"
+      "researchedAt": "2026-12-22",
+      "currentTier": null,
+      "ratingHistory": [
+        {
+          "date": "2026-12-22",
+          "score": 64.6,
+          "provisionalTier": "C",
+          "status": "first-baseline"
+        }
+      ]
     },
     {
       "teamId": "TEAM-115",
@@ -2637,11 +3290,11 @@
       "competitions": [
         "ไทยลีก 1"
       ],
-      "country": null,
-      "primaryLeague": null,
+      "country": "Thailand",
+      "primaryLeague": "BYD Seal 5 League II",
       "crestUrl": null,
-      "researchStatus": "partial-5-of-10",
-      "ratingStatus": "unrated-insufficient-history",
+      "researchStatus": "10-match-history-verified",
+      "ratingStatus": "provisional-awaiting-second-evaluation",
       "confidence": null,
       "last10Matches": [
         {
@@ -2655,20 +3308,11 @@
         },
         {
           "date": "2026-12-13",
-          "opponent": "Rasisalai United",
+          "opponent": "Rasi Salai United",
           "venue": "A",
           "goalsFor": 1,
           "goalsAgainst": 0,
-          "competition": "ลีก",
-          "result": "W"
-        },
-        {
-          "date": "2026-12-09",
-          "opponent": "Khonkaen United",
-          "venue": "A",
-          "goalsFor": 1,
-          "goalsAgainst": 0,
-          "competition": "League Cup",
+          "competition": "club match",
           "result": "W"
         },
         {
@@ -2677,7 +3321,7 @@
           "venue": "H",
           "goalsFor": 3,
           "goalsAgainst": 1,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "W"
         },
         {
@@ -2686,15 +3330,107 @@
           "venue": "A",
           "goalsFor": 2,
           "goalsAgainst": 2,
-          "competition": "ลีก",
+          "competition": "club match",
           "result": "D"
+        },
+        {
+          "date": "2026-11-08",
+          "opponent": "PT Prachuap FC",
+          "venue": "A",
+          "goalsFor": 1,
+          "goalsAgainst": 2,
+          "competition": "club match",
+          "result": "L"
+        },
+        {
+          "date": "2026-10-30",
+          "opponent": "Ratchaburi FC",
+          "venue": "H",
+          "goalsFor": 2,
+          "goalsAgainst": 5,
+          "competition": "club match",
+          "result": "L"
+        },
+        {
+          "date": "2026-10-24",
+          "opponent": "Buriram United",
+          "venue": "A",
+          "goalsFor": 3,
+          "goalsAgainst": 2,
+          "competition": "club match",
+          "result": "W"
+        },
+        {
+          "date": "2026-10-21",
+          "opponent": "Dome FC",
+          "venue": "A",
+          "goalsFor": 7,
+          "goalsAgainst": 0,
+          "competition": "club match",
+          "result": "W"
+        },
+        {
+          "date": "2026-10-18",
+          "opponent": "BG Pathum United",
+          "venue": "H",
+          "goalsFor": 1,
+          "goalsAgainst": 1,
+          "competition": "club match",
+          "result": "D"
+        },
+        {
+          "date": "2026-10-11",
+          "opponent": "Chonburi FC",
+          "venue": "H",
+          "goalsFor": 2,
+          "goalsAgainst": 1,
+          "competition": "club match",
+          "result": "W"
         }
       ],
-      "rating": null,
+      "rating": {
+        "score": 67.4,
+        "provisionalTier": "C",
+        "breakdown": {
+          "form": 69.1,
+          "attack": 80,
+          "defense": 53.3,
+          "consistency": 90,
+          "homeAway": 66.7,
+          "opponentQuality": 50
+        },
+        "summary": {
+          "W": 6,
+          "D": 2,
+          "L": 2,
+          "goalsFor": 24,
+          "goalsAgainst": 14,
+          "homeMatches": 5,
+          "awayMatches": 5
+        },
+        "confidence": "low",
+        "status": "provisional",
+        "methodologyVersion": "DT-0.1",
+        "calculatedAt": "2026-12-22",
+        "limitations": [
+          "No verified xG/shots/chance-creation data",
+          "Opponent-quality component held neutral at 50 until league-table strength is audited",
+          "Cup and league matches both included in last 10 completed competitive matches"
+        ]
+      },
       "sources": [
-        "https://www.fotmob.com/teams/564561/overview/sisaket-united"
+        "https://globalsportsarchive.com/en/soccer/team/sisaket-united-fc/20505/matches"
       ],
-      "researchedAt": "2026-12-22"
+      "researchedAt": "2026-12-22",
+      "currentTier": null,
+      "ratingHistory": [
+        {
+          "date": "2026-12-22",
+          "score": 67.4,
+          "provisionalTier": "C",
+          "status": "first-baseline"
+        }
+      ]
     },
     {
       "teamId": "TEAM-121",
@@ -2717,14 +3453,147 @@
       "competitions": [
         "Liga Portugal"
       ],
-      "country": null,
-      "primaryLeague": null,
+      "country": "Portugal",
+      "primaryLeague": "Liga Portugal Betclic",
       "crestUrl": null,
-      "researchStatus": "pending",
-      "ratingStatus": "unrated",
+      "researchStatus": "10-match-history-verified",
+      "ratingStatus": "provisional-awaiting-second-evaluation",
       "confidence": null,
-      "last10Matches": [],
-      "rating": null
+      "last10Matches": [
+        {
+          "date": "2026-12-16",
+          "opponent": "Atletico CP",
+          "venue": "H",
+          "goalsFor": 7,
+          "goalsAgainst": 1,
+          "competition": "club match",
+          "result": "W"
+        },
+        {
+          "date": "2026-12-12",
+          "opponent": "Gil Vicente",
+          "venue": "A",
+          "goalsFor": 4,
+          "goalsAgainst": 0,
+          "competition": "club match",
+          "result": "W"
+        },
+        {
+          "date": "2026-12-08",
+          "opponent": "AS Roma",
+          "venue": "A",
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "competition": "UEFA Champions League",
+          "result": "D"
+        },
+        {
+          "date": "2026-12-04",
+          "opponent": "CS Maritimo",
+          "venue": "H",
+          "goalsFor": 3,
+          "goalsAgainst": 2,
+          "competition": "club match",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "FC Porto",
+          "venue": "A",
+          "goalsFor": 0,
+          "goalsAgainst": 2,
+          "competition": "club match",
+          "result": "L"
+        },
+        {
+          "date": "2026-11-25",
+          "opponent": "Manchester United",
+          "venue": "H",
+          "goalsFor": 2,
+          "goalsAgainst": 2,
+          "competition": "UEFA Champions League",
+          "result": "D"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "UD Serra",
+          "venue": "H",
+          "goalsFor": 4,
+          "goalsAgainst": 0,
+          "competition": "club match",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-07",
+          "opponent": "Moreirense",
+          "venue": "H",
+          "goalsFor": 1,
+          "goalsAgainst": 0,
+          "competition": "club match",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-03",
+          "opponent": "Shakhtar Donetsk",
+          "venue": "A",
+          "goalsFor": 1,
+          "goalsAgainst": 0,
+          "competition": "UEFA Champions League",
+          "result": "W"
+        },
+        {
+          "date": "2026-10-30",
+          "opponent": "Casa Pia",
+          "venue": "A",
+          "goalsFor": 2,
+          "goalsAgainst": 0,
+          "competition": "club match",
+          "result": "W"
+        }
+      ],
+      "rating": {
+        "score": 72.3,
+        "provisionalTier": "B",
+        "breakdown": {
+          "form": 73.3,
+          "attack": 80,
+          "defense": 76.7,
+          "consistency": 85,
+          "homeAway": 76.7,
+          "opponentQuality": 50
+        },
+        "summary": {
+          "W": 7,
+          "D": 2,
+          "L": 1,
+          "goalsFor": 24,
+          "goalsAgainst": 7,
+          "homeMatches": 5,
+          "awayMatches": 5
+        },
+        "confidence": "low",
+        "status": "provisional",
+        "methodologyVersion": "DT-0.1",
+        "calculatedAt": "2026-12-22",
+        "limitations": [
+          "No verified xG/shots/chance-creation data",
+          "Opponent-quality component held neutral at 50 until league-table strength is audited",
+          "Cup and league matches both included in last 10 completed competitive matches"
+        ]
+      },
+      "sources": [
+        "https://globalsportsarchive.com/en/soccer/team/sporting-cp/1549/matches"
+      ],
+      "researchedAt": "2026-12-22",
+      "currentTier": null,
+      "ratingHistory": [
+        {
+          "date": "2026-12-22",
+          "score": 72.3,
+          "provisionalTier": "B",
+          "status": "first-baseline"
+        }
+      ]
     },
     {
       "teamId": "TEAM-123",
@@ -2852,14 +3721,147 @@
       "competitions": [
         "ไทยลีก 1"
       ],
-      "country": null,
-      "primaryLeague": null,
+      "country": "Thailand",
+      "primaryLeague": "BYD Sealion 6 League I",
       "crestUrl": null,
-      "researchStatus": "pending",
-      "ratingStatus": "unrated",
+      "researchStatus": "10-match-history-verified",
+      "ratingStatus": "provisional-awaiting-second-evaluation",
       "confidence": null,
-      "last10Matches": [],
-      "rating": null
+      "last10Matches": [
+        {
+          "date": "2026-12-19",
+          "opponent": "Rayong FC",
+          "venue": "A",
+          "goalsFor": 1,
+          "goalsAgainst": 2,
+          "competition": "club match",
+          "result": "L"
+        },
+        {
+          "date": "2026-12-13",
+          "opponent": "Chonburi FC",
+          "venue": "H",
+          "goalsFor": 0,
+          "goalsAgainst": 2,
+          "competition": "club match",
+          "result": "L"
+        },
+        {
+          "date": "2026-12-05",
+          "opponent": "Pattani FC",
+          "venue": "H",
+          "goalsFor": 4,
+          "goalsAgainst": 0,
+          "competition": "club match",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-29",
+          "opponent": "Sukhothai FC",
+          "venue": "A",
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "competition": "club match",
+          "result": "D"
+        },
+        {
+          "date": "2026-11-22",
+          "opponent": "Ayutthaya United",
+          "venue": "H",
+          "goalsFor": 2,
+          "goalsAgainst": 1,
+          "competition": "club match",
+          "result": "W"
+        },
+        {
+          "date": "2026-11-08",
+          "opponent": "Rasi Salai United",
+          "venue": "A",
+          "goalsFor": 3,
+          "goalsAgainst": 0,
+          "competition": "club match",
+          "result": "W"
+        },
+        {
+          "date": "2026-10-31",
+          "opponent": "Uthai Thani FC",
+          "venue": "H",
+          "goalsFor": 2,
+          "goalsAgainst": 0,
+          "competition": "club match",
+          "result": "W"
+        },
+        {
+          "date": "2026-10-25",
+          "opponent": "PT Prachuap FC",
+          "venue": "A",
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "competition": "club match",
+          "result": "D"
+        },
+        {
+          "date": "2026-10-21",
+          "opponent": "Old Blood FC",
+          "venue": "H",
+          "goalsFor": 8,
+          "goalsAgainst": 0,
+          "competition": "club match",
+          "result": "W"
+        },
+        {
+          "date": "2026-10-18",
+          "opponent": "Port FC",
+          "venue": "H",
+          "goalsFor": 0,
+          "goalsAgainst": 2,
+          "competition": "club match",
+          "result": "L"
+        }
+      ],
+      "rating": {
+        "score": 59.5,
+        "provisionalTier": "D",
+        "breakdown": {
+          "form": 51.5,
+          "attack": 66.7,
+          "defense": 76.7,
+          "consistency": 65,
+          "homeAway": 54.2,
+          "opponentQuality": 50
+        },
+        "summary": {
+          "W": 5,
+          "D": 2,
+          "L": 3,
+          "goalsFor": 20,
+          "goalsAgainst": 7,
+          "homeMatches": 6,
+          "awayMatches": 4
+        },
+        "confidence": "low",
+        "status": "provisional",
+        "methodologyVersion": "DT-0.1",
+        "calculatedAt": "2026-12-22",
+        "limitations": [
+          "No verified xG/shots/chance-creation data",
+          "Opponent-quality component held neutral at 50 until league-table strength is audited",
+          "Cup and league matches both included in last 10 completed competitive matches"
+        ]
+      },
+      "sources": [
+        "https://globalsportsarchive.com/en/soccer/team/bangkok-united-fc/1199/matches"
+      ],
+      "researchedAt": "2026-12-22",
+      "currentTier": null,
+      "ratingHistory": [
+        {
+          "date": "2026-12-22",
+          "score": 59.5,
+          "provisionalTier": "D",
+          "status": "first-baseline"
+        }
+      ]
     },
     {
       "teamId": "TEAM-132",
@@ -3090,10 +4092,12 @@
   "researchBatch": {
     "batchId": "2026-12-22-A",
     "scope": "14 teams with fixtures around 22-23 Dec 2026",
-    "completed10MatchHistories": 8,
-    "partialHistories": 2,
-    "unresearched": 4,
-    "method": "Manual research; results transcribed from cited sources; no API",
-    "note": "No ratings assigned yet: full cross-factor scoring (attack, defence, consistency, home/away, opponent quality) requires validation beyond W-D-L and goals."
+    "completed10MatchHistories": 14,
+    "partialHistories": 0,
+    "unresearched": 0,
+    "method": "Manual research from Global Sports Archive team match histories; no API",
+    "ratingMethod": "DT-0.1: weighted last-10 form 25%, attack 15%, defence 15%, consistency 15%, home/away 10%, opponent quality 20% neutral baseline pending verification",
+    "ratingStatus": "First baseline calculated; provisional tiers only. Formal currentTier requires second consecutive evaluation per anti-fluctuation rule.",
+    "note": "All 14 teams now have 10 completed competitive matches. Ratings are provisional due to missing xG/shots and unverified opponent-strength component."
   }
 }
