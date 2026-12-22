@@ -223,7 +223,7 @@
         "mappedOpponents": [
           {
             "opponent": "FC Arouca",
-            "matchedName": "Arouca",
+            "matchedName": "FC Arouca",
             "league": "Primeira Liga",
             "position": 5,
             "tableAsOf": "2026-12-19",
@@ -233,7 +233,7 @@
           },
           {
             "opponent": "Famalicao",
-            "matchedName": "Famalicão",
+            "matchedName": "Famalicao",
             "league": "Primeira Liga",
             "position": 10,
             "tableAsOf": "2026-12-19",
@@ -243,7 +243,7 @@
           },
           {
             "opponent": "FC Alverca",
-            "matchedName": "Alverca",
+            "matchedName": "FC Alverca",
             "league": "Primeira Liga",
             "position": 9,
             "tableAsOf": "2026-12-19",
@@ -253,7 +253,7 @@
           },
           {
             "opponent": "CD Nacional",
-            "matchedName": "Nacional",
+            "matchedName": "CD Nacional",
             "league": "Primeira Liga",
             "position": 11,
             "tableAsOf": "2026-12-19",
@@ -273,7 +273,7 @@
           },
           {
             "opponent": "FC Porto",
-            "matchedName": "Porto",
+            "matchedName": "FC Porto",
             "league": "Primeira Liga",
             "position": 1,
             "tableAsOf": "2026-12-19",
@@ -317,14 +317,15 @@
             "opponent": "CD Fatima",
             "date": "2026-10-18",
             "competition": "club match",
-            "reason": "No matching verified table position in collected standings."
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
           }
         ],
         "opponentQualityScore": null,
         "note": "No opponent-quality score applied yet. A complete and reconciled opponent dataset is required before recalculating the 20% rating component."
       },
-      "auditedLeague": "unresolved",
-      "auditedLeaguePosition": null
+      "auditedLeague": "Liga Portugal 2 Meu Super",
+      "auditedLeaguePosition": null,
+      "auditedLeagueStatus": "league classification supported by existing 10-match team-history source; exact table rank not extracted"
     },
     {
       "teamId": "TEAM-004",
@@ -673,27 +674,57 @@
         "status": "partial",
         "ownLeague": "EFL League Two",
         "ownLeaguePosition": 1,
-        "mappedOpponentCount": 5,
-        "unresolvedOpponentCount": 5,
+        "mappedOpponentCount": 7,
+        "unresolvedOpponentCount": 3,
         "mappedOpponents": [
           {
             "opponent": "Grimsby Town",
             "matchedName": "Grimsby Town",
             "league": "EFL League Two",
             "position": 5,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/efl-league-two/",
+            "tableAsOf": "2026-12-19/20",
+            "source": "https://www.efl.com/news/2026/december/19/sky-bet-league-two-results--table---stats/",
             "date": "2026-12-19",
             "competition": "club match"
           },
           {
-            "opponent": "Port Vale",
-            "matchedName": "Port Vale",
+            "opponent": "Northampton Town",
+            "matchedName": "Northampton Town",
             "league": "EFL League Two",
-            "position": 6,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/efl-league-two/",
-            "date": "2026-11-21",
+            "position": 20,
+            "tableAsOf": "2026-12-19/20",
+            "source": "https://www.efl.com/news/2026/december/19/sky-bet-league-two-results--table---stats/",
+            "date": "2026-12-12",
+            "competition": "club match"
+          },
+          {
+            "opponent": "Rotherham United",
+            "matchedName": "Rotherham United",
+            "league": "EFL League Two",
+            "position": 24,
+            "tableAsOf": "2026-12-19/20",
+            "source": "https://www.efl.com/news/2026/december/19/sky-bet-league-two-results--table---stats/",
+            "date": "2026-12-01",
+            "competition": "club match"
+          },
+          {
+            "opponent": "Rochdale",
+            "matchedName": "Rochdale",
+            "league": "EFL League Two",
+            "position": 16,
+            "tableAsOf": "2026-12-19/20",
+            "source": "https://www.efl.com/news/2026/december/19/sky-bet-league-two-results--table---stats/",
+            "date": "2026-11-28",
+            "competition": "club match"
+          },
+          {
+            "opponent": "Crawley Town",
+            "matchedName": "Crawley Town",
+            "league": "EFL League Two",
+            "position": 23,
+            "tableAsOf": "2026-12-19/20",
+            "source": "https://www.efl.com/news/2026/december/19/sky-bet-league-two-results--table---stats/",
+            "date": "2026-11-24",
             "competition": "club match"
           },
           {
@@ -701,8 +732,8 @@
             "matchedName": "Leyton Orient",
             "league": "EFL League One",
             "position": 11,
-            "tableAsOf": "2026-12-20",
-            "source": "https://www.plstandings.com/competitions/league-one",
+            "tableAsOf": "2026-12-21",
+            "source": "https://leaguesmap.com/league/efl-league-one/",
             "date": "2026-11-10",
             "competition": "club match"
           },
@@ -711,52 +742,30 @@
             "matchedName": "Tranmere Rovers",
             "league": "EFL League Two",
             "position": 4,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/efl-league-two/",
+            "tableAsOf": "2026-12-19/20",
+            "source": "https://www.efl.com/news/2026/december/19/sky-bet-league-two-results--table---stats/",
             "date": "2026-11-07",
-            "competition": "club match"
-          },
-          {
-            "opponent": "Crewe Alexandra",
-            "matchedName": "Crewe Alexandra",
-            "league": "EFL League Two",
-            "position": 12,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/efl-league-two/",
-            "date": "2026-10-31",
             "competition": "club match"
           }
         ],
         "unresolvedOpponents": [
           {
-            "opponent": "Northampton Town",
-            "date": "2026-12-12",
-            "competition": "club match",
-            "reason": "No matching verified table position in collected standings."
-          },
-          {
             "opponent": "Plymouth Parkway",
             "date": "2026-12-06",
             "competition": "Cup",
-            "reason": "No matching verified table position in collected standings."
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
           },
           {
-            "opponent": "Rotherham United",
-            "date": "2026-12-01",
+            "opponent": "Port Vale",
+            "date": "2026-11-21",
             "competition": "club match",
-            "reason": "No matching verified table position in collected standings."
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
           },
           {
-            "opponent": "Rochdale",
-            "date": "2026-11-28",
+            "opponent": "Crewe Alexandra",
+            "date": "2026-10-31",
             "competition": "club match",
-            "reason": "No matching verified table position in collected standings."
-          },
-          {
-            "opponent": "Crawley Town",
-            "date": "2026-11-24",
-            "competition": "club match",
-            "reason": "No matching verified table position in collected standings."
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
           }
         ],
         "opponentQualityScore": null,
@@ -977,26 +986,16 @@
         "status": "partial",
         "ownLeague": "EFL League One",
         "ownLeaguePosition": 23,
-        "mappedOpponentCount": 8,
-        "unresolvedOpponentCount": 2,
+        "mappedOpponentCount": 4,
+        "unresolvedOpponentCount": 6,
         "mappedOpponents": [
-          {
-            "opponent": "Burton Albion",
-            "matchedName": "Burton Albion",
-            "league": "EFL League One",
-            "position": 15,
-            "tableAsOf": "2026-12-20",
-            "source": "https://www.plstandings.com/competitions/league-one",
-            "date": "2026-12-19",
-            "competition": "club match"
-          },
           {
             "opponent": "Oxford United",
             "matchedName": "Oxford United",
             "league": "EFL League One",
             "position": 2,
-            "tableAsOf": "2026-12-20",
-            "source": "https://www.plstandings.com/competitions/league-one",
+            "tableAsOf": "2026-12-21",
+            "source": "https://leaguesmap.com/league/efl-league-one/",
             "date": "2026-12-12",
             "competition": "club match"
           },
@@ -1005,19 +1004,9 @@
             "matchedName": "Luton Town",
             "league": "EFL League One",
             "position": 5,
-            "tableAsOf": "2026-12-20",
-            "source": "https://www.plstandings.com/competitions/league-one",
+            "tableAsOf": "2026-12-21",
+            "source": "https://leaguesmap.com/league/efl-league-one/",
             "date": "2026-12-01",
-            "competition": "club match"
-          },
-          {
-            "opponent": "Stevenage",
-            "matchedName": "Stevenage",
-            "league": "EFL League One",
-            "position": 18,
-            "tableAsOf": "2026-12-20",
-            "source": "https://www.plstandings.com/competitions/league-one",
-            "date": "2026-11-28",
             "competition": "club match"
           },
           {
@@ -1025,29 +1014,9 @@
             "matchedName": "Leicester City",
             "league": "EFL League One",
             "position": 8,
-            "tableAsOf": "2026-12-20",
-            "source": "https://www.plstandings.com/competitions/league-one",
+            "tableAsOf": "2026-12-21",
+            "source": "https://leaguesmap.com/league/efl-league-one/",
             "date": "2026-11-24",
-            "competition": "club match"
-          },
-          {
-            "opponent": "Wigan Athletic",
-            "matchedName": "Wigan Athletic",
-            "league": "EFL League One",
-            "position": 17,
-            "tableAsOf": "2026-12-20",
-            "source": "https://www.plstandings.com/competitions/league-one",
-            "date": "2026-11-21",
-            "competition": "club match"
-          },
-          {
-            "opponent": "AFC Wimbledon",
-            "matchedName": "AFC Wimbledon",
-            "league": "EFL League One",
-            "position": 20,
-            "tableAsOf": "2026-12-20",
-            "source": "https://www.plstandings.com/competitions/league-one",
-            "date": "2026-11-14",
             "competition": "club match"
           },
           {
@@ -1055,24 +1024,48 @@
             "matchedName": "Sheffield Wednesday",
             "league": "EFL League One",
             "position": 10,
-            "tableAsOf": "2026-12-20",
-            "source": "https://www.plstandings.com/competitions/league-one",
+            "tableAsOf": "2026-12-21",
+            "source": "https://leaguesmap.com/league/efl-league-one/",
             "date": "2026-11-01",
             "competition": "club match"
           }
         ],
         "unresolvedOpponents": [
           {
+            "opponent": "Burton Albion",
+            "date": "2026-12-19",
+            "competition": "club match",
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
+          },
+          {
             "opponent": "Salisbury",
             "date": "2026-12-06",
             "competition": "Cup",
-            "reason": "No matching verified table position in collected standings."
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
+          },
+          {
+            "opponent": "Stevenage",
+            "date": "2026-11-28",
+            "competition": "club match",
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
+          },
+          {
+            "opponent": "Wigan Athletic",
+            "date": "2026-11-21",
+            "competition": "club match",
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
+          },
+          {
+            "opponent": "AFC Wimbledon",
+            "date": "2026-11-14",
+            "competition": "club match",
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
           },
           {
             "opponent": "Hornchurch",
             "date": "2026-11-07",
             "competition": "Cup",
-            "reason": "No matching verified table position in collected standings."
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
           }
         ],
         "opponentQualityScore": null,
@@ -1488,36 +1481,56 @@
         "status": "partial",
         "ownLeague": "Thai League 1",
         "ownLeaguePosition": 14,
-        "mappedOpponentCount": 7,
-        "unresolvedOpponentCount": 3,
+        "mappedOpponentCount": 9,
+        "unresolvedOpponentCount": 1,
         "mappedOpponents": [
           {
             "opponent": "Rasi Salai United",
-            "matchedName": "Rasisalai United",
+            "matchedName": "Rasi Salai United",
             "league": "Thai League 1",
             "position": 16,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/thai-league-1/",
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-12-19",
             "competition": "club match"
+          },
+          {
+            "opponent": "Mahasarakham Sam Bai Tao",
+            "matchedName": "Mahasarakham",
+            "league": "Thai League 2",
+            "position": 16,
+            "tableAsOf": "2026-12-20",
+            "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Thai_League_2",
+            "date": "2026-12-15",
+            "competition": "League Cup"
           },
           {
             "opponent": "Sukhothai FC",
             "matchedName": "Sukhothai FC",
             "league": "Thai League 1",
             "position": 11,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/thai-league-1/",
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-12-12",
             "competition": "club match"
+          },
+          {
+            "opponent": "Mahasarakham Sam Bai Tao",
+            "matchedName": "Mahasarakham",
+            "league": "Thai League 2",
+            "position": 16,
+            "tableAsOf": "2026-12-20",
+            "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Thai_League_2",
+            "date": "2026-12-09",
+            "competition": "League Cup"
           },
           {
             "opponent": "Ayutthaya United",
             "matchedName": "Ayutthaya United",
             "league": "Thai League 1",
             "position": 5,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/thai-league-1/",
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-12-06",
             "competition": "club match"
           },
@@ -1526,8 +1539,8 @@
             "matchedName": "Pattani FC",
             "league": "Thai League 1",
             "position": 15,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/thai-league-1/",
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-11-28",
             "competition": "club match"
           },
@@ -1535,9 +1548,9 @@
             "opponent": "Lamphun Warriors",
             "matchedName": "Lamphun Warriors",
             "league": "Thai League 1",
-            "position": 13,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/thai-league-1/",
+            "position": 9,
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-11-22",
             "competition": "club match"
           },
@@ -1545,9 +1558,9 @@
             "opponent": "Uthai Thani FC",
             "matchedName": "Uthai Thani FC",
             "league": "Thai League 1",
-            "position": 10,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/thai-league-1/",
+            "position": 6,
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-11-07",
             "competition": "club match"
           },
@@ -1555,38 +1568,27 @@
             "opponent": "BG Pathum United",
             "matchedName": "BG Pathum United",
             "league": "Thai League 1",
-            "position": 9,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/thai-league-1/",
+            "position": 12,
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-10-24",
             "competition": "club match"
           }
         ],
         "unresolvedOpponents": [
           {
-            "opponent": "Mahasarakham Sam Bai Tao",
-            "date": "2026-12-15",
-            "competition": "League Cup",
-            "reason": "No matching verified table position in collected standings."
-          },
-          {
-            "opponent": "Mahasarakham Sam Bai Tao",
-            "date": "2026-12-09",
-            "competition": "League Cup",
-            "reason": "No matching verified table position in collected standings."
-          },
-          {
             "opponent": "Burapha United",
             "date": "2026-10-21",
             "competition": "club match",
-            "reason": "No matching verified table position in collected standings."
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
           }
         ],
         "opponentQualityScore": null,
         "note": "No opponent-quality score applied yet. A complete and reconciled opponent dataset is required before recalculating the 20% rating component."
       },
       "auditedLeague": "Thai League 1",
-      "auditedLeaguePosition": 14
+      "auditedLeaguePosition": 13,
+      "auditedLeagueTableAsOf": "2026-12-07"
     },
     {
       "teamId": "TEAM-041",
@@ -1880,7 +1882,7 @@
         "mappedOpponents": [
           {
             "opponent": "Vitoria SC",
-            "matchedName": "Vitória Guimarães",
+            "matchedName": "Vitoria SC",
             "league": "Primeira Liga",
             "position": 13,
             "tableAsOf": "2026-12-19",
@@ -1900,7 +1902,7 @@
           },
           {
             "opponent": "FC Porto",
-            "matchedName": "Porto",
+            "matchedName": "FC Porto",
             "league": "Primeira Liga",
             "position": 1,
             "tableAsOf": "2026-12-19",
@@ -1940,7 +1942,7 @@
           },
           {
             "opponent": "SC Braga",
-            "matchedName": "Sporting Braga",
+            "matchedName": "SC Braga",
             "league": "Primeira Liga",
             "position": 6,
             "tableAsOf": "2026-12-19",
@@ -1954,19 +1956,19 @@
             "opponent": "CD Santa Clara",
             "date": "2026-12-12",
             "competition": "club match",
-            "reason": "No matching verified table position in collected standings."
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
           },
           {
             "opponent": "FC Felgueiras",
             "date": "2026-11-21",
             "competition": "club match",
-            "reason": "No matching verified table position in collected standings."
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
           },
           {
             "opponent": "SC Salgueiros",
             "date": "2026-10-18",
             "competition": "club match",
-            "reason": "No matching verified table position in collected standings."
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
           }
         ],
         "opponentQualityScore": null,
@@ -2334,15 +2336,15 @@
       ],
       "opponentAudit": {
         "auditBatchId": "2026-12-22-OA1",
-        "status": "partial",
+        "status": "mapped",
         "ownLeague": "Serie A",
         "ownLeaguePosition": 2,
-        "mappedOpponentCount": 7,
-        "unresolvedOpponentCount": 3,
+        "mappedOpponentCount": 10,
+        "unresolvedOpponentCount": 0,
         "mappedOpponents": [
           {
             "opponent": "US Lecce",
-            "matchedName": "Lecce",
+            "matchedName": "US Lecce",
             "league": "Serie A",
             "position": 16,
             "tableAsOf": "2026-12-20",
@@ -2359,6 +2361,16 @@
             "source": "https://sonicgoal.com/en/league/serie-a/standings",
             "date": "2026-12-13",
             "competition": "club match"
+          },
+          {
+            "opponent": "Borussia Dortmund",
+            "matchedName": "Borussia Dortmund",
+            "league": "UEFA Champions League",
+            "position": 6,
+            "tableAsOf": "2026-12-20",
+            "source": "https://www.eurostandings.com/champions-league/live",
+            "date": "2026-12-09",
+            "competition": "UEFA Champions League"
           },
           {
             "opponent": "Frosinone",
@@ -2391,6 +2403,16 @@
             "competition": "club match"
           },
           {
+            "opponent": "VfB Stuttgart",
+            "matchedName": "VfB Stuttgart",
+            "league": "UEFA Champions League",
+            "position": 23,
+            "tableAsOf": "2026-12-20",
+            "source": "https://www.eurostandings.com/champions-league/live",
+            "date": "2026-11-25",
+            "competition": "UEFA Champions League"
+          },
+          {
             "opponent": "Atalanta",
             "matchedName": "Atalanta",
             "league": "Serie A",
@@ -2409,28 +2431,19 @@
             "source": "https://sonicgoal.com/en/league/serie-a/standings",
             "date": "2026-11-08",
             "competition": "club match"
-          }
-        ],
-        "unresolvedOpponents": [
-          {
-            "opponent": "Borussia Dortmund",
-            "date": "2026-12-09",
-            "competition": "UEFA Champions League",
-            "reason": "No matching verified table position in collected standings."
-          },
-          {
-            "opponent": "VfB Stuttgart",
-            "date": "2026-11-25",
-            "competition": "UEFA Champions League",
-            "reason": "No matching verified table position in collected standings."
           },
           {
             "opponent": "Feyenoord",
+            "matchedName": "Feyenoord",
+            "league": "UEFA Champions League",
+            "position": 34,
+            "tableAsOf": "2026-12-20",
+            "source": "https://www.eurostandings.com/champions-league/live",
             "date": "2026-11-03",
-            "competition": "UEFA Champions League",
-            "reason": "No matching verified table position in collected standings."
+            "competition": "UEFA Champions League"
           }
         ],
+        "unresolvedOpponents": [],
         "opponentQualityScore": null,
         "note": "No opponent-quality score applied yet. A complete and reconciled opponent dataset is required before recalculating the 20% rating component."
       },
@@ -3002,16 +3015,16 @@
         "status": "partial",
         "ownLeague": "EFL League One",
         "ownLeaguePosition": 8,
-        "mappedOpponentCount": 8,
-        "unresolvedOpponentCount": 2,
+        "mappedOpponentCount": 6,
+        "unresolvedOpponentCount": 4,
         "mappedOpponents": [
           {
             "opponent": "Reading",
             "matchedName": "Reading",
             "league": "EFL League One",
             "position": 6,
-            "tableAsOf": "2026-12-20",
-            "source": "https://www.plstandings.com/competitions/league-one",
+            "tableAsOf": "2026-12-21",
+            "source": "https://leaguesmap.com/league/efl-league-one/",
             "date": "2026-12-19",
             "competition": "club match"
           },
@@ -3020,8 +3033,8 @@
             "matchedName": "Sheffield Wednesday",
             "league": "EFL League One",
             "position": 10,
-            "tableAsOf": "2026-12-20",
-            "source": "https://www.plstandings.com/competitions/league-one",
+            "tableAsOf": "2026-12-21",
+            "source": "https://leaguesmap.com/league/efl-league-one/",
             "date": "2026-12-10",
             "competition": "club match"
           },
@@ -3030,19 +3043,9 @@
             "matchedName": "Cambridge United",
             "league": "EFL League One",
             "position": 7,
-            "tableAsOf": "2026-12-20",
-            "source": "https://www.plstandings.com/competitions/league-one",
+            "tableAsOf": "2026-12-21",
+            "source": "https://leaguesmap.com/league/efl-league-one/",
             "date": "2026-12-01",
-            "competition": "club match"
-          },
-          {
-            "opponent": "Mansfield Town",
-            "matchedName": "Mansfield Town",
-            "league": "EFL League One",
-            "position": 19,
-            "tableAsOf": "2026-12-20",
-            "source": "https://www.plstandings.com/competitions/league-one",
-            "date": "2026-11-28",
             "competition": "club match"
           },
           {
@@ -3050,8 +3053,8 @@
             "matchedName": "Blackpool",
             "league": "EFL League One",
             "position": 23,
-            "tableAsOf": "2026-12-20",
-            "source": "https://www.plstandings.com/competitions/league-one",
+            "tableAsOf": "2026-12-21",
+            "source": "https://leaguesmap.com/league/efl-league-one/",
             "date": "2026-11-24",
             "competition": "club match"
           },
@@ -3060,30 +3063,20 @@
             "matchedName": "Huddersfield Town",
             "league": "EFL League One",
             "position": 1,
-            "tableAsOf": "2026-12-20",
-            "source": "https://www.plstandings.com/competitions/league-one",
+            "tableAsOf": "2026-12-21",
+            "source": "https://leaguesmap.com/league/efl-league-one/",
             "date": "2026-11-21",
             "competition": "club match"
           },
           {
-            "opponent": "Walsall",
-            "matchedName": "Walsall",
-            "league": "EFL League Two",
-            "position": 7,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/efl-league-two/",
-            "date": "2026-11-10",
-            "competition": "club match"
-          },
-          {
-            "opponent": "Stevenage",
-            "matchedName": "Stevenage",
-            "league": "EFL League One",
-            "position": 18,
-            "tableAsOf": "2026-12-20",
-            "source": "https://www.plstandings.com/competitions/league-one",
-            "date": "2026-10-31",
-            "competition": "club match"
+            "opponent": "Oxford City",
+            "matchedName": "Oxford City",
+            "league": "National League North",
+            "position": 6,
+            "tableAsOf": "2026-12-22",
+            "source": "https://www.sportsmole.co.uk/football/national-league-north/table.html",
+            "date": "2026-11-06",
+            "competition": "Cup"
           }
         ],
         "unresolvedOpponents": [
@@ -3091,20 +3084,33 @@
             "opponent": "Dover Athletic",
             "date": "2026-12-05",
             "competition": "Cup",
-            "reason": "No matching verified table position in collected standings."
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
           },
           {
-            "opponent": "Oxford City",
-            "date": "2026-11-06",
-            "competition": "Cup",
-            "reason": "No matching verified table position in collected standings."
+            "opponent": "Mansfield Town",
+            "date": "2026-11-28",
+            "competition": "club match",
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
+          },
+          {
+            "opponent": "Walsall",
+            "date": "2026-11-10",
+            "competition": "club match",
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
+          },
+          {
+            "opponent": "Stevenage",
+            "date": "2026-10-31",
+            "competition": "club match",
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
           }
         ],
         "opponentQualityScore": null,
         "note": "No opponent-quality score applied yet. A complete and reconciled opponent dataset is required before recalculating the 20% rating component."
       },
       "auditedLeague": "EFL League One",
-      "auditedLeaguePosition": 8
+      "auditedLeaguePosition": 8,
+      "auditedLeagueTableAsOf": "2026-12-21"
     },
     {
       "teamId": "TEAM-078",
@@ -3513,47 +3519,27 @@
         "status": "partial",
         "ownLeague": "EFL League One",
         "ownLeaguePosition": 13,
-        "mappedOpponentCount": 8,
-        "unresolvedOpponentCount": 2,
+        "mappedOpponentCount": 3,
+        "unresolvedOpponentCount": 7,
         "mappedOpponents": [
           {
             "opponent": "Leyton Orient",
             "matchedName": "Leyton Orient",
             "league": "EFL League One",
             "position": 11,
-            "tableAsOf": "2026-12-20",
-            "source": "https://www.plstandings.com/competitions/league-one",
+            "tableAsOf": "2026-12-21",
+            "source": "https://leaguesmap.com/league/efl-league-one/",
             "date": "2026-12-19",
             "competition": "club match"
-          },
-          {
-            "opponent": "Peterborough United",
-            "matchedName": "Peterborough United",
-            "league": "EFL League One",
-            "position": 21,
-            "tableAsOf": "2026-12-20",
-            "source": "https://www.plstandings.com/competitions/league-one",
-            "date": "2026-12-15",
-            "competition": "Cup"
           },
           {
             "opponent": "Plymouth Argyle",
             "matchedName": "Plymouth Argyle",
             "league": "EFL League One",
             "position": 12,
-            "tableAsOf": "2026-12-20",
-            "source": "https://www.plstandings.com/competitions/league-one",
+            "tableAsOf": "2026-12-21",
+            "source": "https://leaguesmap.com/league/efl-league-one/",
             "date": "2026-12-12",
-            "competition": "club match"
-          },
-          {
-            "opponent": "AFC Wimbledon",
-            "matchedName": "AFC Wimbledon",
-            "league": "EFL League One",
-            "position": 20,
-            "tableAsOf": "2026-12-20",
-            "source": "https://www.plstandings.com/competitions/league-one",
-            "date": "2026-12-01",
             "competition": "club match"
           },
           {
@@ -3561,54 +3547,54 @@
             "matchedName": "Milton Keynes Dons",
             "league": "EFL League One",
             "position": 9,
-            "tableAsOf": "2026-12-20",
-            "source": "https://www.plstandings.com/competitions/league-one",
+            "tableAsOf": "2026-12-21",
+            "source": "https://leaguesmap.com/league/efl-league-one/",
             "date": "2026-11-28",
-            "competition": "club match"
-          },
-          {
-            "opponent": "Stevenage",
-            "matchedName": "Stevenage",
-            "league": "EFL League One",
-            "position": 18,
-            "tableAsOf": "2026-12-20",
-            "source": "https://www.plstandings.com/competitions/league-one",
-            "date": "2026-11-21",
-            "competition": "club match"
-          },
-          {
-            "opponent": "Burton Albion",
-            "matchedName": "Burton Albion",
-            "league": "EFL League One",
-            "position": 15,
-            "tableAsOf": "2026-12-20",
-            "source": "https://www.plstandings.com/competitions/league-one",
-            "date": "2026-11-10",
-            "competition": "club match"
-          },
-          {
-            "opponent": "Mansfield Town",
-            "matchedName": "Mansfield Town",
-            "league": "EFL League One",
-            "position": 19,
-            "tableAsOf": "2026-12-20",
-            "source": "https://www.plstandings.com/competitions/league-one",
-            "date": "2026-10-31",
             "competition": "club match"
           }
         ],
         "unresolvedOpponents": [
           {
+            "opponent": "Peterborough United",
+            "date": "2026-12-15",
+            "competition": "Cup",
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
+          },
+          {
             "opponent": "Guiseley",
             "date": "2026-12-07",
             "competition": "Cup",
-            "reason": "No matching verified table position in collected standings."
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
+          },
+          {
+            "opponent": "AFC Wimbledon",
+            "date": "2026-12-01",
+            "competition": "club match",
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
+          },
+          {
+            "opponent": "Stevenage",
+            "date": "2026-11-21",
+            "competition": "club match",
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
+          },
+          {
+            "opponent": "Burton Albion",
+            "date": "2026-11-10",
+            "competition": "club match",
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
           },
           {
             "opponent": "Altrincham",
             "date": "2026-11-07",
             "competition": "Cup",
-            "reason": "No matching verified table position in collected standings."
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
+          },
+          {
+            "opponent": "Mansfield Town",
+            "date": "2026-10-31",
+            "competition": "club match",
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
           }
         ],
         "opponentQualityScore": null,
@@ -3911,9 +3897,9 @@
             "opponent": "Bangkok United",
             "matchedName": "Bangkok United",
             "league": "Thai League 1",
-            "position": 3,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/thai-league-1/",
+            "position": 1,
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-12-19",
             "competition": "club match"
           },
@@ -3922,8 +3908,8 @@
             "matchedName": "Pattani FC",
             "league": "Thai League 1",
             "position": 15,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/thai-league-1/",
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-12-13",
             "competition": "club match"
           },
@@ -3932,8 +3918,8 @@
             "matchedName": "Sukhothai FC",
             "league": "Thai League 1",
             "position": 11,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/thai-league-1/",
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-12-04",
             "competition": "club match"
           },
@@ -3942,18 +3928,18 @@
             "matchedName": "Ayutthaya United",
             "league": "Thai League 1",
             "position": 5,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/thai-league-1/",
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-11-29",
             "competition": "club match"
           },
           {
             "opponent": "Rasi Salai United",
-            "matchedName": "Rasisalai United",
+            "matchedName": "Rasi Salai United",
             "league": "Thai League 1",
             "position": 16,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/thai-league-1/",
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-11-22",
             "competition": "club match"
           },
@@ -3961,9 +3947,9 @@
             "opponent": "BG Pathum United",
             "matchedName": "BG Pathum United",
             "league": "Thai League 1",
-            "position": 9,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/thai-league-1/",
+            "position": 12,
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-11-08",
             "competition": "club match"
           },
@@ -3971,9 +3957,9 @@
             "opponent": "Lamphun Warriors",
             "matchedName": "Lamphun Warriors",
             "league": "Thai League 1",
-            "position": 13,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/thai-league-1/",
+            "position": 9,
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-11-01",
             "competition": "club match"
           },
@@ -3982,8 +3968,8 @@
             "matchedName": "Port FC",
             "league": "Thai League 1",
             "position": 4,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/thai-league-1/",
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-10-24",
             "competition": "club match"
           },
@@ -3991,9 +3977,9 @@
             "opponent": "Uthai Thani FC",
             "matchedName": "Uthai Thani FC",
             "league": "Thai League 1",
-            "position": 10,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/thai-league-1/",
+            "position": 6,
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-10-17",
             "competition": "club match"
           }
@@ -4003,14 +3989,15 @@
             "opponent": "Thap Luang United",
             "date": "2026-10-21",
             "competition": "club match",
-            "reason": "No matching verified table position in collected standings."
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
           }
         ],
         "opponentQualityScore": null,
         "note": "No opponent-quality score applied yet. A complete and reconciled opponent dataset is required before recalculating the 20% rating component."
       },
       "auditedLeague": "Thai League 1",
-      "auditedLeaguePosition": 6
+      "auditedLeaguePosition": 7,
+      "auditedLeagueTableAsOf": "2026-12-07"
     },
     {
       "teamId": "TEAM-106",
@@ -4299,7 +4286,7 @@
           },
           {
             "opponent": "FC Arouca",
-            "matchedName": "Arouca",
+            "matchedName": "FC Arouca",
             "league": "Primeira Liga",
             "position": 5,
             "tableAsOf": "2026-12-19",
@@ -4319,7 +4306,7 @@
           },
           {
             "opponent": "Vitoria SC",
-            "matchedName": "Vitória Guimarães",
+            "matchedName": "Vitoria SC",
             "league": "Primeira Liga",
             "position": 13,
             "tableAsOf": "2026-12-19",
@@ -4339,7 +4326,7 @@
           },
           {
             "opponent": "Famalicao",
-            "matchedName": "Famalicão",
+            "matchedName": "Famalicao",
             "league": "Primeira Liga",
             "position": 10,
             "tableAsOf": "2026-12-19",
@@ -4353,25 +4340,25 @@
             "opponent": "KF Egnatia",
             "date": "2026-12-17",
             "competition": "Conference League",
-            "reason": "No matching verified table position in collected standings."
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
           },
           {
             "opponent": "SK Brann",
             "date": "2026-12-10",
             "competition": "Conference League",
-            "reason": "No matching verified table position in collected standings."
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
           },
           {
             "opponent": "KuPS",
             "date": "2026-11-26",
             "competition": "Conference League",
-            "reason": "No matching verified table position in collected standings."
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
           },
           {
             "opponent": "Aarhus GF",
             "date": "2026-11-05",
             "competition": "Conference League",
-            "reason": "No matching verified table position in collected standings."
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
           }
         ],
         "opponentQualityScore": null,
@@ -4607,16 +4594,16 @@
         "status": "partial",
         "ownLeague": "Thai League 1",
         "ownLeaguePosition": 7,
-        "mappedOpponentCount": 6,
-        "unresolvedOpponentCount": 4,
+        "mappedOpponentCount": 8,
+        "unresolvedOpponentCount": 2,
         "mappedOpponents": [
           {
             "opponent": "Rasi Salai United",
-            "matchedName": "Rasisalai United",
+            "matchedName": "Rasi Salai United",
             "league": "Thai League 1",
             "position": 16,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/thai-league-1/",
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-12-13",
             "competition": "club match"
           },
@@ -4624,9 +4611,9 @@
             "opponent": "Lamphun Warriors",
             "matchedName": "Lamphun Warriors",
             "league": "Thai League 1",
-            "position": 13,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/thai-league-1/",
+            "position": 9,
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-12-05",
             "competition": "club match"
           },
@@ -4634,19 +4621,39 @@
             "opponent": "Uthai Thani FC",
             "matchedName": "Uthai Thani FC",
             "league": "Thai League 1",
-            "position": 10,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/thai-league-1/",
+            "position": 6,
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-11-27",
+            "competition": "club match"
+          },
+          {
+            "opponent": "PT Prachuap FC",
+            "matchedName": "PT Prachuap",
+            "league": "Thai League 1",
+            "position": 2,
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
+            "date": "2026-11-08",
+            "competition": "club match"
+          },
+          {
+            "opponent": "Ratchaburi FC",
+            "matchedName": "Ratchaburi FC",
+            "league": "Thai League 1",
+            "position": 8,
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
+            "date": "2026-10-30",
             "competition": "club match"
           },
           {
             "opponent": "Buriram United",
             "matchedName": "Buriram United",
             "league": "Thai League 1",
-            "position": 2,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/thai-league-1/",
+            "position": 3,
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-10-24",
             "competition": "club match"
           },
@@ -4654,9 +4661,9 @@
             "opponent": "BG Pathum United",
             "matchedName": "BG Pathum United",
             "league": "Thai League 1",
-            "position": 9,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/thai-league-1/",
+            "position": 12,
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-10-18",
             "competition": "club match"
           },
@@ -4664,9 +4671,9 @@
             "opponent": "Chonburi FC",
             "matchedName": "Chonburi FC",
             "league": "Thai League 1",
-            "position": 12,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/thai-league-1/",
+            "position": 14,
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-10-11",
             "competition": "club match"
           }
@@ -4676,32 +4683,21 @@
             "opponent": "Samui United",
             "date": "2026-12-15",
             "competition": "FA Cup",
-            "reason": "No matching verified table position in collected standings."
-          },
-          {
-            "opponent": "PT Prachuap FC",
-            "date": "2026-11-08",
-            "competition": "club match",
-            "reason": "No matching verified table position in collected standings."
-          },
-          {
-            "opponent": "Ratchaburi FC",
-            "date": "2026-10-30",
-            "competition": "club match",
-            "reason": "No matching verified table position in collected standings."
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
           },
           {
             "opponent": "Dome FC",
             "date": "2026-10-21",
             "competition": "club match",
-            "reason": "No matching verified table position in collected standings."
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
           }
         ],
         "opponentQualityScore": null,
         "note": "No opponent-quality score applied yet. A complete and reconciled opponent dataset is required before recalculating the 20% rating component."
       },
       "auditedLeague": "Thai League 1",
-      "auditedLeaguePosition": 7
+      "auditedLeaguePosition": 10,
+      "auditedLeagueTableAsOf": "2026-12-07"
     },
     {
       "teamId": "TEAM-121",
@@ -4870,8 +4866,8 @@
         "status": "partial",
         "ownLeague": "Primeira Liga",
         "ownLeaguePosition": 3,
-        "mappedOpponentCount": 5,
-        "unresolvedOpponentCount": 5,
+        "mappedOpponentCount": 7,
+        "unresolvedOpponentCount": 3,
         "mappedOpponents": [
           {
             "opponent": "Gil Vicente",
@@ -4895,13 +4891,23 @@
           },
           {
             "opponent": "FC Porto",
-            "matchedName": "Porto",
+            "matchedName": "FC Porto",
             "league": "Primeira Liga",
             "position": 1,
             "tableAsOf": "2026-12-19",
             "source": "https://sportstats.ru/en/tournaments/primeira-liga/table",
             "date": "2026-11-29",
             "competition": "club match"
+          },
+          {
+            "opponent": "Manchester United",
+            "matchedName": "Manchester United",
+            "league": "UEFA Champions League",
+            "position": 20,
+            "tableAsOf": "2026-12-20",
+            "source": "https://www.eurostandings.com/champions-league/live",
+            "date": "2026-11-25",
+            "competition": "UEFA Champions League"
           },
           {
             "opponent": "Moreirense",
@@ -4912,6 +4918,16 @@
             "source": "https://sportstats.ru/en/tournaments/primeira-liga/table",
             "date": "2026-11-07",
             "competition": "club match"
+          },
+          {
+            "opponent": "Shakhtar Donetsk",
+            "matchedName": "Shakhtar Donetsk",
+            "league": "UEFA Champions League",
+            "position": 21,
+            "tableAsOf": "2026-12-20",
+            "source": "https://www.eurostandings.com/champions-league/live",
+            "date": "2026-11-03",
+            "competition": "UEFA Champions League"
           },
           {
             "opponent": "Casa Pia",
@@ -4929,31 +4945,19 @@
             "opponent": "Atletico CP",
             "date": "2026-12-16",
             "competition": "club match",
-            "reason": "No matching verified table position in collected standings."
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
           },
           {
             "opponent": "CS Maritimo",
             "date": "2026-12-04",
             "competition": "club match",
-            "reason": "No matching verified table position in collected standings."
-          },
-          {
-            "opponent": "Manchester United",
-            "date": "2026-11-25",
-            "competition": "UEFA Champions League",
-            "reason": "No matching verified table position in collected standings."
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
           },
           {
             "opponent": "UD Serra",
             "date": "2026-11-21",
             "competition": "club match",
-            "reason": "No matching verified table position in collected standings."
-          },
-          {
-            "opponent": "Shakhtar Donetsk",
-            "date": "2026-11-03",
-            "competition": "UEFA Champions League",
-            "reason": "No matching verified table position in collected standings."
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
           }
         ],
         "opponentQualityScore": null,
@@ -5234,16 +5238,16 @@
         "status": "partial",
         "ownLeague": "Thai League 1",
         "ownLeaguePosition": 3,
-        "mappedOpponentCount": 8,
-        "unresolvedOpponentCount": 2,
+        "mappedOpponentCount": 9,
+        "unresolvedOpponentCount": 1,
         "mappedOpponents": [
           {
             "opponent": "Rayong FC",
             "matchedName": "Rayong FC",
             "league": "Thai League 1",
-            "position": 6,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/thai-league-1/",
+            "position": 7,
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-12-19",
             "competition": "club match"
           },
@@ -5251,9 +5255,9 @@
             "opponent": "Chonburi FC",
             "matchedName": "Chonburi FC",
             "league": "Thai League 1",
-            "position": 12,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/thai-league-1/",
+            "position": 14,
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-12-13",
             "competition": "club match"
           },
@@ -5262,8 +5266,8 @@
             "matchedName": "Pattani FC",
             "league": "Thai League 1",
             "position": 15,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/thai-league-1/",
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-12-05",
             "competition": "club match"
           },
@@ -5272,8 +5276,8 @@
             "matchedName": "Sukhothai FC",
             "league": "Thai League 1",
             "position": 11,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/thai-league-1/",
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-11-29",
             "competition": "club match"
           },
@@ -5282,18 +5286,18 @@
             "matchedName": "Ayutthaya United",
             "league": "Thai League 1",
             "position": 5,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/thai-league-1/",
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-11-22",
             "competition": "club match"
           },
           {
             "opponent": "Rasi Salai United",
-            "matchedName": "Rasisalai United",
+            "matchedName": "Rasi Salai United",
             "league": "Thai League 1",
             "position": 16,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/thai-league-1/",
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-11-08",
             "competition": "club match"
           },
@@ -5301,10 +5305,20 @@
             "opponent": "Uthai Thani FC",
             "matchedName": "Uthai Thani FC",
             "league": "Thai League 1",
-            "position": 10,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/thai-league-1/",
+            "position": 6,
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-10-31",
+            "competition": "club match"
+          },
+          {
+            "opponent": "PT Prachuap FC",
+            "matchedName": "PT Prachuap",
+            "league": "Thai League 1",
+            "position": 2,
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
+            "date": "2026-10-25",
             "competition": "club match"
           },
           {
@@ -5312,31 +5326,26 @@
             "matchedName": "Port FC",
             "league": "Thai League 1",
             "position": 4,
-            "tableAsOf": "2026-12-21",
-            "source": "https://leaguesmap.com/league/thai-league-1/",
+            "tableAsOf": "2026-12-07",
+            "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
             "date": "2026-10-18",
             "competition": "club match"
           }
         ],
         "unresolvedOpponents": [
           {
-            "opponent": "PT Prachuap FC",
-            "date": "2026-10-25",
-            "competition": "club match",
-            "reason": "No matching verified table position in collected standings."
-          },
-          {
             "opponent": "Old Blood FC",
             "date": "2026-10-21",
             "competition": "club match",
-            "reason": "No matching verified table position in collected standings."
+            "reason": "No sufficiently reliable current table/competition ranking found; left unscored."
           }
         ],
         "opponentQualityScore": null,
         "note": "No opponent-quality score applied yet. A complete and reconciled opponent dataset is required before recalculating the 20% rating component."
       },
       "auditedLeague": "Thai League 1",
-      "auditedLeaguePosition": 3
+      "auditedLeaguePosition": 1,
+      "auditedLeagueTableAsOf": "2026-12-07"
     },
     {
       "teamId": "TEAM-132",
@@ -5573,40 +5582,42 @@
     "method": "Manual research from Global Sports Archive team match histories; no API",
     "ratingMethod": "DT-0.1: weighted last-10 form 25%, attack 15%, defence 15%, consistency 15%, home/away 10%, opponent quality 20% neutral baseline pending verification",
     "ratingStatus": "First baseline calculated; provisional tiers only. Formal currentTier requires second consecutive evaluation per anti-fluctuation rule.",
-    "note": "All 14 teams have 10-match histories and provisional baseline ratings. Opponent-strength audit now includes additional verified standings, but unresolved opponent identities/divisions remain; no opponent-quality score has been applied.",
+    "note": "Opponent-strength audit expanded with dated EFL, Thai League 1/2, National League North and UEFA Champions League standings. Several cup/lower-division opponents remain unresolved; no opponent-quality score or revised team rating applied.",
     "opponentAuditBatchId": "2026-12-22-OA1",
     "opponentAuditStatus": "partial-needs-reconciliation"
   },
   "opponentAuditBatch": {
     "batchId": "2026-12-22-OA1",
     "status": "partial-needs-reconciliation",
-    "method": "Manual research; no API",
-    "referenceDate": "2026-12-21",
+    "method": "Manual research; no API; standings snapshots dated per source",
+    "referenceDate": "2026-12-22",
     "teamCount": 14,
     "tables": {
       "Thai League 1": {
-        "url": "https://leaguesmap.com/league/thai-league-1/",
-        "asOf": "2026-12-21",
+        "url": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en",
+        "asOf": "2026-12-07",
         "ranks": {
-          "PT Prachuap": 1,
-          "Buriram United": 2,
-          "Bangkok United": 3,
+          "True Bangkok United": 1,
+          "Bangkok United": 1,
+          "PT Prachuap": 2,
+          "PT Prachuap FC": 2,
+          "Buriram United": 3,
           "Port FC": 4,
-          "Port": 4,
           "Ayutthaya United": 5,
-          "Rayong": 6,
-          "Rayong FC": 6,
-          "Sisaket United": 7,
+          "Uthai Thani": 6,
+          "Uthai Thani FC": 6,
+          "Rayong": 7,
+          "Rayong FC": 7,
           "Ratchaburi": 8,
-          "BG Pathum United": 9,
-          "Uthai Thani": 10,
-          "Uthai Thani FC": 10,
+          "Ratchaburi FC": 8,
+          "Lamphun Warriors": 9,
+          "Sisaket United": 10,
           "Sukhothai": 11,
           "Sukhothai FC": 11,
-          "Chonburi": 12,
-          "Chonburi FC": 12,
-          "Lamphun Warriors": 13,
-          "Chiangrai United": 14,
+          "BG Pathum United": 12,
+          "Chiangrai United": 13,
+          "Chonburi": 14,
+          "Chonburi FC": 14,
           "Pattani": 15,
           "Pattani FC": 15,
           "Rasisalai United": 16,
@@ -5614,8 +5625,8 @@
         }
       },
       "EFL League One": {
-        "url": "https://www.plstandings.com/competitions/league-one",
-        "asOf": "2026-12-20",
+        "url": "https://leaguesmap.com/league/efl-league-one/",
+        "asOf": "2026-12-21",
         "ranks": {
           "Huddersfield Town": 1,
           "Oxford United": 2,
@@ -5630,35 +5641,26 @@
           "Leyton Orient": 11,
           "Plymouth Argyle": 12,
           "Notts County": 13,
-          "Wycombe Wanderers": 14,
-          "Burton Albion": 15,
-          "Doncaster Rovers": 16,
-          "Wigan Athletic": 17,
-          "Stevenage": 18,
-          "Mansfield Town": 19,
-          "AFC Wimbledon": 20,
-          "Peterborough United": 21,
-          "Bromley": 22,
-          "Blackpool": 23,
-          "Barnsley": 24
+          "Blackpool": 23
         }
       },
       "EFL League Two": {
-        "url": "https://leaguesmap.com/league/efl-league-two/",
-        "asOf": "2026-12-21",
+        "url": "https://www.efl.com/news/2026/december/19/sky-bet-league-two-results--table---stats/",
+        "asOf": "2026-12-19/20",
         "ranks": {
           "Barnet": 1,
           "Salford City": 2,
           "Chesterfield": 3,
           "Tranmere Rovers": 4,
           "Grimsby Town": 5,
-          "Port Vale": 6,
-          "Walsall": 7,
-          "York City": 8,
-          "Fleetwood Town": 9,
-          "Gillingham": 10,
-          "Exeter City": 11,
-          "Crewe Alexandra": 12
+          "Colchester United": 18,
+          "Oldham Athletic": 19,
+          "Northampton Town": 20,
+          "Bristol Rovers": 21,
+          "Swindon Town": 22,
+          "Crawley Town": 23,
+          "Rotherham United": 24,
+          "Rochdale": 16
         }
       },
       "Primeira Liga": {
@@ -5744,27 +5746,55 @@
         "coverageNote": "Full 20-club table captured from SonicGoal, updated 20 Dec 2026."
       },
       "Thai League 2": {
-        "url": "https://footlab.ai/en/competitions/297-thai-league-2",
+        "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Thai_League_2",
         "asOf": "2026-12-20",
         "ranks": {
+          "Khonkaen United": 1,
           "Khon Kaen United": 1,
-          "Kanchanaburi": 2,
-          "Nong Bua Pitchaya": 3,
-          "Nakhon Pathom": 4,
-          "Muangthong United": 5,
+          "Kanchanaburi Power": 2,
+          "Nongbua Pitchaya": 3,
+          "Muangthong United": 4,
+          "Nakhon Pathom United": 5,
           "Phrae United": 6,
-          "Nakhon Ratchasima FC": 7,
-          "Satun": 8,
-          "Esan Pattaya": 9,
-          "Uttaradit": 10,
-          "Chiangmai United": 11,
-          "Chainat": 12,
-          "Chanthaburi": 13,
+          "Uttaradit": 7,
+          "PT Satun": 8,
+          "Nakhon Ratchasima": 9,
+          "Pattaya United": 10,
+          "Chanthaburi": 11,
+          "Chainat Hornbill": 12,
+          "Chiangmai United": 13,
           "Muang Loei United": 14,
-          "Mahasarakham United": 15,
-          "Police Tero": 16,
+          "Police Tero": 15,
+          "Mahasarakham": 16,
+          "Mahasarakham Sam Bai Tao": 16,
           "Songkhla": 17,
-          "Kasetsart FC": 18
+          "Kasetsart": 18
+        }
+      },
+      "National League North": {
+        "url": "https://www.sportsmole.co.uk/football/national-league-north/table.html",
+        "asOf": "2026-12-22",
+        "ranks": {
+          "South Shields": 1,
+          "Chester FC": 2,
+          "Hereford United": 3,
+          "Hednesford Town": 4,
+          "Macclesfield Town": 5,
+          "Oxford City": 6,
+          "Morecambe": 7
+        }
+      },
+      "UEFA Champions League": {
+        "url": "https://www.eurostandings.com/champions-league/live",
+        "asOf": "2026-12-20",
+        "ranks": {
+          "Borussia Dortmund": 6,
+          "Sporting CP": 8,
+          "Inter Milan": 13,
+          "Manchester United": 20,
+          "Shakhtar Donetsk": 21,
+          "VfB Stuttgart": 23,
+          "Feyenoord": 34
         }
       }
     },
@@ -5840,29 +5870,31 @@
         "team": "Sisaket United",
         "databaseLeague": "BYD Seal 5 League II",
         "auditedLeague": "Thai League 1",
-        "position": 7,
-        "reason": "Appears at position 7 in 2026-27 Thai League 1 table; absent from the published Thai League 2 table snapshot.",
-        "source": "https://leaguesmap.com/league/thai-league-1/"
+        "position": 10,
+        "reason": "Corrected: Tipsme's 2026-27 Thai League 1 table snapshot (data through 7 Dec) lists Sisaket United at #10, not #7. The earlier #7 claim in the prior audit was wrong.",
+        "source": "https://tipsme.ai/en/blog/post/thai-league-1-2026-27-guide-en"
       },
       {
         "team": "Leicester City",
         "databaseLeague": "Sky Bet Championship",
         "auditedLeague": "EFL League One",
         "position": 8,
-        "reason": "Listed at position 8 in 2026-27 EFL League One table.",
-        "source": "https://www.plstandings.com/competitions/league-one"
+        "reason": "Leicester City appears at #8 in the EFL League One table snapshot checked 21 Dec 2026.",
+        "source": "https://leaguesmap.com/league/efl-league-one/"
       },
       {
         "team": "Académico de Viseu",
         "databaseLeague": "Liga Portugal 2 Meu Super",
         "auditedLeague": "Unresolved: Primeira Liga vs Liga Portugal 2",
         "position": null,
-        "reason": "SportStats Primeira Liga table lists Académico de Viseu at #8, while the current database/history source labels the club Liga Portugal 2. The second-division table source does not list the club in its visible standings. Do not force a correction until the team identity/competition records are reconciled.",
-        "source": "https://sportstats.ru/en/tournaments/primeira-liga/table"
+        "reason": "Current 10-match team-history source classifies Académico de Viseu in Liga Portugal 2. A separate table source appeared to list it in Primeira Liga; keep league assignment as Liga Portugal 2 but leave its position unverified until official standings confirm.",
+        "source": "https://leaguesmap.com/league/liga-portugal-2/"
       }
     ],
     "opponentStrengthScoresApplied": false,
-    "nextAction": "Resolve remaining unranked cup/lower-division opponents and the Académico de Viseu competition conflict; then calculate opponent-quality scores and rerun DT-0.1 ratings.",
-    "note": "This audit records verified table positions only. Unmatched opponents, cup opponents and cross-division opponents remain unresolved rather than receiving invented scores."
+    "nextAction": "Complete standings for remaining lower-division/cup opponents and verify all league assignments; only then compute opponent-quality scores and rerun DT-0.1.",
+    "note": "Added dated EFL, Thai League 1/2, National League North and UEFA Champions League table snapshots. Thai League 1 ranks are from data through 7 Dec, not a 22 Dec live table. No opponent-quality score applied because unresolved cup and lower-division opponents remain.",
+    "mappedOpponentEntries": 104,
+    "unresolvedOpponentEntries": 36
   }
 }
