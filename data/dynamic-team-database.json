@@ -42,7 +42,7 @@
         "ชื่อชั้นและประวัติสโมสร",
         "ระดับการแข่งขันและประสบการณ์ระดับสูง"
       ],
-      "note": "Team Tier เป็นคุณภาพพื้นฐานของสโมสร ไม่ใช้ฟอร์ม 10 นัดล่าสุดเป็นตัวกำหนด"
+      "note": "เป็นการจัด Tier ตั้งต้นครบทุกสโมสรจากภาพรวมคุณภาพขุมกำลัง ชื่อชั้น ประวัติ และระดับการแข่งขัน; confidence ต่ำจนกว่าจะตรวจสอบรายชื่อนักเตะปัจจุบันรายสโมสร ไม่ใช้ฟอร์ม 10 นัดล่าสุดกำหนด Team Tier"
     },
     "teamFormMethodology": {
       "version": "FORM-1.0",
@@ -76,10 +76,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -105,10 +106,11 @@
       "rating": null,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -385,10 +387,11 @@
       "auditedLeagueSource": "https://fr.wikipedia.org/wiki/Championnat_du_Portugal_de_football_2026-2027",
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": "D",
@@ -414,10 +417,11 @@
       "rating": null,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -443,10 +447,11 @@
       "rating": null,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -471,11 +476,12 @@
       "last10Matches": [],
       "rating": null,
       "teamTier": {
-        "tier": "C",
-        "confidence": "medium",
+        "tier": "D",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -501,10 +507,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -530,10 +537,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -559,10 +567,11 @@
       "rating": null,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -588,10 +597,11 @@
       "rating": null,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -617,10 +627,11 @@
       "rating": null,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -646,10 +657,11 @@
       "rating": null,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -675,10 +687,11 @@
       "rating": null,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -704,10 +717,11 @@
       "rating": null,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -733,10 +747,11 @@
       "rating": null,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -762,10 +777,11 @@
       "rating": null,
       "teamTier": {
         "tier": "S",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -1039,10 +1055,11 @@
       "auditedLeaguePosition": 1,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": "C",
@@ -1068,10 +1085,11 @@
       "rating": null,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -1097,10 +1115,11 @@
       "rating": null,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -1126,10 +1145,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -1155,10 +1175,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -1432,10 +1453,11 @@
       "auditedLeaguePosition": 23,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": "D",
@@ -1461,10 +1483,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -1490,10 +1513,11 @@
       "rating": null,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -1519,10 +1543,11 @@
       "rating": null,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -1548,10 +1573,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -1577,10 +1603,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -1606,10 +1633,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -1635,10 +1663,11 @@
       "rating": null,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -1664,10 +1693,11 @@
       "rating": null,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -1693,10 +1723,11 @@
       "rating": null,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -1721,11 +1752,12 @@
       "last10Matches": [],
       "rating": null,
       "teamTier": {
-        "tier": "D",
+        "tier": "B",
         "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -1751,10 +1783,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -1780,10 +1813,11 @@
       "rating": null,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -1809,10 +1843,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -1838,10 +1873,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -1867,10 +1903,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -1896,10 +1933,11 @@
       "rating": null,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -1925,10 +1963,11 @@
       "rating": null,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -2203,10 +2242,11 @@
       "auditedLeagueTableAsOf": "2026-12-07",
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": "D",
@@ -2232,10 +2272,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -2261,10 +2302,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -2290,10 +2332,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -2319,10 +2362,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -2348,10 +2392,11 @@
       "rating": null,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -2377,10 +2422,11 @@
       "rating": null,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -2406,10 +2452,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -2435,10 +2482,11 @@
       "rating": null,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -2464,10 +2512,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -2743,10 +2792,11 @@
       "auditedLeagueSource": "https://fr.wikipedia.org/wiki/Championnat_du_Portugal_de_football_2026-2027",
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": "D",
@@ -2772,10 +2822,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -2801,10 +2852,11 @@
       "rating": null,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -2830,10 +2882,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -2859,10 +2912,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -2888,10 +2942,11 @@
       "rating": null,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -2917,10 +2972,11 @@
       "rating": null,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -2946,10 +3002,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -2975,10 +3032,11 @@
       "rating": null,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -3004,10 +3062,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -3033,10 +3092,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -3062,10 +3122,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -3091,10 +3152,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -3120,10 +3182,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -3149,10 +3212,11 @@
       "rating": null,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -3426,10 +3490,11 @@
       "auditedLeaguePosition": 2,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": "C",
@@ -3454,11 +3519,12 @@
       "last10Matches": [],
       "rating": null,
       "teamTier": {
-        "tier": "D",
+        "tier": "B",
         "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -3484,10 +3550,11 @@
       "rating": null,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -3513,10 +3580,11 @@
       "rating": null,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -3542,10 +3610,11 @@
       "rating": null,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -3571,10 +3640,11 @@
       "rating": null,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -3600,10 +3670,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -3629,10 +3700,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -3658,10 +3730,11 @@
       "rating": null,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -3687,10 +3760,11 @@
       "rating": null,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -3964,10 +4038,11 @@
       "auditedLeaguePosition": 1,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": "B",
@@ -3993,10 +4068,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -4271,10 +4347,11 @@
       "auditedLeagueTableAsOf": "2026-12-21",
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": "C",
@@ -4300,10 +4377,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -4329,10 +4407,11 @@
       "rating": null,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -4358,10 +4437,11 @@
       "rating": null,
       "teamTier": {
         "tier": "S",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -4387,10 +4467,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -4416,10 +4497,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -4445,10 +4527,11 @@
       "rating": null,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -4474,10 +4557,11 @@
       "rating": null,
       "teamTier": {
         "tier": "S",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -4503,10 +4587,11 @@
       "rating": null,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -4532,10 +4617,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -4561,10 +4647,11 @@
       "rating": null,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -4590,10 +4677,11 @@
       "rating": null,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -4619,10 +4707,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -4648,10 +4737,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -4677,10 +4767,11 @@
       "rating": null,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -4706,10 +4797,11 @@
       "rating": null,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -4735,10 +4827,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -4764,10 +4857,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -5041,10 +5135,11 @@
       "auditedLeaguePosition": 13,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": "C",
@@ -5070,10 +5165,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -5099,10 +5195,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -5127,11 +5224,12 @@
       "last10Matches": [],
       "rating": null,
       "teamTier": {
-        "tier": "C",
-        "confidence": "medium",
+        "tier": "D",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -5157,10 +5255,11 @@
       "rating": null,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -5186,10 +5285,11 @@
       "rating": null,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -5215,10 +5315,11 @@
       "rating": null,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -5244,10 +5345,11 @@
       "rating": null,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -5273,10 +5375,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -5302,10 +5405,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -5580,10 +5684,11 @@
       "auditedLeagueTableAsOf": "2026-12-07",
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": "D",
@@ -5609,10 +5714,11 @@
       "rating": null,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -5638,10 +5744,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -5667,10 +5774,11 @@
       "rating": null,
       "teamTier": {
         "tier": "S",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -5696,10 +5804,11 @@
       "rating": null,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -5725,10 +5834,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -5754,10 +5864,11 @@
       "rating": null,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -5783,10 +5894,11 @@
       "rating": null,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -5812,10 +5924,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -6089,10 +6202,11 @@
       "auditedLeaguePosition": 6,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": "C",
@@ -6118,10 +6232,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -6147,10 +6262,11 @@
       "rating": null,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -6176,10 +6292,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -6205,10 +6322,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -6234,10 +6352,11 @@
       "rating": null,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -6513,11 +6632,12 @@
       "auditedLeaguePosition": 10,
       "auditedLeagueTableAsOf": "2026-12-07",
       "teamTier": {
-        "tier": "C",
-        "confidence": "medium",
+        "tier": "D",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": "C",
@@ -6543,10 +6663,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -6820,10 +6941,11 @@
       "auditedLeaguePosition": 3,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": "B",
@@ -6849,10 +6971,11 @@
       "rating": null,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -6878,10 +7001,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -6907,10 +7031,11 @@
       "rating": null,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -6936,10 +7061,11 @@
       "rating": null,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -6965,10 +7091,11 @@
       "rating": null,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -6994,10 +7121,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -7023,10 +7151,11 @@
       "rating": null,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -7052,10 +7181,11 @@
       "rating": null,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -7332,10 +7462,11 @@
       "auditedLeagueTableAsOf": "2026-12-07",
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": "D",
@@ -7361,10 +7492,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -7390,10 +7522,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -7419,10 +7552,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -7448,10 +7582,11 @@
       "rating": null,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -7477,10 +7612,11 @@
       "rating": null,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -7506,10 +7642,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -7535,10 +7672,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -7564,10 +7702,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -7593,10 +7732,11 @@
       "rating": null,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -7622,10 +7762,11 @@
       "rating": null,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -7651,10 +7792,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -7680,10 +7822,11 @@
       "rating": null,
       "teamTier": {
         "tier": "A",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -7709,10 +7852,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -7738,10 +7882,11 @@
       "rating": null,
       "teamTier": {
         "tier": "C",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
@@ -7767,10 +7912,11 @@
       "rating": null,
       "teamTier": {
         "tier": "B",
-        "confidence": "medium",
+        "confidence": "low",
         "basis": "ประเมินคุณภาพสโมสรโดยรวม: คุณภาพขุมกำลังและตัวสำรอง, ชื่อชั้น/ประวัติ, ระดับการแข่งขัน และความลึกทีม",
         "methodologyVersion": "TEAM-BASE-1.0",
-        "evaluatedAt": "2026-12-22"
+        "evaluatedAt": "2026-12-22",
+        "note": "การจัดเทียร์รอบแรก; ต้องตรวจสอบขุมกำลังปัจจุบันและความลึกทีมรายสโมสรเพื่อยืนยัน"
       },
       "teamForm": {
         "tier": null,
