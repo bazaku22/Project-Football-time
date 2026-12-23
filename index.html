@@ -251,30 +251,6 @@ dec22AnalysisBatch.forEach(([id,prob,pick,confidence,score])=>{
 });
 localStorage.setItem("fa_matches",JSON.stringify(matches));
 localStorage.setItem("fa_records",JSON.stringify(records));
-// Verified final results for the 22 Dec 2026 batch (Thailand date).
-// Re-applied safely on startup so existing local records receive the result check.
-const dec22FinalResults=[
- ["th1-20261222-ray-sis","4-1"],
- ["th1-20261222-bkk-cri","0-1"],
- ["por-20261222-bra-vis","3-2"],
- ["por-20261222-spo-est","3-1"],
- ["itc-20261222-int-laz","1-2"],
- ["eft-20261222-bar-lei","1-5"],
- ["eft-20261222-not-bla","2-2"]
-];
-dec22FinalResults.forEach(([id,score])=>{
- const m=matches.find(x=>x.id===id); if(!m)return;
- m.status="จบ "+score;
- const [homeGoals,awayGoals]=score.split("-").map(Number);
- const actual=homeGoals>awayGoals?"home":(homeGoals===awayGoals?"draw":"away");
- records.forEach(r=>{
-  if(r.matchId!==id)return;
-  const predicted=r.pick===m.home?"home":(r.pick==="เสมอ"?"draw":"away");
-  r.checked=true;r.correct=predicted===actual;r.actual=score;
- });
-});
-localStorage.setItem("fa_matches",JSON.stringify(matches));
-localStorage.setItem("fa_records",JSON.stringify(records));
 const dec21AnalysisBatch=[
 ["pl-20261221-che-avl",[47,24,29],"Chelsea","ปานกลาง","2-1"],
 ["pd-20261221-ath-bet",[43,29,28],"Athletic Club","ปานกลาง","2-1"],
@@ -440,6 +416,30 @@ Object.entries(results20261221Verified).forEach(([id,score])=>{
  const correct=!!pick&&predicted===actual;
  m.result=score;m.status="จบ "+score;m.resultOutcome=outcome;m.predictionCheck=pick?(correct?"ทายฝั่งชนะถูก":"ทายฝั่งชนะผิด"):"ยังไม่มีบันทึกคำทำนาย";
  if(r){r.checked=true;r.correct=correct;r.actual=score;r.resultOutcome=outcome;}
+});
+localStorage.setItem("fa_matches",JSON.stringify(matches));
+localStorage.setItem("fa_records",JSON.stringify(records));
+// Final reconciliation for 22 Dec 2026 results. Run after every seed/prediction batch.
+const dec22FinalResults=[
+ ["th1-20261222-ray-sis","4-1"],
+ ["th1-20261222-bkk-cri","0-1"],
+ ["por-20261222-bra-vis","3-2"],
+ ["por-20261222-spo-est","3-1"],
+ ["itc-20261222-int-laz","1-2"],
+ ["eft-20261222-bar-lei","1-5"],
+ ["eft-20261222-not-bla","2-2"]
+];
+dec22FinalResults.forEach(([id,score])=>{
+ const m=matches.find(x=>x.id===id); if(!m)return;
+ const [hg,ag]=score.split("-").map(Number);
+ const outcome=hg>ag?"home":(hg===ag?"draw":"away");
+ m.result=score;m.status="จบ "+score;m.resultOutcome=outcome;
+ const r=records.find(x=>x.matchId===id);
+ if(r){
+  const predicted=r.pick===m.home?"home":(r.pick==="เสมอ"?"draw":"away");
+  r.checked=true;r.correct=predicted===outcome;r.actual=score;r.resultOutcome=outcome;
+  r.scoreCorrect=!!r.predictedScore&&String(r.predictedScore).replace(/\\s/g,"")===score;
+ }
 });
 localStorage.setItem("fa_matches",JSON.stringify(matches));
 localStorage.setItem("fa_records",JSON.stringify(records));
