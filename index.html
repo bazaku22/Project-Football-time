@@ -442,7 +442,7 @@ dec22FinalResults.forEach(([id,score])=>{
  m.result=score;m.status="จบ "+score;m.resultOutcome=outcome;m.predictionCheck=check;
  if(r){
   r.checked=!!pick;r.correct=correct;r.actual=score;r.resultOutcome=outcome;
-  r.scoreCorrect=!!r.predictedScore&&String(r.predictedScore).replace(/\\s/g,"")===score;
+  r.scoreCorrect=!!r.predictedScore&&String(r.predictedScore).replace(/\s/g,"")===score;
  }
 });
 localStorage.setItem("fa_matches",JSON.stringify(matches));
