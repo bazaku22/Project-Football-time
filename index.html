@@ -432,12 +432,16 @@ const dec22FinalResults=[
 dec22FinalResults.forEach(([id,score])=>{
  const m=matches.find(x=>x.id===id); if(!m)return;
  const [hg,ag]=score.split("-").map(Number);
- const outcome=hg>ag?"home":(hg===ag?"draw":"away");
- m.result=score;m.status="จบ "+score;m.resultOutcome=outcome;
- const r=records.find(x=>x.matchId===id);
+ const actual=hg>ag?"home":(hg===ag?"draw":"away");
+ const outcome=actual==="home"?"เจ้าบ้านชนะ":(actual==="draw"?"เสมอ":"ทีมเยือนชนะ");
+ const r=records.find(x=>x.matchId===id&&x.source==="manual-analysis")||records.find(x=>x.matchId===id);
+ const pick=r?.pick||m.enginePrediction?.pick;
+ const predicted=pick===m.home?"home":(pick==="เสมอ"?"draw":(pick===m.away?"away":null));
+ const correct=!!predicted&&predicted===actual;
+ const check=pick?(correct?"ทายฝั่งชนะถูก":"ทายฝั่งชนะผิด"):"ยังไม่มีบันทึกคำทำนาย";
+ m.result=score;m.status="จบ "+score;m.resultOutcome=outcome;m.predictionCheck=check;
  if(r){
-  const predicted=r.pick===m.home?"home":(r.pick==="เสมอ"?"draw":"away");
-  r.checked=true;r.correct=predicted===outcome;r.actual=score;r.resultOutcome=outcome;
+  r.checked=!!pick;r.correct=correct;r.actual=score;r.resultOutcome=outcome;
   r.scoreCorrect=!!r.predictedScore&&String(r.predictedScore).replace(/\\s/g,"")===score;
  }
 });
