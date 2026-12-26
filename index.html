@@ -468,6 +468,37 @@ dec22FinalResults.forEach(([id,score])=>{
  }
 });
 localStorage.setItem("fa_matches",JSON.stringify(matches));
+// Locked manual predictions for Boxing Day 26 Dec 2026 (Thailand local dates).
+const boxingDayAnalysisVersion="Boxing Day Manual v1.0";
+const boxingDayAnalysisBatch=[
+["pl-20261226-avl-lee",[48.7,25.7,25.6],"Aston Villa","ปานกลาง","2-1","ใช้ Opta probability; Villa ได้เปรียบในบ้าน แต่ Leeds ฟอร์มดี"],
+["pl-20261226-eve-sun",[54.6,23.4,22.0],"Everton","ปานกลาง","1-0","Opta ให้ Everton เหนือกว่าในบ้าน; Sunderland ขาดผู้เล่นหลักหลายราย"],
+["pl-20261226-ful-bha",[29.9,24.9,45.2],"Brighton & Hove Albion","ปานกลาง","1-2","Brighton อยู่กลุ่มบนและ Fulham ไม่ชนะลีก 8 นัด; เจ้าบ้านขาด Robinson"],
+["pl-20261226-ips-bre",[29.7,24.8,45.5],"Brentford","ปานกลาง","1-2","Ipswich แพ้ลีก 4 นัดติดและเสียประตูต่อเนื่อง; Brentford มีปัญหาตัวเจ็บ/แบน"],
+["pl-20261226-tot-bou",[44.7,26.9,28.4],"Tottenham Hotspur","ปานกลาง","2-1","Spurs ได้เปรียบสนาม แต่ฟอร์มเดือนธันวาคมไม่ดี; Bournemouth ไม่ชนะ 6 นัด"],
+["pl-20261226-hul-liv",[31.7,25.3,43.0],"Liverpool","ปานกลาง","1-2","Liverpool มีประวัติ Boxing Day ดี แต่ Hull ยังไม่แพ้ในบ้าน; แนวรับทีมเยือนมีปัญหาขาดตัว"],
+["pl-20261226-new-mci",[33.5,25.6,40.9],"Manchester City","ปานกลาง","1-2","City เหนือกว่าเล็กน้อยตาม Opta แต่ Newcastle ฟอร์มแรงและเล่นในบ้าน"],
+["eflc-20261226-bol-bur",[55,22,23],"Bolton Wanderers","ปานกลาง","2-1","Bolton ชนะ 4 จาก 5 นัดหลัง; Burnley ชนะเพียง 1 จาก 5 และอยู่โซนท้าย"],
+["eflc-20261226-shu-mid",[36,25,38],"Middlesbrough","ต่ำ","1-2","Middlesbrough นำจ่าฝูงและชนะ 3 จาก 5; Sheffield United ชนะ 1 จาก 5"],
+["eflc-20261226-bla-bir",[32,27,41],"Birmingham City","ต่ำ","1-2","Birmingham อยู่ที่ 5 เหนือกว่า Blackburn ในตาราง แต่ฟอร์ม 5 นัดล่าสุดใกล้เคียงกัน"],
+["eflc-20261226-car-mil",[45,23,32],"Cardiff City","ปานกลาง","2-1","Cardiff ได้เปรียบในบ้านและอันดับใกล้กัน; ทั้งคู่ฟอร์มไม่สม่ำเสมอ"],
+["eflc-20261226-cha-sou",[25,24,51],"Southampton","ปานกลาง","1-2","Southampton มีคุณภาพทีมและอันดับดีกว่า แต่เกมเยือนเป็นจุดอ่อน"],
+["eflc-20261226-lin-wba",[29,27,44],"West Bromwich Albion","ต่ำ","0-1","West Brom อันดับ 3 ชนะ 3 จาก 5; Lincoln อยู่อันดับ 19 และชนะ 1 จาก 5"],
+["eflc-20261226-por-wat",[54,26,20],"Portsmouth","ปานกลาง","1-0","Portsmouth ได้เปรียบในบ้าน; Watford อยู่อันดับ 22 และไม่ชนะ 5 นัด"],
+["eflc-20261226-pre-der",[37,27,36],"Preston North End","ต่ำ","1-1","คู่นี้สูสีมาก Preston กับ Derby มีโอกาสใกล้กัน; เลือกเจ้าบ้านแบบเฉียดฉิว"],
+["eflc-20261226-qpr-brc",[55,25,20],"Queens Park Rangers","ปานกลาง","2-1","QPR อยู่อันดับ 9 ส่วน Bristol City แพ้ 5 นัดติด"],
+["eflc-20261226-sto-wre",[39,30,31],"Stoke City","ต่ำ","1-1","Stoke อยู่อันดับ 4 และชนะ 3 จาก 5; Wrexham มีเกมรับพอสร้างปัญหาได้"],
+["eflc-20261226-whu-nor",[49,21,30],"West Ham United","ปานกลาง","2-1","West Ham คุณภาพขุมกำลังสูงกว่าและเพิ่งชนะ Birmingham; Norwich เสมอ 5 นัดติด"],
+["eflc-20261226-wol-swa",[46,25,29],"Wolverhampton Wanderers","ปานกลาง","2-1","Wolves อยู่อันดับ 2 ไม่แพ้ 5 นัดและมีเกมรับดีที่สุดกลุ่มหนึ่ง; Swansea อยู่อันดับ 7"]
+];
+boxingDayAnalysisBatch.forEach(([id,prob,pick,confidence,score,note])=>{
+ const m=matches.find(x=>x.id===id); if(!m)return;
+ m.prob=[...prob];m.confidence=confidence;m.manualAnalysis=true;m.predictedScore=score;
+ const entry={matchId:id,home:m.home,away:m.away,league:m.league,pick,prob:[...prob],confidence,date:m.date||"2026-12-26",checked:false,modelVersion:boxingDayAnalysisVersion,source:"manual-analysis",predictedScore:score,analysisNote:note};
+ const existing=records.find(x=>x.matchId===id&&x.modelVersion===boxingDayAnalysisVersion);
+ if(existing)Object.assign(existing,entry);else records.unshift(entry);
+});
+localStorage.setItem("fa_matches",JSON.stringify(matches));
 localStorage.setItem("fa_records",JSON.stringify(records));
 const save=()=>{localStorage.setItem("fa_matches",JSON.stringify(matches));localStorage.setItem("fa_notices",JSON.stringify(notices));localStorage.setItem("fa_records",JSON.stringify(records))};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
