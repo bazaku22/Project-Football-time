@@ -506,6 +506,46 @@ boxingDayAnalysisBatch.forEach(([id,prob,pick,confidence,score,note])=>{
 });
 localStorage.setItem("fa_matches",JSON.stringify(matches));
 localStorage.setItem("fa_records",JSON.stringify(records));
+// Verified final results for all Boxing Day fixtures (26 Dec 2026).
+const boxingDayFinalResults=[
+ ["pl-20261226-avl-lee","2-0"],
+ ["pl-20261226-eve-sun","0-2"],
+ ["pl-20261226-ful-bha","0-4"],
+ ["pl-20261226-ips-bre","0-0"],
+ ["pl-20261226-tot-bou","1-0"],
+ ["pl-20261226-hul-liv","1-1"],
+ ["pl-20261226-new-mci","1-2"],
+ ["eflc-20261226-bol-bur","2-1"],
+ ["eflc-20261226-shu-mid","1-0"],
+ ["eflc-20261226-bla-bir","0-2"],
+ ["eflc-20261226-car-mil","0-1"],
+ ["eflc-20261226-cha-sou","2-1"],
+ ["eflc-20261226-lin-wba","0-0"],
+ ["eflc-20261226-por-wat","4-4"],
+ ["eflc-20261226-pre-der","1-1"],
+ ["eflc-20261226-qpr-brc","1-1"],
+ ["eflc-20261226-sto-wre","1-2"],
+ ["eflc-20261226-whu-nor","1-1"],
+ ["eflc-20261226-wol-swa","2-2"]
+];
+boxingDayFinalResults.forEach(([id,score])=>{
+ const m=matches.find(x=>x.id===id); if(!m)return;
+ const [hg,ag]=score.split("-").map(Number);
+ const actual=hg>ag?"home":(hg===ag?"draw":"away");
+ const outcome=actual==="home"?"เจ้าบ้านชนะ":(actual==="draw"?"เสมอ":"ทีมเยือนชนะ");
+ const r=records.find(x=>x.matchId===id&&x.modelVersion===boxingDayAnalysisVersion)||records.find(x=>x.matchId===id);
+ const pick=r?.pick||m.enginePrediction?.pick;
+ const predicted=pick===m.home?"home":(pick==="เสมอ"?"draw":(pick===m.away?"away":null));
+ const correct=!!predicted&&predicted===actual;
+ m.result=score;m.status="จบ "+score;m.resultOutcome=outcome;
+ m.predictionCheck=pick?(correct?"ทายฝั่งชนะถูก":"ทายฝั่งชนะผิด"):"ยังไม่มีบันทึกคำทำนาย";
+ if(r){
+  r.checked=!!pick;r.correct=correct;r.actual=score;r.resultOutcome=outcome;
+  r.scoreCorrect=!!r.predictedScore&&String(r.predictedScore).replace(/\\s/g,"")===score;
+ }
+});
+localStorage.setItem("fa_matches",JSON.stringify(matches));
+localStorage.setItem("fa_records",JSON.stringify(records));
 const save=()=>{localStorage.setItem("fa_matches",JSON.stringify(matches));localStorage.setItem("fa_notices",JSON.stringify(notices));localStorage.setItem("fa_records",JSON.stringify(records))};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function toast(t){let x=document.getElementById("toast");x.textContent=t;x.classList.add("show");setTimeout(()=>x.classList.remove("show"),1900)}
