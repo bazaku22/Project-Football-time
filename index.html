@@ -193,7 +193,12 @@ const boxingDayFixtures=[
 {id:"eflc-20261226-whu-nor",home:"West Ham United",away:"Norwich City",league:"แชมเปี้ยนชิพ",time:"22:00 น.",date:"2026-12-26",status:"กำหนดการแข่งขัน",source:"EFL official Championship fixtures • 26 Dec 2026",sourceVerified:true,homeCrest:championshipCrests["West Ham United"],awayCrest:championshipCrests["Norwich City"]},
 {id:"eflc-20261226-wol-swa",home:"Wolverhampton Wanderers",away:"Swansea City",league:"แชมเปี้ยนชิพ",time:"22:00 น.",date:"2026-12-26",status:"กำหนดการแข่งขัน",source:"EFL official Championship fixtures • 26 Dec 2026",sourceVerified:true,homeCrest:championshipCrests["Wolverhampton Wanderers"],awayCrest:championshipCrests["Swansea City"]}
 ];
-const seededFixtures=[...j1Fixtures,...fiveLeagueFixtures,...championshipFixtures,...thaiLeagueFixtures,...dec21Fixtures,...dec22Fixtures,...otherLeagueFixtures,...boxingDayFixtures];
+const dec27PremierLeagueFixtures=[
+{id:"pl-20261227-cov-che",home:"Coventry City",away:"Chelsea",league:"พรีเมียร์ลีก",time:"21:00 น.",date:"2026-12-27",status:"กำหนดการแข่งขัน",source:"Premier League official • 27 Dec 2026",sourceVerified:true,homeCrest:"https://a.espncdn.com/i/teamlogos/soccer/500/385.png",awayCrest:"https://a.espncdn.com/i/teamlogos/soccer/500/363.png"},
+{id:"pl-20261227-mun-not",home:"Manchester United",away:"Nottingham Forest",league:"พรีเมียร์ลีก",time:"23:30 น.",date:"2026-12-27",status:"กำหนดการแข่งขัน",source:"Premier League official • 27 Dec 2026",sourceVerified:true,homeCrest:"https://a.espncdn.com/i/teamlogos/soccer/500/360.png",awayCrest:"https://a.espncdn.com/i/teamlogos/soccer/500/393.png"},
+{id:"pl-20261227-cry-ars",home:"Crystal Palace",away:"Arsenal",league:"พรีเมียร์ลีก",time:"02:00 น.",date:"2026-12-28",status:"กำหนดการแข่งขัน",source:"Premier League official • 27 Dec 2026 (Thailand date 28 Dec)",sourceVerified:true,homeCrest:"https://a.espncdn.com/i/teamlogos/soccer/500/384.png",awayCrest:"https://a.espncdn.com/i/teamlogos/soccer/500/359.png"}
+];
+const seededFixtures=[...j1Fixtures,...fiveLeagueFixtures,...championshipFixtures,...thaiLeagueFixtures,...dec21Fixtures,...dec22Fixtures,...otherLeagueFixtures,...boxingDayFixtures,...dec27PremierLeagueFixtures];
 const seededById=new Map(seededFixtures.map(m=>[m.id,m]));
 // Central crest index: reuse verified fixture crests for later/manual matches involving known clubs.
 const knownTeamCrests=new Map();
@@ -502,6 +507,21 @@ boxingDayAnalysisBatch.forEach(([id,prob,pick,confidence,score,note])=>{
  m.prob=[...prob];m.confidence=confidence;m.manualAnalysis=true;m.predictedScore=score;
  const entry={matchId:id,home:m.home,away:m.away,league:m.league,pick,prob:[...prob],confidence,date:m.date||"2026-12-26",checked:false,modelVersion:boxingDayAnalysisVersion,source:"manual-analysis",predictedScore:score,analysisNote:note};
  const existing=records.find(x=>x.matchId===id&&x.modelVersion===boxingDayAnalysisVersion);
+ if(existing)Object.assign(existing,entry);else records.unshift(entry);
+});
+localStorage.setItem("fa_matches",JSON.stringify(matches));
+localStorage.setItem("fa_records",JSON.stringify(records));
+// Locked manual Premier League predictions for 27 Dec 2026 (Thailand local kickoff dates).
+const dec27PremierLeagueAnalysis=[
+["pl-20261227-cov-che",[28,27,45],"Chelsea","ต่ำ","1-2","Chelsea มีคุณภาพเกมรุกและตัวเลือกแนวรุกดีขึ้น แต่เกมเยือนย่ำแย่; Coventry ได้เปรียบในบ้าน"],
+["pl-20261227-mun-not",[32,36,32],"เสมอ","ต่ำ","2-2","Forest ไม่แพ้ 5 นัดและเกมรุกกำลังมั่นใจ; United มีปัญหาเกมรับและตัวเจ็บ แต่ Forest เกมเยือนฝืด"],
+["pl-20261227-cry-ars",[19,26,55],"Arsenal","ปานกลาง","1-2","Arsenal คุณภาพและอันดับเหนือกว่า; Palace ขาด Mateta และมีปัญหาเกมรับ แต่ Arsenal เกมเยือนเสมอต่อเนื่อง"]
+];
+dec27PremierLeagueAnalysis.forEach(([id,prob,pick,confidence,score,note])=>{
+ const m=matches.find(x=>x.id===id);if(!m)return;
+ m.prob=[...prob];m.confidence=confidence;m.manualAnalysis=true;m.predictedScore=score;
+ const entry={matchId:id,home:m.home,away:m.away,league:m.league,pick,prob:[...prob],confidence,date:m.date,checked:false,modelVersion:"Manual Analysis v1.0",source:"manual-analysis",predictedScore:score,analysisNote:note};
+ const existing=records.find(x=>x.matchId===id&&x.modelVersion==="Manual Analysis v1.0");
  if(existing)Object.assign(existing,entry);else records.unshift(entry);
 });
 localStorage.setItem("fa_matches",JSON.stringify(matches));
