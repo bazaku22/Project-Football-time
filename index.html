@@ -63,6 +63,12 @@ const thaiLeagueFixtures=[
 {id:"th1-20261220-cho-ayt",home:"Chonburi FC",away:"Ayutthaya United",league:"ไทยลีก 1",time:"18:00 น.",date:"2026-12-20",status:"กำหนดการแข่งขัน",source:"Thai League official fixtures • Matchweek 13",sourceVerified:true,homeCrest:"https://competition.tl.prod.c0d1um.io/media/tournament_team/logo/20230704-102010-b6246a4c-c503-43a1-8108-1f9e05cc0c79.jpg",awayCrest:"https://r2.thesportsdb.com/images/media/team/badge/mznhmk1721839289.png"},
 {id:"th1-20261220-rat-ptn",home:"Ratchaburi FC",away:"Pattani FC",league:"ไทยลีก 1",time:"19:00 น.",date:"2026-12-20",status:"กำหนดการแข่งขัน",source:"Thai League official fixtures • Matchweek 13",sourceVerified:true,homeCrest:"https://competition.tl.prod.c0d1um.io/media/tournament_team/logo/20221011-102748-c6b32d27-1cc1-4caf-b415-3a19b8c90cc0.jpg",awayCrest:"https://competition.tl.prod.c0d1um.io/media/tournament_team/logo/20250626-162421-5d8bd446-a278-4a7c-a26d-f9c146e0dea4.jpg"}
 ];
+const dec27ThaiLeagueFixtures=[
+{id:"th1-20261227-cho-skt",home:"Chonburi FC",away:"Sukhothai FC",league:"ไทยลีก 1",time:"18:00 น.",date:"2026-12-27",status:"กำหนดการแข่งขัน",source:"Thai League official fixtures • 27 Dec 2026",sourceVerified:true},
+{id:"th1-20261227-rat-ras",home:"Ratchaburi FC",away:"Rasisalai United",league:"ไทยลีก 1",time:"18:00 น.",date:"2026-12-27",status:"กำหนดการแข่งขัน",source:"Thai League official fixtures • 27 Dec 2026",sourceVerified:true},
+{id:"th1-20261227-sis-ptn",home:"Sisaket United",away:"Pattani FC",league:"ไทยลีก 1",time:"18:30 น.",date:"2026-12-27",status:"กำหนดการแข่งขัน",source:"Thai League official fixtures • 27 Dec 2026",sourceVerified:true},
+{id:"th1-20261227-bgp-lpw",home:"BG Pathum United",away:"Lamphun Warrior",league:"ไทยลีก 1",time:"19:00 น.",date:"2026-12-27",status:"กำหนดการแข่งขัน",source:"Thai League official fixtures • 27 Dec 2026",sourceVerified:true}
+];
 const championshipFixtures=[
 {id:"eflc-20261219-bir-whu",home:"Birmingham City",away:"West Ham United",league:"แชมเปี้ยนชิพ",time:"19:30 น.",date:"2026-12-19",status:"กำหนดการแข่งขัน",source:"EFL official fixtures",sourceVerified:true},
 {id:"eflc-20261219-brc-car",home:"Bristol City",away:"Cardiff City",league:"แชมเปี้ยนชิพ",time:"19:30 น.",date:"2026-12-19",status:"กำหนดการแข่งขัน",source:"EFL official fixtures",sourceVerified:true},
@@ -198,7 +204,7 @@ const dec27PremierLeagueFixtures=[
 {id:"pl-20261227-mun-not",home:"Manchester United",away:"Nottingham Forest",league:"พรีเมียร์ลีก",time:"23:30 น.",date:"2026-12-27",status:"กำหนดการแข่งขัน",source:"Premier League official • 27 Dec 2026",sourceVerified:true,homeCrest:"https://a.espncdn.com/i/teamlogos/soccer/500/360.png",awayCrest:"https://a.espncdn.com/i/teamlogos/soccer/500/393.png"},
 {id:"pl-20261227-cry-ars",home:"Crystal Palace",away:"Arsenal",league:"พรีเมียร์ลีก",time:"02:00 น.",date:"2026-12-28",status:"กำหนดการแข่งขัน",source:"Premier League official • 27 Dec 2026 (Thailand date 28 Dec)",sourceVerified:true,homeCrest:"https://a.espncdn.com/i/teamlogos/soccer/500/384.png",awayCrest:"https://a.espncdn.com/i/teamlogos/soccer/500/359.png"}
 ];
-const seededFixtures=[...j1Fixtures,...fiveLeagueFixtures,...championshipFixtures,...thaiLeagueFixtures,...dec21Fixtures,...dec22Fixtures,...otherLeagueFixtures,...boxingDayFixtures,...dec27PremierLeagueFixtures];
+const seededFixtures=[...j1Fixtures,...fiveLeagueFixtures,...championshipFixtures,...thaiLeagueFixtures,...dec27ThaiLeagueFixtures,...dec21Fixtures,...dec22Fixtures,...otherLeagueFixtures,...boxingDayFixtures,...dec27PremierLeagueFixtures];
 const seededById=new Map(seededFixtures.map(m=>[m.id,m]));
 // Central crest index: reuse verified fixture crests for later/manual matches involving known clubs.
 const knownTeamCrests=new Map();
@@ -518,6 +524,22 @@ const dec27PremierLeagueAnalysis=[
 ["pl-20261227-cry-ars",[19,26,55],"Arsenal","ปานกลาง","1-2","Arsenal คุณภาพและอันดับเหนือกว่า; Palace ขาด Mateta และมีปัญหาเกมรับ แต่ Arsenal เกมเยือนเสมอต่อเนื่อง"]
 ];
 dec27PremierLeagueAnalysis.forEach(([id,prob,pick,confidence,score,note])=>{
+ const m=matches.find(x=>x.id===id);if(!m)return;
+ m.prob=[...prob];m.confidence=confidence;m.manualAnalysis=true;m.predictedScore=score;
+ const entry={matchId:id,home:m.home,away:m.away,league:m.league,pick,prob:[...prob],confidence,date:m.date,checked:false,modelVersion:"Manual Analysis v1.0",source:"manual-analysis",predictedScore:score,analysisNote:note};
+ const existing=records.find(x=>x.matchId===id&&x.modelVersion==="Manual Analysis v1.0");
+ if(existing)Object.assign(existing,entry);else records.unshift(entry);
+});
+localStorage.setItem("fa_matches",JSON.stringify(matches));
+localStorage.setItem("fa_records",JSON.stringify(records));
+// Locked manual Thai League 1 predictions for 27 Dec 2026.
+const dec27ThaiLeagueAnalysis=[
+["th1-20261227-cho-skt",[49,26,25],"Chonburi FC","ต่ำ","2-1","ชลบุรีไม่แพ้ 4 นัดลีกติดและสุโขทัยไม่ชนะ 5 นัดติด แต่ผลงานเหย้าชลบุรียังไม่สม่ำเสมอ"],
+["th1-20261227-rat-ras",[64,20,16],"Ratchaburi FC","ปานกลาง","2-0","ราชบุรีอันดับ 6 ยิง 25 เสีย 17 และชนะ 3 จาก 5 นัดหลัง; ราษีไศลอยู่อันดับ 16 แพ้เกมเยือน 6 จาก 7 นัด"],
+["th1-20261227-sis-ptn",[55,26,19],"Sisaket United","ปานกลาง","2-0","ศรีสะเกษมี 18 แต้มและเสียประตูน้อยกว่ามาก; ปัตตานีไม่ชนะลีก 7 นัดและแพ้เกมเยือน 5 จาก 6 นัด"],
+["th1-20261227-bgp-lpw",[67,19,14],"BG Pathum United","ปานกลาง","2-0","บีจีไม่แพ้เกมเหย้าในลีก 4 นัดและเสียเพียง 9 ประตูจาก 11 นัด; ลำพูนแพ้ลีก 4 นัดติด"]
+];
+dec27ThaiLeagueAnalysis.forEach(([id,prob,pick,confidence,score,note])=>{
  const m=matches.find(x=>x.id===id);if(!m)return;
  m.prob=[...prob];m.confidence=confidence;m.manualAnalysis=true;m.predictedScore=score;
  const entry={matchId:id,home:m.home,away:m.away,league:m.league,pick,prob:[...prob],confidence,date:m.date,checked:false,modelVersion:"Manual Analysis v1.0",source:"manual-analysis",predictedScore:score,analysisNote:note};
