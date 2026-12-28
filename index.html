@@ -586,6 +586,28 @@ boxingDayFinalResults.forEach(([id,score])=>{
   r.scoreCorrect=!!r.predictedScore&&String(r.predictedScore).replace(/\\s/g,"")===score;
  }
 });
+// Verified Premier League final results for 27 Dec 2026.
+const dec27PremierLeagueFinalResults=[
+ ["pl-20261227-cov-che","1-3"],
+ ["pl-20261227-mun-not","2-0"],
+ ["pl-20261227-cry-ars","1-1"]
+];
+dec27PremierLeagueFinalResults.forEach(([id,score])=>{
+ const m=matches.find(x=>x.id===id);if(!m)return;
+ const [hg,ag]=score.split("-").map(Number);
+ const actual=hg>ag?"home":(hg===ag?"draw":"away");
+ const outcome=actual==="home"?"เจ้าบ้านชนะ":(actual==="draw"?"เสมอ":"ทีมเยือนชนะ");
+ const r=records.find(x=>x.matchId===id&&x.modelVersion==="Manual Analysis v1.0")||records.find(x=>x.matchId===id);
+ const pick=r?.pick||m.enginePrediction?.pick;
+ const predicted=pick===m.home?"home":(pick==="เสมอ"?"draw":(pick===m.away?"away":null));
+ const correct=!!predicted&&predicted===actual;
+ m.result=score;m.status="จบ "+score;m.resultOutcome=outcome;
+ m.predictionCheck=pick?(correct?"ทายฝั่งชนะถูก":"ทายฝั่งชนะผิด"):"ยังไม่มีบันทึกคำทำนาย";
+ if(r){
+  r.checked=!!pick;r.correct=correct;r.actual=score;r.resultOutcome=outcome;
+  r.scoreCorrect=!!r.predictedScore&&String(r.predictedScore).replace(/\\s/g,"")===score;
+ }
+});
 localStorage.setItem("fa_matches",JSON.stringify(matches));
 localStorage.setItem("fa_records",JSON.stringify(records));
 const save=()=>{localStorage.setItem("fa_matches",JSON.stringify(matches));localStorage.setItem("fa_notices",JSON.stringify(notices));localStorage.setItem("fa_records",JSON.stringify(records))};
