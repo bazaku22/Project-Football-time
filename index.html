@@ -163,7 +163,8 @@ const dec21Fixtures=[
 {id:"por-20261221-rio-ben",home:"Rio Ave",away:"Benfica",league:"Liga Portugal",time:"01:45 น.",date:"2026-12-22",status:"กำหนดการแข่งขัน",source:"Liga Portugal official • Matchday 15 • 21 Dec 2026",sourceVerified:true,homeCrest:"https://a.espncdn.com/i/teamlogos/soccer/500/810.png",awayCrest:"https://a.espncdn.com/i/teamlogos/soccer/500/1929.png"},
 {id:"spl-20261221-itt-shb",home:"Al Ittihad",away:"Al Shabab",league:"Saudi Pro League",time:"00:00 น.",date:"2026-12-22",status:"กำหนดการแข่งขัน",source:"Al Ittihad official tickets • 21 Dec 2026",sourceVerified:true,homeCrest:"https://media-sdp.spl.com.sa/clubLogos/5c55f144687d497da1249c312392bb47.webp",awayCrest:"https://media-sdp.spl.com.sa/clubLogos/8169ad25b0754c44a49375717b3f9fb2.webp"},
 {id:"tr-20261221-tra-koc",home:"Trabzonspor",away:"Kocaelispor",league:"Süper Lig",time:"00:00 น.",date:"2026-12-22",status:"กำหนดการแข่งขัน",source:"Trabzonspor / TFF official • 21 Dec 2026",sourceVerified:true,homeCrest:"https://a.espncdn.com/i/teamlogos/soccer/500/997.png",awayCrest:"https://a.espncdn.com/i/teamlogos/soccer/500/995.png"},
-{id:"ale-20261221-mac-ccm",home:"Macarthur FC",away:"Central Coast Mariners",league:"A-League",time:"15:00 น.",date:"2026-12-21",status:"กำหนดการแข่งขัน",source:"ESPN • A-League Men • 21 Dec 2026",sourceVerified:true,homeCrest:"https://a.espncdn.com/i/teamlogos/soccer/500/19340.png",awayCrest:"https://a.espncdn.com/i/teamlogos/soccer/500/5325.png"}
+{id:"ale-20261221-mac-ccm",home:"Macarthur FC",away:"Central Coast Mariners",league:"A-League",time:"15:00 น.",date:"2026-12-21",status:"กำหนดการแข่งขัน",source:"ESPN • A-League Men • 21 Dec 2026",sourceVerified:true,homeCrest:"https://a.espncdn.com/i/teamlogos/soccer/500/19340.png",awayCrest:"https://a.espncdn.com/i/teamlogos/soccer/500/5325.png"},
+{id:"ale-20261228-syd-mac",home:"Sydney FC",away:"Macarthur FC",league:"A-League",time:"15:00 น.",date:"2026-12-28",status:"กำหนดการแข่งขัน",source:"A-Leagues official • Matchweek 10 • 28 Dec 2026",sourceVerified:true,homeCrest:"https://a.espncdn.com/i/teamlogos/soccer/500/1898.png",awayCrest:"https://a.espncdn.com/i/teamlogos/soccer/500/19340.png"}
 ];
 
 const otherLeagueFixtures=[
@@ -540,6 +541,19 @@ const dec27ThaiLeagueAnalysis=[
 ["th1-20261227-bgp-lpw",[67,19,14],"BG Pathum United","ปานกลาง","2-0","บีจีไม่แพ้เกมเหย้าในลีก 4 นัดและเสียเพียง 9 ประตูจาก 11 นัด; ลำพูนแพ้ลีก 4 นัดติด"]
 ];
 dec27ThaiLeagueAnalysis.forEach(([id,prob,pick,confidence,score,note])=>{
+ const m=matches.find(x=>x.id===id);if(!m)return;
+ m.prob=[...prob];m.confidence=confidence;m.manualAnalysis=true;m.predictedScore=score;
+ const entry={matchId:id,home:m.home,away:m.away,league:m.league,pick,prob:[...prob],confidence,date:m.date,checked:false,modelVersion:"Manual Analysis v1.0",source:"manual-analysis",predictedScore:score,analysisNote:note};
+ const existing=records.find(x=>x.matchId===id&&x.modelVersion==="Manual Analysis v1.0");
+ if(existing)Object.assign(existing,entry);else records.unshift(entry);
+});
+localStorage.setItem("fa_matches",JSON.stringify(matches));
+localStorage.setItem("fa_records",JSON.stringify(records));
+// Manual A-League Men prediction for 28 Dec 2026.
+const dec28ALeagueAnalysis=[
+["ale-20261228-syd-mac",[53,25,22],"Sydney FC","ปานกลาง","2-1","Sydney อันดับ 2 มี 15 แต้มและไม่แพ้ 5 นัดหลัง (ชนะ 2 เสมอ 3); เล่นในบ้านไม่แพ้ 8 นัดและชนะ Macarthur 3 นัดติด. Macarthur อยู่อันดับ 4 มี 14 แต้ม ฟอร์ม 5 นัดหลังชนะ 3 แพ้ 2 และมีตัวเจ็บหลายราย"]
+];
+dec28ALeagueAnalysis.forEach(([id,prob,pick,confidence,score,note])=>{
  const m=matches.find(x=>x.id===id);if(!m)return;
  m.prob=[...prob];m.confidence=confidence;m.manualAnalysis=true;m.predictedScore=score;
  const entry={matchId:id,home:m.home,away:m.away,league:m.league,pick,prob:[...prob],confidence,date:m.date,checked:false,modelVersion:"Manual Analysis v1.0",source:"manual-analysis",predictedScore:score,analysisNote:note};
